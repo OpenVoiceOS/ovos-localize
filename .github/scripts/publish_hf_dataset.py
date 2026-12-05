@@ -1,98 +1,98 @@
 #!/usr/bin/env python3
-"""Push data/datasets/ and the flat CSV export to the ovos-localize-intents HF dataset.
+"""Publish the daily intents build to the ``localize-daily`` branch of ``OpenVoiceOS/ovos-intents``.
 
-Two things are published in one commit:
+The build comes from one export of ovos-localize's skill data
+(``ovos-localize-export-intents``): ``{lang}/train.jsonl``, ``{lang}/test.jsonl``,
+``manifest.json`` and the card generated from it.
 
-* ``data/datasets/`` is mirrored into the ``data/datasets/`` path of the
-  dataset repo, pruning only that same prefix.
-* ``ovos_localize_intents.csv`` at the repo root is regenerated from
-  ``data/datasets/classification/*.jsonl`` (the ``intent`` samples only,
-  matching what the CSV has always contained: no ``.voc`` rows) so the
-  flat export and the datasets-server statistics stay in sync with the
-  corpus instead of freezing at whatever the CSV last held.
+The published ``ovos-intents`` corpus on ``main`` is built by ovos-m2v-pipeline,
+with its own layout and labels, so this script never writes ``main`` and never
+touches a tag. It writes one branch, ``localize-daily``, and it only adds or
+replaces files there: it never deletes one, because the dataset is add-only.
+The branch is created on the first run from the repository's first commit, so
+it holds the localize build and not a copy of the corpus on ``main``.
 
-The dataset repo's README is left untouched: this repo carries no HF
-dataset-card template to regenerate it from.
+An export that holds no row is refused before the Hub is contacted. A missing
+``HF_TOKEN`` and every Hub error exit non-zero, so the run that called this
+turns red.
 """
-import csv
-import json
 import os
+import sys
 from pathlib import Path
 
-from huggingface_hub import HfApi
+from huggingface_hub import CommitOperationAdd, HfApi
 
-REPO_ID = "OpenVoiceOS/ovos-localize-intents"
-LOCAL_DIR = "data/datasets"
-PATH_IN_REPO = "data/datasets"
-CLASSIFICATION_DIR = Path(LOCAL_DIR) / "classification"
 CSV_PATH_IN_REPO = "ovos_localize_intents.csv"
-CSV_COLUMNS = ("lang", "domain", "intent", "sentence")
+CORPUS_REPO_ID = "OpenVoiceOS/ovos-intents"
+CORPUS_DIR = "ovos-intents"
+BRANCH = "localize-daily"
 
 
-def build_flat_csv(out_path: Path) -> int:
-    """Write the flat lang/domain/intent/sentence CSV and return the row count."""
-    rows = []
-    for jsonl_file in sorted(CLASSIFICATION_DIR.glob("*.jsonl")):
-        with jsonl_file.open(encoding="utf-8") as f:
-            for line in f:
-                sample = json.loads(line)
-                if sample.get("file_type") != "intent":
-                    continue
-                rows.append(
-                    (sample["lang"], sample["skill"], sample["intent"], sample["text"])
-                )
-    rows.sort()
+def export_rows(export_dir: Path) -> tuple:
+    """``(csv_rows, corpus_rows)``: data rows of the CSV and of the corpus split files."""
+    csv_path = export_dir / CSV_PATH_IN_REPO
+    csv_rows = 0
+    if csv_path.is_file():
+        with csv_path.open(encoding="utf-8") as fh:
+            csv_rows = max(sum(1 for line in fh if line.strip()) - 1, 0)
+    corpus_rows = 0
+    for path in (export_dir / CORPUS_DIR).glob("*/*.jsonl"):
+        with path.open(encoding="utf-8") as fh:
+            corpus_rows += sum(1 for line in fh if line.strip())
+    return csv_rows, corpus_rows
 
-    with out_path.open("w", encoding="utf-8", newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(CSV_COLUMNS)
-        writer.writerows(rows)
-    return len(rows)
+
+def corpus_operations(export_dir: Path) -> list:
+    """Upload every file of the corpus tree. Nothing is ever deleted."""
+    corpus_dir = export_dir / CORPUS_DIR
+    local = sorted(p.relative_to(corpus_dir).as_posix() for p in corpus_dir.rglob("*") if p.is_file())
+    return [CommitOperationAdd(path_in_repo=name, path_or_fileobj=str(corpus_dir / name)) for name in local]
+
+
+def publish(api: HfApi, export_dir: Path, message: str, description: str) -> int:
+    """Create the branch if it is missing, then commit the build to it.
+
+    Returns:
+        The number of files added or replaced.
+    """
+    first_commit = api.list_repo_commits(repo_id=CORPUS_REPO_ID, repo_type="dataset")[-1].commit_id
+    api.create_branch(repo_id=CORPUS_REPO_ID, repo_type="dataset", branch=BRANCH,
+                      revision=first_commit, exist_ok=True)
+    operations = corpus_operations(export_dir)
+    api.create_commit(
+        repo_id=CORPUS_REPO_ID,
+        repo_type="dataset",
+        revision=BRANCH,
+        operations=operations,
+        commit_message=message,
+        commit_description=description,
+    )
+    return len(operations)
 
 
 def main() -> None:
     token = os.environ.get("HF_TOKEN", "")
     if not token:
-        print("HF_TOKEN is not set; refusing to publish.")
-        return
+        sys.exit("HF_TOKEN is not set; refusing to publish.")
 
     run_id = os.environ.get("GITHUB_RUN_ID", "unknown")
     server_url = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
     repository = os.environ.get("GITHUB_REPOSITORY", "OpenVoiceOS/ovos-localize")
     run_url = f"{server_url}/{repository}/actions/runs/{run_id}"
-    commit_message = f"chore: refresh training corpora from {repository} run {run_id}"
+    export_dir = Path(os.environ.get("INTENTS_EXPORT_DIR")
+                      or Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "intents-export")
 
-    csv_out = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / CSV_PATH_IN_REPO
-    row_count = build_flat_csv(csv_out)
-    print(f"generated {csv_out} with {row_count} rows")
+    csv_rows, corpus_rows = export_rows(export_dir)
+    if not csv_rows or not corpus_rows:
+        sys.exit(f"{export_dir} holds {csv_rows} CSV rows and {corpus_rows} corpus rows; "
+                 "refusing to publish an empty export.")
 
-    api = HfApi(token=token)
-    api.upload_folder(
-        repo_id=REPO_ID,
-        repo_type="dataset",
-        folder_path=LOCAL_DIR,
-        path_in_repo=PATH_IN_REPO,
-        # huggingface_hub strips path_in_repo from each remote filename before
-        # matching delete_patterns (HfApi._prepare_folder_deletions), so the
-        # pattern must be relative to path_in_repo, not repo-root-relative.
-        # Root files (README.md, the CSV, .gitattributes) are never candidates
-        # regardless of this pattern: the same helper only considers files
-        # whose repo-root path starts with path_in_repo.
-        delete_patterns=["**"],
-        commit_message=commit_message,
-        commit_description=run_url,
-    )
-    print(f"published {LOCAL_DIR} to {REPO_ID}:{PATH_IN_REPO}")
-
-    api.upload_file(
-        repo_id=REPO_ID,
-        repo_type="dataset",
-        path_or_fileobj=str(csv_out),
-        path_in_repo=CSV_PATH_IN_REPO,
-        commit_message=commit_message,
-        commit_description=run_url,
-    )
-    print(f"published {csv_out} to {REPO_ID}:{CSV_PATH_IN_REPO}")
+    try:
+        added = publish(HfApi(token=token), export_dir,
+                        f"chore: refresh from {repository} run {run_id}", run_url)
+    except Exception as error:
+        sys.exit(f"FAILED {CORPUS_REPO_ID}@{BRANCH}: {type(error).__name__}: {error}")
+    print(f"published {CORPUS_REPO_ID}@{BRANCH}: {added} files added or replaced, none deleted")
 
 
 if __name__ == "__main__":

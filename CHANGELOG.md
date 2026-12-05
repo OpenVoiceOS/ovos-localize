@@ -1,5 +1,94 @@
 # Changelog
 
+## [0.1.0a36](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a36) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a35...0.1.0a36)
+
+**Merged pull requests:**
+
+- fix: export the intents only from a finished data build [\#712](https://github.com/OpenVoiceOS/ovos-localize/pull/712) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.1.0a35](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a35) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a34...0.1.0a35)
+
+## [0.1.0a34](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a34) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a32...0.1.0a34)
+
+**Merged pull requests:**
+
+- fix: a failed intents export fails the daily refresh [\#711](https://github.com/OpenVoiceOS/ovos-localize/pull/711) ([JarbasAl](https://github.com/JarbasAl))
+- fix: track ovos-color-parser again [\#709](https://github.com/OpenVoiceOS/ovos-localize/pull/709) ([JarbasAl](https://github.com/JarbasAl))
+- ci: regenerate the locale rules table in the data sync [\#688](https://github.com/OpenVoiceOS/ovos-localize/pull/688) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a32](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a32) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a31...0.1.0a32)
+
+## [0.1.0a31](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a31) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a30...0.1.0a31)
+
+## [0.1.0a30](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a30) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a28...0.1.0a30)
+
+**Merged pull requests:**
+
+- fix: run the unit tests when a workflow file they read changes [\#710](https://github.com/OpenVoiceOS/ovos-localize/pull/710) ([JarbasAl](https://github.com/JarbasAl))
+- fix: publish the daily intents build to a localize-daily branch, add-only [\#708](https://github.com/OpenVoiceOS/ovos-localize/pull/708) ([JarbasAl](https://github.com/JarbasAl))
+- fix: write a translation to the resource's current name on the target branch [\#707](https://github.com/OpenVoiceOS/ovos-localize/pull/707) ([JarbasAl](https://github.com/JarbasAl))
+- fix: close a submission whose text is already in the target branch [\#697](https://github.com/OpenVoiceOS/ovos-localize/pull/697) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a28](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a28) (2026-10-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a27...0.1.0a28)
+
+**Merged pull requests:**
+
+- fix: regenerate data/locale\_rules.json from the module [\#705](https://github.com/OpenVoiceOS/ovos-localize/pull/705) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a27](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a27) (2026-10-08)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a26...0.1.0a27)
+
+**Merged pull requests:**
+
+- feat: export the ovos-intents corpus from the same skill data as the CSV [\#702](https://github.com/OpenVoiceOS/ovos-localize/pull/702) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a26](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a26) (2026-10-04)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a25...0.1.0a26)
+
+**Merged pull requests:**
+
+- fix\(submit\): delete a submission branch once its pull request is settled [\#699](https://github.com/OpenVoiceOS/ovos-localize/pull/699) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a25](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a25) (2026-10-04)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a24...0.1.0a25)
+
+**Merged pull requests:**
+
+- fix\(scripts\): fill\_intents\_translated remaining\_after\_run and --export validation [\#700](https://github.com/OpenVoiceOS/ovos-localize/pull/700) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a24](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a24) (2026-09-28)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a23...0.1.0a24)
+
+**Merged pull requests:**
+
+- fix: the committed locale table matches what the module builds [\#680](https://github.com/OpenVoiceOS/ovos-localize/pull/680) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.0a23](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a23) (2026-09-26)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a22...0.1.0a23)
+
+**Merged pull requests:**
+
+- fix\(datasets\): refuse a row that is one word repeated more than three times [\#629](https://github.com/OpenVoiceOS/ovos-localize/pull/629) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a22](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a22) (2026-09-25)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a21...0.1.0a22)
@@ -97,15 +186,15 @@
 
 ## [0.1.0a11](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a11) (2026-08-26)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a10...0.1.0a11)
-
-## [0.1.0a10](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a10) (2026-08-26)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a9...0.1.0a10)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a9...0.1.0a11)
 
 ## [0.1.0a9](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a9) (2026-08-26)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a8...0.1.0a9)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a10...0.1.0a9)
+
+## [0.1.0a10](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a10) (2026-08-26)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a8...0.1.0a10)
 
 ## [0.1.0a8](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a8) (2026-08-26)
 
@@ -168,10 +257,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a3...0.1.0a4)
 
-**Merged pull requests:**
-
-- chore\(ci\): run the unit tests on every change [\#210](https://github.com/OpenVoiceOS/ovos-localize/pull/210) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [0.1.0a3](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a3) (2026-08-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a2...0.1.0a3)
@@ -197,14 +282,6 @@
 - feat\(a11y\): accessibility baseline — skip link, landmarks, route-change focus [\#215](https://github.com/OpenVoiceOS/ovos-localize/pull/215) ([JarbasAl](https://github.com/JarbasAl))
 - feat\(ci\): poll merged locale-fix PRs and auto-refresh data [\#213](https://github.com/OpenVoiceOS/ovos-localize/pull/213) ([JarbasAl](https://github.com/JarbasAl))
 - feat\(i18n\): Kabyle \(kab\) support — human-first, no MT suggestions \(\#208\) [\#211](https://github.com/OpenVoiceOS/ovos-localize/pull/211) ([JarbasAl](https://github.com/JarbasAl))
-- feat\(i18n\): enable kab \(Kabyle\) [\#209](https://github.com/OpenVoiceOS/ovos-localize/pull/209) ([github-actions[bot]](https://github.com/apps/github-actions))
-- docs: standardize NGI0 Commons Fund attribution [\#206](https://github.com/OpenVoiceOS/ovos-localize/pull/206) ([JarbasAl](https://github.com/JarbasAl))
-- docs: NLnet/NGI0 funding attribution [\#205](https://github.com/OpenVoiceOS/ovos-localize/pull/205) ([JarbasAl](https://github.com/JarbasAl))
-- chore: Configure Renovate [\#197](https://github.com/OpenVoiceOS/ovos-localize/pull/197) ([renovate[bot]](https://github.com/apps/renovate))
-- feat: add TigreGotico/ovos-skill-cave-adventure-game to skills.txt [\#133](https://github.com/OpenVoiceOS/ovos-localize/pull/133) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add TigreGotico/ovos-skill-moon-game to skills.txt [\#132](https://github.com/OpenVoiceOS/ovos-localize/pull/132) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add JarbasHiveMind/ovos-hivemind-pipeline-plugin to skills.txt [\#131](https://github.com/OpenVoiceOS/ovos-localize/pull/131) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add TigreGotico/ovos-transcription-validator-plugin to skills.txt [\#127](https://github.com/OpenVoiceOS/ovos-localize/pull/127) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 
 
