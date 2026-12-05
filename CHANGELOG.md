@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0a38](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a38) (2026-12-05)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a37...0.1.0a38)
+
+**Merged pull requests:**
+
+- fix\(editor\): pick the JSON form from the file's data, not a type list [\#631](https://github.com/OpenVoiceOS/ovos-localize/pull/631) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a37](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a37) (2026-12-05)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a36...0.1.0a37)
@@ -288,7 +296,6 @@
 - test\(validation\): property-based tests for template expansion \(B4.1\) [\#219](https://github.com/OpenVoiceOS/ovos-localize/pull/219) ([JarbasAl](https://github.com/JarbasAl))
 - chore\(ci\): PyPI release workflows \(alpha/stable via gh-automations\) [\#218](https://github.com/OpenVoiceOS/ovos-localize/pull/218) ([JarbasAl](https://github.com/JarbasAl))
 - feat\(a11y\): accessibility baseline — skip link, landmarks, route-change focus [\#215](https://github.com/OpenVoiceOS/ovos-localize/pull/215) ([JarbasAl](https://github.com/JarbasAl))
-- feat\(ci\): poll merged locale-fix PRs and auto-refresh data [\#213](https://github.com/OpenVoiceOS/ovos-localize/pull/213) ([JarbasAl](https://github.com/JarbasAl))
 
 
 
