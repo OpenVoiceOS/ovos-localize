@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.0a37](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a37) (2026-12-05)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a36...0.1.0a37)
+
+**Merged pull requests:**
+
+- fix: strip the key\[n\] label from resource\_json list entries on export [\#733](https://github.com/OpenVoiceOS/ovos-localize/pull/733) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- fix: validate each file against the en-us file with the same name, extension included [\#732](https://github.com/OpenVoiceOS/ovos-localize/pull/732) ([andlo](https://github.com/andlo))
+
 ## [0.1.0a36](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a36) (2026-10-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a35...0.1.0a36)
@@ -186,15 +195,15 @@
 
 ## [0.1.0a11](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a11) (2026-08-26)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a9...0.1.0a11)
-
-## [0.1.0a9](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a9) (2026-08-26)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a10...0.1.0a9)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a10...0.1.0a11)
 
 ## [0.1.0a10](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a10) (2026-08-26)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a8...0.1.0a10)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a9...0.1.0a10)
+
+## [0.1.0a9](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a9) (2026-08-26)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a8...0.1.0a9)
 
 ## [0.1.0a8](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a8) (2026-08-26)
 
@@ -238,7 +247,6 @@
 - feat: add andlo/ovos-skill-grimm-tales to skills.txt [\#234](https://github.com/OpenVoiceOS/ovos-localize/pull/234) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-fairytales to skills.txt [\#230](https://github.com/OpenVoiceOS/ovos-localize/pull/230) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat\(seo\): landing metadata, per-route titles, robots + sitemap [\#216](https://github.com/OpenVoiceOS/ovos-localize/pull/216) ([JarbasAl](https://github.com/JarbasAl))
-- chore\(docs\): consolidate AUDIT/SUGGESTIONS/MAINTENANCE\_REPORT into TODO.md [\#212](https://github.com/OpenVoiceOS/ovos-localize/pull/212) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.1.0a6](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a6) (2026-08-26)
 
@@ -281,7 +289,6 @@
 - chore\(ci\): PyPI release workflows \(alpha/stable via gh-automations\) [\#218](https://github.com/OpenVoiceOS/ovos-localize/pull/218) ([JarbasAl](https://github.com/JarbasAl))
 - feat\(a11y\): accessibility baseline — skip link, landmarks, route-change focus [\#215](https://github.com/OpenVoiceOS/ovos-localize/pull/215) ([JarbasAl](https://github.com/JarbasAl))
 - feat\(ci\): poll merged locale-fix PRs and auto-refresh data [\#213](https://github.com/OpenVoiceOS/ovos-localize/pull/213) ([JarbasAl](https://github.com/JarbasAl))
-- feat\(i18n\): Kabyle \(kab\) support — human-first, no MT suggestions \(\#208\) [\#211](https://github.com/OpenVoiceOS/ovos-localize/pull/211) ([JarbasAl](https://github.com/JarbasAl))
 
 
 
