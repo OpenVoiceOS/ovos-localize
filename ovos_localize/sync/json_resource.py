@@ -16,6 +16,7 @@ target repository, in the order that file holds them.
 from __future__ import annotations
 
 import json
+import re
 from collections import OrderedDict
 
 
@@ -43,6 +44,15 @@ _SHAPES = {
 
 def _describe(value):
     return _SHAPES.get(type(value), "not a set of keys and values")
+
+
+def _strip_list_labels(data: OrderedDict) -> OrderedDict:
+    """Remove the ``key[n]: `` label the editor's source panel puts on list entries."""
+    for key, value in data.items():
+        if isinstance(value, list):
+            label = re.compile(rf"^{re.escape(key)}\[\d+\]:\s*")
+            data[key] = [label.sub("", v) if isinstance(v, str) else v for v in value]
+    return data
 
 
 def is_json_resource(file_path: str) -> bool:
@@ -95,7 +105,7 @@ def render_json_submission(content: str, existing: str | None = None) -> str:
                 f"a locale JSON resource is an object of keys and values, and "
                 f"this submission is {_describe(data)}"
             )
-        return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+        return json.dumps(_strip_list_labels(data), ensure_ascii=False, indent=2) + "\n"
 
     # Shape two: one value per line, mapped onto the keys already in the file.
     lines = [ln.strip() for ln in text.splitlines() if ln.strip()]

@@ -750,6 +750,13 @@
         .replace(/(@intent_handler)/g, '<span style="color:#c084fc;font-weight:600">$1</span>')
         .replace(/(def\s+\w+)/g, '<span style="color:#7dd3fc">$1</span>');
     }
+    // The source panel labels list entries "key[n]: value"; a pasted label is not part of the value.
+    function stripListLabel(key, line) {
+      const prefix = key + '[';
+      if (!line.startsWith(prefix)) return line;
+      const m = line.slice(prefix.length).match(/^\d+\]:\s*/);
+      return m ? line.slice(prefix.length + m[0].length) : line;
+    }
     function escapeHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
     function filePathFromEditUrl(u) { const m = u.match(/\/edit\/[^/]+\/(.+)$/); return m ? m[1] : ''; }
 
@@ -2749,7 +2756,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                       }
                       if (isList) {
                         // List field: textarea
-                        const tgtText = tgtItems.length ? tgtItems.map(e=>e.text).join('\n') : '';
+                        const tgtText = tgtItems.length ? tgtItems.map(e=>stripListLabel(key, e.text)).join('\n') : '';
                         const srcText = srcItems.map(e=>e.text).join('\n');
                         return '<div class="p-2 bg-ovos-bg rounded-lg"><label for="' + fieldId + '" class="text-xs font-bold text-ovos-accent">' + escapeHtml(key) + ' <span class="text-ovos-muted font-normal">(one per line)</span></label><div class="text-xs text-ovos-muted mt-0.5 mb-1">English: ' + escapeHtml(srcText.substring(0,80)) + (srcText.length > 80 ? '...' : '') + '</div><textarea dir="' + fieldDir + '" class="json-field w-full bg-ovos-input text-ovos-text p-2 rounded border border-ovos-card text-sm mono resize-none" rows="' + Math.max(3, srcItems.length) + '" id="' + fieldId + '" data-key="' + escapeHtml(key) + '" data-list="1" spellcheck="true">' + escapeHtml(tgtText) + '</textarea></div>';
                       } else {
@@ -2851,7 +2858,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
             const key = field.dataset.key;
             if (!key) return;
             if (field.dataset.list) {
-              obj[key] = field.value.split('\n').filter(l => l.trim());
+              obj[key] = field.value.split('\n').filter(l => l.trim()).map(l => stripListLabel(key, l));
             } else {
               obj[key] = field.value;
             }
@@ -2977,7 +2984,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         const key = field.dataset.key;
         if (!key) return;
         if (field.dataset.list) {
-          obj[key] = field.value.split('\n').filter(l => l.trim());
+          obj[key] = field.value.split('\n').filter(l => l.trim()).map(l => stripListLabel(key, l));
         } else {
           obj[key] = field.value;
         }
