@@ -29,21 +29,49 @@ on:
         default: false
         type: boolean
       owner:
-        description: 'Organization to sweep.'
+        description: 'Organization to sweep. Every org in config/app_orgs.txt when empty.'
         required: false
-        default: 'OpenVoiceOS'
+        default: ''
         type: string
       repositories:
         description: 'Space-separated repository names to sweep, without the owner. Every repository the app is installed on when empty.'
         required: false
         type: string
 
-concurrency:
-  group: sweep-submission-branches-${{ inputs.owner || 'OpenVoiceOS' }}
-  cancel-in-progress: false
-
 jobs:
+  # A dispatched run sweeps the org it names; a scheduled run sweeps every
+  # org the app is installed on (config/app_orgs.txt).
+  owners:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      owners: ${{ steps.list.outputs.owners }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: config/app_orgs.txt
+          sparse-checkout-cone-mode: false
+      - name: The orgs to sweep
+        id: list
+        env:
+          WANTED: ${{ inputs.owner }}
+        run: |
+          if [ -n "$WANTED" ]; then
+            jq -cn --arg o "$WANTED" '[$o]'
+          else
+            grep -v '^#' config/app_orgs.txt | grep -v '^$' | jq -Rnc '[inputs]'
+          fi | sed 's/^/owners=/' >> "$GITHUB_OUTPUT"
+
   sweep:
+    needs: owners
+    strategy:
+      fail-fast: false
+      matrix:
+        owner: ${{ fromJSON(needs.owners.outputs.owners) }}
+    concurrency:
+      group: sweep-submission-branches-${{ matrix.owner }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     # The checkout and the pip install need nothing else: every read and
     # every delete below runs on the App installation token, which is the
@@ -71,13 +99,13 @@ jobs:
         with:
           app-id: ${{ vars.LOCALIZE_APP_ID }}
           private-key: ${{ secrets.LOCALIZE_APP_PRIVATE_KEY }}
-          owner: ${{ inputs.owner || 'OpenVoiceOS' }}
+          owner: ${{ matrix.owner }}
 
       - name: Resolve the repositories to sweep
         id: repos
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          OWNER: ${{ inputs.owner || 'OpenVoiceOS' }}
+          OWNER: ${{ matrix.owner }}
           WANTED: ${{ inputs.repositories }}
         run: |
           set -euo pipefail
@@ -103,7 +131,7 @@ jobs:
       - name: Sweep
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          OWNER: ${{ inputs.owner || 'OpenVoiceOS' }}
+          OWNER: ${{ matrix.owner }}
           NAMES: ${{ steps.repos.outputs.names }}
           APPLY: ${{ github.event_name == 'schedule' && 'yes' || inputs.apply }}
         run: |
