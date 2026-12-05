@@ -214,3 +214,22 @@ def test_an_object_still_passes_through_after_the_sentinel_change() -> None:
 def test_a_line_submission_still_renders_after_the_sentinel_change() -> None:
     assert json.loads(render_json_submission(KAB_LINES, WORD_CONNECTORS_EN)) == {
         "and": "d", "or": "na\u0263"}
+
+
+def test_a_labelled_list_round_trips_to_the_original_json() -> None:
+    """ovos-localize#262: list entries came back as ``"yes[0]: ih"``.
+
+    The source panel shows each list entry as ``key[n]: value``. That label
+    reached the submitted JSON, so the export must remove it.
+    """
+    from ovos_localize.parsers.resource_json import ResourceJsonParser
+
+    original = {"yes": ["ih", "wah"], "no": ["ala"], "title": "x[0]: kept"}
+    parsed = ResourceJsonParser().parse_content(json.dumps(original))
+    submitted = {"title": original["title"]}
+    for ln in parsed.lines:
+        if "index" in ln.metadata:
+            key = ln.metadata["key"]
+            submitted.setdefault(key, []).append(f"{key}[{ln.metadata['index']}]: {ln.text}")
+    out = render_json_submission(json.dumps(submitted))
+    assert json.loads(out) == original
