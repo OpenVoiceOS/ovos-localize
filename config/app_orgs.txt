@@ -1,0 +1,13 @@
+# Organizations OVOS Localize can deliver translations to.
+#
+# Delivering a translation ends with the OVOS Localize GitHub App asking for
+# an installation token scoped to the target repository, so a repository can
+# only be tracked where the app is installed. Each org below has the app
+# installed by its own owners, who asked for their repositories to be tracked.
+#
+# add_skill.yml refuses repositories outside these orgs, and the scheduled
+# run of sweep_submission_branches.yml sweeps each of them.
+OpenVoiceOS
+TigreGotico
+JarbasHiveMind
+emkay-voice
