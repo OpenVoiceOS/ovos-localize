@@ -1,4 +1,14 @@
 lang	skill	file	utterance
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	حافظه در دسترس شما چیست
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	حافظه آزاد شما چیست
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	ram در دسترس شما چیست
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	ram آزاد شما چیست
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	چقدر حافظه آزاد است
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	چه مقدار ram آزاد است
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	آیا حافظه شما کم است
+fa-IR	ovos-skill-diagnostics	query_memory_usage.intent	آیا ram شما کم است
+fr-FR	ovos-skill-diagnostics	query_memory_usage.intent	diagnostic mémoire
+fr-FR	ovos-skill-diagnostics	query_memory_usage.intent	quelle est ton utilisation mémoire
 fr-FR	ovos-skill-diagnostics	query_memory_usage.intent	combien de ram utilises-tu
 fr-FR	ovos-skill-diagnostics	query_memory_usage.intent	quel est ton état mémoire
 fr-FR	ovos-skill-diagnostics	query_memory_usage.intent	quelle mémoire reste-t-il
@@ -102164,6 +102174,9 @@ kab	ovos-skill-naptime	going_to_sleep.dialog	ih, ad ṭṭseɣ. tzemreḍ ad iyi
 kab	ovos-skill-naptime	going_to_sleep.dialog	ihi, ad ṛuḥeɣ ad gneɣ. tzemreḍ ad iyi-d-tessakiḍ ma teniḍ-d '{wake_word}, kker-d'.
 kab	ovos-skill-naptime	going_to_sleep.dialog	ad ṭṭseɣ tura. ini-d '{wake_word}, kker-d' akken ad iyi-d-tessakiḍ.
 kab	ovos-skill-naptime	going_to_sleep.dialog	ad ṭṭseɣ. ini-d '{wake_word}, kker-d' akken ad d-terreḍ lweh-iw tikkelt nniḍen.
+nb-NO	ovos-skill-naptime	going_to_sleep.dialog	jeg skal sove. si '{wake_word}, våkn opp' for å få oppmerksomheten min igjen.
+nb-NO	ovos-skill-naptime	going_to_sleep.dialog	legger meg til å sove nå. si '{wake_word}, våkn opp' for å vekke meg igjen.
+nb-NO	ovos-skill-naptime	going_to_sleep.dialog	ok, legger meg til å sove. du kan vekke meg ved å si '{wake_word}, våkn opp'.
 nl-NL	ovos-skill-naptime	going_to_sleep.dialog	ik ga slapen. zeg '{wake_word}, wakker worden' om me wakker te maken.
 nl-NL	ovos-skill-naptime	going_to_sleep.dialog	ik ga slapen. zeg '{wake_word}, wakker worden' om weer mijn aandacht te krijgen.
 nl-NL	ovos-skill-naptime	going_to_sleep.dialog	oké, ik ga slapen. je wekt me door '{wake_word}, wakker worden' te zeggen
@@ -102221,6 +102234,8 @@ it-IT	ovos-skill-naptime	going_to_sleep_short.dialog	vado a dormire.
 kab	ovos-skill-naptime	going_to_sleep_short.dialog	ad ṭṭseɣ.
 kab	ovos-skill-naptime	going_to_sleep_short.dialog	iwakken.
 kab	ovos-skill-naptime	going_to_sleep_short.dialog	ih.
+nb-NO	ovos-skill-naptime	going_to_sleep_short.dialog	legger meg til å sove.
+nb-NO	ovos-skill-naptime	going_to_sleep_short.dialog	ok.
 nl-NL	ovos-skill-naptime	going_to_sleep_short.dialog	oké
 nl-NL	ovos-skill-naptime	going_to_sleep_short.dialog	gaat slapen
 oc-FR	ovos-skill-naptime	going_to_sleep_short.dialog	d'acòrdi.
@@ -102255,6 +102270,7 @@ hu-HU	ovos-skill-naptime	i_am_awake.dialog	ébren vagyok
 it-IT	ovos-skill-naptime	i_am_awake.dialog	sono sveglio
 kab	ovos-skill-naptime	i_am_awake.dialog	ekkreɣ
 kab	ovos-skill-naptime	i_am_awake.dialog	aql-iyi ukiɣ-d
+nb-NO	ovos-skill-naptime	i_am_awake.dialog	jeg er våken
 nl-NL	ovos-skill-naptime	i_am_awake.dialog	ik ben wakker
 oc-FR	ovos-skill-naptime	i_am_awake.dialog	soi desvelhat
 pl-PL	ovos-skill-naptime	i_am_awake.dialog	nie śpię
@@ -102597,6 +102613,36 @@ kab	ovos-skill-naptime	naptime.intent	ṭṭes i arraw
 kab	ovos-skill-naptime	naptime.intent	ṭṭes i dderya
 kab	ovos-skill-naptime	naptime.intent	ṛuḥ ad ṭṭseɣ tura
 kab	ovos-skill-naptime	naptime.intent	akud n ṭṭes yewweḍ
+nb-NO	ovos-skill-naptime	naptime.intent	aktiver dvalemodus
+nb-NO	ovos-skill-naptime	naptime.intent	begynn å døse
+nb-NO	ovos-skill-naptime	naptime.intent	begynn å sove
+nb-NO	ovos-skill-naptime	naptime.intent	begynn en lur
+nb-NO	ovos-skill-naptime	naptime.intent	begynn nedetid
+nb-NO	ovos-skill-naptime	naptime.intent	begynn en powernap
+nb-NO	ovos-skill-naptime	naptime.intent	gå i dvale
+nb-NO	ovos-skill-naptime	naptime.intent	gå i seng
+nb-NO	ovos-skill-naptime	naptime.intent	gå inn i dvalemodus
+nb-NO	ovos-skill-naptime	naptime.intent	gå inn i hvilemodus
+nb-NO	ovos-skill-naptime	naptime.intent	gå inn i stillemodus
+nb-NO	ovos-skill-naptime	naptime.intent	gå inn i slumremodus
+nb-NO	ovos-skill-naptime	naptime.intent	inn i drømmeland
+nb-NO	ovos-skill-naptime	naptime.intent	start en lur
+nb-NO	ovos-skill-naptime	naptime.intent	start siesta
+nb-NO	ovos-skill-naptime	naptime.intent	start stille tid
+nb-NO	ovos-skill-naptime	naptime.intent	la oss gå i seng
+nb-NO	ovos-skill-naptime	naptime.intent	la oss ha litt stille tid
+nb-NO	ovos-skill-naptime	naptime.intent	la oss ta en lur
+nb-NO	ovos-skill-naptime	naptime.intent	ta en lur
+nb-NO	ovos-skill-naptime	naptime.intent	ta en blund
+nb-NO	ovos-skill-naptime	naptime.intent	lukk øynene
+nb-NO	ovos-skill-naptime	naptime.intent	start lureperiode
+nb-NO	ovos-skill-naptime	naptime.intent	start slumretiden
+nb-NO	ovos-skill-naptime	naptime.intent	start snooze-modus
+nb-NO	ovos-skill-naptime	naptime.intent	start søvnøkt
+nb-NO	ovos-skill-naptime	naptime.intent	start dvalemodus
+nb-NO	ovos-skill-naptime	naptime.intent	start siestamodus
+nb-NO	ovos-skill-naptime	naptime.intent	tid for å sove
+nb-NO	ovos-skill-naptime	naptime.intent	tid for en lur
 nl-NL	ovos-skill-naptime	naptime.intent	ga slapen
 nl-NL	ovos-skill-naptime	naptime.intent	laten we een dutje doen
 nl-NL	ovos-skill-naptime	naptime.intent	het is tijd om te slapen
@@ -102851,6 +102897,15 @@ kab	ovos-skill-naptime	wake_up.intent	kker
 kab	ovos-skill-naptime	wake_up.intent	aki-d
 kab	ovos-skill-naptime	wake_up.intent	ḥbes iḍes
 kab	ovos-skill-naptime	wake_up.intent	beṛka-k iḍes
+nb-NO	ovos-skill-naptime	wake_up.intent	våkn opp
+nb-NO	ovos-skill-naptime	wake_up.intent	våkn
+nb-NO	ovos-skill-naptime	wake_up.intent	begynn å lytte
+nb-NO	ovos-skill-naptime	wake_up.intent	slutt å sove
+nb-NO	ovos-skill-naptime	wake_up.intent	slutt å ta en lur
+nb-NO	ovos-skill-naptime	wake_up.intent	lytt til meg
+nb-NO	ovos-skill-naptime	wake_up.intent	lytt igjen
+nb-NO	ovos-skill-naptime	wake_up.intent	tid for å våkne
+nb-NO	ovos-skill-naptime	wake_up.intent	på tide å våkne
 nl-NL	ovos-skill-naptime	wake_up.intent	wakker worden
 nl-NL	ovos-skill-naptime	wake_up.intent	word wakker
 nl-NL	ovos-skill-naptime	wake_up.intent	begin met luisteren
@@ -357023,6 +357078,16 @@ ca-ES	ovos-media-classifier	AdultKeyword.voc	pornografia
 da-DK	ovos-media-classifier	AdultKeyword.voc	18 plus
 da-DK	ovos-media-classifier	AdultKeyword.voc	porno
 da-DK	ovos-media-classifier	AdultKeyword.voc	pornografi
+da-DK	ovos-media-classifier	AdultKeyword.voc	pornofilm
+da-DK	ovos-media-classifier	AdultKeyword.voc	voksenfilm
+da-DK	ovos-media-classifier	AdultKeyword.voc	voksenvideo
+da-DK	ovos-media-classifier	AdultKeyword.voc	voksenindhold
+da-DK	ovos-media-classifier	AdultKeyword.voc	xxx
+da-DK	ovos-media-classifier	AdultKeyword.voc	nsfw
+da-DK	ovos-media-classifier	AdultKeyword.voc	erotik
+da-DK	ovos-media-classifier	AdultKeyword.voc	erotisk
+da-DK	ovos-media-classifier	AdultKeyword.voc	striptease
+da-DK	ovos-media-classifier	AdultKeyword.voc	sexvideo
 de-DE	ovos-media-classifier	AdultKeyword.voc	18 plus
 de-DE	ovos-media-classifier	AdultKeyword.voc	ab 18
 de-DE	ovos-media-classifier	AdultKeyword.voc	porn
@@ -357161,13 +357226,19 @@ ca-ES	ovos-media-classifier	Alerts.voc	recordatoris
 ca-ES	ovos-media-classifier	Alerts.voc	temporitzador
 ca-ES	ovos-media-classifier	Alerts.voc	temporitzadors
 da-DK	ovos-media-classifier	Alerts.voc	alarm
+da-DK	ovos-media-classifier	Alerts.voc	alarmen
 da-DK	ovos-media-classifier	Alerts.voc	alarmer
 da-DK	ovos-media-classifier	Alerts.voc	alert
 da-DK	ovos-media-classifier	Alerts.voc	påmindelse
+da-DK	ovos-media-classifier	Alerts.voc	påmindelsen
 da-DK	ovos-media-classifier	Alerts.voc	påmindelser
 da-DK	ovos-media-classifier	Alerts.voc	timer
 da-DK	ovos-media-classifier	Alerts.voc	timere
+da-DK	ovos-media-classifier	Alerts.voc	timeren
 da-DK	ovos-media-classifier	Alerts.voc	væk mig
+da-DK	ovos-media-classifier	Alerts.voc	væk mig op
+da-DK	ovos-media-classifier	Alerts.voc	vækkeur
+da-DK	ovos-media-classifier	Alerts.voc	vækning
 de-DE	ovos-media-classifier	Alerts.voc	alarm
 de-DE	ovos-media-classifier	Alerts.voc	alarme
 de-DE	ovos-media-classifier	Alerts.voc	erinnerung
@@ -357495,6 +357566,9 @@ pt-PT	ovos-media-classifier	AmbientKeyword.voc	ambient noise
 pt-PT	ovos-media-classifier	AmbientKeyword.voc	ambient sounds
 ca-ES	ovos-media-classifier	AnimeKeyword.voc	ànime
 da-DK	ovos-media-classifier	AnimeKeyword.voc	anime
+da-DK	ovos-media-classifier	AnimeKeyword.voc	animé
+da-DK	ovos-media-classifier	AnimeKeyword.voc	japansk animation
+da-DK	ovos-media-classifier	AnimeKeyword.voc	japanske tegnefilm
 de-DE	ovos-media-classifier	AnimeKeyword.voc	anime
 en-US	ovos-media-classifier	AnimeKeyword.voc	anime
 en-US	ovos-media-classifier	AnimeKeyword.voc	animé
@@ -357654,6 +357728,10 @@ ca-ES	ovos-media-classifier	AudioDramaKeyword.voc	drama
 ca-ES	ovos-media-classifier	AudioDramaKeyword.voc	teatre
 da-DK	ovos-media-classifier	AudioDramaKeyword.voc	drama
 da-DK	ovos-media-classifier	AudioDramaKeyword.voc	teater
+da-DK	ovos-media-classifier	AudioDramaKeyword.voc	hørespil
+da-DK	ovos-media-classifier	AudioDramaKeyword.voc	radiospil
+da-DK	ovos-media-classifier	AudioDramaKeyword.voc	radioteater
+da-DK	ovos-media-classifier	AudioDramaKeyword.voc	lyddrama
 de-DE	ovos-media-classifier	AudioDramaKeyword.voc	drama
 de-DE	ovos-media-classifier	AudioDramaKeyword.voc	theater
 en-US	ovos-media-classifier	AudioDramaKeyword.voc	audio drama
@@ -357860,6 +357938,10 @@ ca-ES	ovos-media-classifier	CartoonKeyword.voc	animació
 ca-ES	ovos-media-classifier	CartoonKeyword.voc	dibuixos
 da-DK	ovos-media-classifier	CartoonKeyword.voc	tegnefilm
 da-DK	ovos-media-classifier	CartoonKeyword.voc	tegneserie
+da-DK	ovos-media-classifier	CartoonKeyword.voc	tegnefilmen
+da-DK	ovos-media-classifier	CartoonKeyword.voc	animationsfilm
+da-DK	ovos-media-classifier	CartoonKeyword.voc	animeret serie
+da-DK	ovos-media-classifier	CartoonKeyword.voc	børnetegnefilm
 de-DE	ovos-media-classifier	CartoonKeyword.voc	cartoon
 de-DE	ovos-media-classifier	CartoonKeyword.voc	zeichentrickfilm
 de-DE	ovos-media-classifier	CartoonKeyword.voc	cartoons
@@ -358156,6 +358238,10 @@ ca-ES	ovos-media-classifier	DocumentaryKeyword.voc	documental
 ca-ES	ovos-media-classifier	DocumentaryKeyword.voc	documentals
 da-DK	ovos-media-classifier	DocumentaryKeyword.voc	dokumentar
 da-DK	ovos-media-classifier	DocumentaryKeyword.voc	dokumentarfilm
+da-DK	ovos-media-classifier	DocumentaryKeyword.voc	dokumentaren
+da-DK	ovos-media-classifier	DocumentaryKeyword.voc	dokumentarer
+da-DK	ovos-media-classifier	DocumentaryKeyword.voc	dokumentarserie
+da-DK	ovos-media-classifier	DocumentaryKeyword.voc	doku
 de-DE	ovos-media-classifier	DocumentaryKeyword.voc	dokumentarfilm
 de-DE	ovos-media-classifier	DocumentaryKeyword.voc	dokumentation
 de-DE	ovos-media-classifier	DocumentaryKeyword.voc	dokumentarfilme
@@ -358210,6 +358296,12 @@ en-US	ovos-media-classifier	FeaturetteKeyword.voc	on set featurette
 en-US	ovos-media-classifier	FeaturetteKeyword.voc	production featurette
 ca-ES	ovos-media-classifier	GameKeyword.voc	jocs
 da-DK	ovos-media-classifier	GameKeyword.voc	spil
+da-DK	ovos-media-classifier	GameKeyword.voc	spillet
+da-DK	ovos-media-classifier	GameKeyword.voc	computerspil
+da-DK	ovos-media-classifier	GameKeyword.voc	computerspillet
+da-DK	ovos-media-classifier	GameKeyword.voc	videospil
+da-DK	ovos-media-classifier	GameKeyword.voc	videospillet
+da-DK	ovos-media-classifier	GameKeyword.voc	konsolspil
 de-DE	ovos-media-classifier	GameKeyword.voc	game
 de-DE	ovos-media-classifier	GameKeyword.voc	spiel
 de-DE	ovos-media-classifier	GameKeyword.voc	spiele
@@ -358232,6 +358324,9 @@ pt-BR	ovos-media-classifier	GameKeyword.voc	jogo
 pt-PT	ovos-media-classifier	GameKeyword.voc	jogo
 ca-ES	ovos-media-classifier	HentaiKeyword.voc	hentai
 da-DK	ovos-media-classifier	HentaiKeyword.voc	hentai
+da-DK	ovos-media-classifier	HentaiKeyword.voc	ecchi
+da-DK	ovos-media-classifier	HentaiKeyword.voc	rule34
+da-DK	ovos-media-classifier	HentaiKeyword.voc	rule 34
 de-DE	ovos-media-classifier	HentaiKeyword.voc	hentai
 en-US	ovos-media-classifier	HentaiKeyword.voc	hentai
 en-US	ovos-media-classifier	HentaiKeyword.voc	ecchi
@@ -358958,6 +359053,13 @@ pt-PT	ovos-media-classifier	ModSeason.voc	temporadas
 ca-ES	ovos-media-classifier	MovieKeyword.voc	film
 ca-ES	ovos-media-classifier	MovieKeyword.voc	pel·lícula
 da-DK	ovos-media-classifier	MovieKeyword.voc	film
+da-DK	ovos-media-classifier	MovieKeyword.voc	filmen
+da-DK	ovos-media-classifier	MovieKeyword.voc	filmene
+da-DK	ovos-media-classifier	MovieKeyword.voc	spillefilm
+da-DK	ovos-media-classifier	MovieKeyword.voc	biograffilm
+da-DK	ovos-media-classifier	MovieKeyword.voc	storfilm
+da-DK	ovos-media-classifier	MovieKeyword.voc	blockbuster
+da-DK	ovos-media-classifier	MovieKeyword.voc	biografen
 de-DE	ovos-media-classifier	MovieKeyword.voc	film
 de-DE	ovos-media-classifier	MovieKeyword.voc	movie
 en-US	ovos-media-classifier	MovieKeyword.voc	movie
@@ -358988,6 +359090,27 @@ ca-ES	ovos-media-classifier	MusicKeyword.voc	música
 da-DK	ovos-media-classifier	MusicKeyword.voc	lydspor
 da-DK	ovos-media-classifier	MusicKeyword.voc	musik
 da-DK	ovos-media-classifier	MusicKeyword.voc	sang
+da-DK	ovos-media-classifier	MusicKeyword.voc	musikken
+da-DK	ovos-media-classifier	MusicKeyword.voc	sangen
+da-DK	ovos-media-classifier	MusicKeyword.voc	sange
+da-DK	ovos-media-classifier	MusicKeyword.voc	nummer
+da-DK	ovos-media-classifier	MusicKeyword.voc	nummeret
+da-DK	ovos-media-classifier	MusicKeyword.voc	numre
+da-DK	ovos-media-classifier	MusicKeyword.voc	album
+da-DK	ovos-media-classifier	MusicKeyword.voc	albummet
+da-DK	ovos-media-classifier	MusicKeyword.voc	albums
+da-DK	ovos-media-classifier	MusicKeyword.voc	plade
+da-DK	ovos-media-classifier	MusicKeyword.voc	pladen
+da-DK	ovos-media-classifier	MusicKeyword.voc	plader
+da-DK	ovos-media-classifier	MusicKeyword.voc	vinyl
+da-DK	ovos-media-classifier	MusicKeyword.voc	lp
+da-DK	ovos-media-classifier	MusicKeyword.voc	ep
+da-DK	ovos-media-classifier	MusicKeyword.voc	melodi
+da-DK	ovos-media-classifier	MusicKeyword.voc	melodier
+da-DK	ovos-media-classifier	MusicKeyword.voc	hymne
+da-DK	ovos-media-classifier	MusicKeyword.voc	ballade
+da-DK	ovos-media-classifier	MusicKeyword.voc	hitsang
+da-DK	ovos-media-classifier	MusicKeyword.voc	soundtrack
 de-DE	ovos-media-classifier	MusicKeyword.voc	lied
 de-DE	ovos-media-classifier	MusicKeyword.voc	song
 de-DE	ovos-media-classifier	MusicKeyword.voc	musik
@@ -359094,6 +359217,15 @@ pt-PT	ovos-media-classifier	MusicVideoKeyword.voc	music video
 pt-PT	ovos-media-classifier	MusicVideoKeyword.voc	vídeo oficial
 ca-ES	ovos-media-classifier	NewsKeyword.voc	notícies
 da-DK	ovos-media-classifier	NewsKeyword.voc	nyheder
+da-DK	ovos-media-classifier	NewsKeyword.voc	nyhederne
+da-DK	ovos-media-classifier	NewsKeyword.voc	nyhedsudsendelse
+da-DK	ovos-media-classifier	NewsKeyword.voc	nyhedsoversigt
+da-DK	ovos-media-classifier	NewsKeyword.voc	nyhedsopdatering
+da-DK	ovos-media-classifier	NewsKeyword.voc	seneste nyt
+da-DK	ovos-media-classifier	NewsKeyword.voc	overskrifter
+da-DK	ovos-media-classifier	NewsKeyword.voc	overskrifterne
+da-DK	ovos-media-classifier	NewsKeyword.voc	dagens nyheder
+da-DK	ovos-media-classifier	NewsKeyword.voc	tophistorier
 de-DE	ovos-media-classifier	NewsKeyword.voc	news
 de-DE	ovos-media-classifier	NewsKeyword.voc	nachrichten
 en-US	ovos-media-classifier	NewsKeyword.voc	news
@@ -359152,6 +359284,11 @@ da-DK	ovos-media-classifier	Play.voc	læs
 da-DK	ovos-media-classifier	Play.voc	spil
 da-DK	ovos-media-classifier	Play.voc	start
 da-DK	ovos-media-classifier	Play.voc	søg
+da-DK	ovos-media-classifier	Play.voc	afspil
+da-DK	ovos-media-classifier	Play.voc	sæt på
+da-DK	ovos-media-classifier	Play.voc	smid på
+da-DK	ovos-media-classifier	Play.voc	tænd for
+da-DK	ovos-media-classifier	Play.voc	binge
 de-DE	ovos-media-classifier	Play.voc	lese
 de-DE	ovos-media-classifier	Play.voc	lies
 de-DE	ovos-media-classifier	Play.voc	spiel
@@ -359313,6 +359450,8 @@ ca-ES	ovos-media-classifier	PodcastKeyword.voc	pòdcast
 ca-ES	ovos-media-classifier	PodcastKeyword.voc	pòdcasts
 da-DK	ovos-media-classifier	PodcastKeyword.voc	podcast
 da-DK	ovos-media-classifier	PodcastKeyword.voc	podcasts
+da-DK	ovos-media-classifier	PodcastKeyword.voc	podcasten
+da-DK	ovos-media-classifier	PodcastKeyword.voc	pod
 de-DE	ovos-media-classifier	PodcastKeyword.voc	podcast
 en-US	ovos-media-classifier	PodcastKeyword.voc	podcast
 en-US	ovos-media-classifier	PodcastKeyword.voc	podcasts
@@ -359336,6 +359475,12 @@ ca-ES	ovos-media-classifier	RadioKeyword.voc	ràdio
 ca-ES	ovos-media-classifier	RadioKeyword.voc	ràdio per internet
 da-DK	ovos-media-classifier	RadioKeyword.voc	internet radio
 da-DK	ovos-media-classifier	RadioKeyword.voc	radio
+da-DK	ovos-media-classifier	RadioKeyword.voc	radioen
+da-DK	ovos-media-classifier	RadioKeyword.voc	radiostation
+da-DK	ovos-media-classifier	RadioKeyword.voc	radiokanal
+da-DK	ovos-media-classifier	RadioKeyword.voc	netradio
+da-DK	ovos-media-classifier	RadioKeyword.voc	fm radio
+da-DK	ovos-media-classifier	RadioKeyword.voc	radioprogram
 de-DE	ovos-media-classifier	RadioKeyword.voc	internetradio
 de-DE	ovos-media-classifier	RadioKeyword.voc	radio
 en-US	ovos-media-classifier	RadioKeyword.voc	radio
@@ -359394,6 +359539,7 @@ ca-ES	ovos-media-classifier	Resume.voc	reprèn
 ca-ES	ovos-media-classifier	Resume.voc	continua
 ca-ES	ovos-media-classifier	Resume.voc	segueix
 da-DK	ovos-media-classifier	Resume.voc	genoptag
+da-DK	ovos-media-classifier	Resume.voc	fortsæt
 de-DE	ovos-media-classifier	Resume.voc	pause beenden
 de-DE	ovos-media-classifier	Resume.voc	spiele weiter
 en-US	ovos-media-classifier	Resume.voc	resume
@@ -359423,6 +359569,16 @@ da-DK	ovos-media-classifier	SeriesKeyword.voc	episode
 da-DK	ovos-media-classifier	SeriesKeyword.voc	episoder
 da-DK	ovos-media-classifier	SeriesKeyword.voc	serie
 da-DK	ovos-media-classifier	SeriesKeyword.voc	tv-show
+da-DK	ovos-media-classifier	SeriesKeyword.voc	afsnit
+da-DK	ovos-media-classifier	SeriesKeyword.voc	serien
+da-DK	ovos-media-classifier	SeriesKeyword.voc	serier
+da-DK	ovos-media-classifier	SeriesKeyword.voc	tv-serie
+da-DK	ovos-media-classifier	SeriesKeyword.voc	tv-serien
+da-DK	ovos-media-classifier	SeriesKeyword.voc	webserie
+da-DK	ovos-media-classifier	SeriesKeyword.voc	showet
+da-DK	ovos-media-classifier	SeriesKeyword.voc	sitcom
+da-DK	ovos-media-classifier	SeriesKeyword.voc	miniserie
+da-DK	ovos-media-classifier	SeriesKeyword.voc	bokssæt
 de-DE	ovos-media-classifier	SeriesKeyword.voc	fernsehsendung
 de-DE	ovos-media-classifier	SeriesKeyword.voc	tv show
 de-DE	ovos-media-classifier	SeriesKeyword.voc	folge
@@ -359477,6 +359633,8 @@ pt-PT	ovos-media-classifier	SeriesKeyword.voc	programa televisivo
 pt-PT	ovos-media-classifier	SeriesKeyword.voc	serie
 ca-ES	ovos-media-classifier	ShortKeyword.voc	curt
 da-DK	ovos-media-classifier	ShortKeyword.voc	kort
+da-DK	ovos-media-classifier	ShortKeyword.voc	kortfilm
+da-DK	ovos-media-classifier	ShortKeyword.voc	kortfilmen
 de-DE	ovos-media-classifier	ShortKeyword.voc	kurz
 en-US	ovos-media-classifier	ShortKeyword.voc	short
 en-US	ovos-media-classifier	ShortKeyword.voc	shorts
@@ -359495,6 +359653,8 @@ pt-PT	ovos-media-classifier	ShortKeyword.voc	curta
 pt-PT	ovos-media-classifier	ShortKeyword.voc	curto
 ca-ES	ovos-media-classifier	SilentKeyword.voc	silenci
 da-DK	ovos-media-classifier	SilentKeyword.voc	stille
+da-DK	ovos-media-classifier	SilentKeyword.voc	stumfilm
+da-DK	ovos-media-classifier	SilentKeyword.voc	stumfilmen
 de-DE	ovos-media-classifier	SilentKeyword.voc	still
 en-US	ovos-media-classifier	SilentKeyword.voc	silent
 en-US	ovos-media-classifier	SilentKeyword.voc	silent film
@@ -359828,6 +359988,11 @@ ca-ES	ovos-media-classifier	TVKeyword.voc	canal
 da-DK	ovos-media-classifier	TVKeyword.voc	tv
 da-DK	ovos-media-classifier	TVKeyword.voc	kanal
 da-DK	ovos-media-classifier	TVKeyword.voc	television
+da-DK	ovos-media-classifier	TVKeyword.voc	fjernsyn
+da-DK	ovos-media-classifier	TVKeyword.voc	fjernsynet
+da-DK	ovos-media-classifier	TVKeyword.voc	på tv
+da-DK	ovos-media-classifier	TVKeyword.voc	i fjernsynet
+da-DK	ovos-media-classifier	TVKeyword.voc	tv-kanal
 de-DE	ovos-media-classifier	TVKeyword.voc	fernsehen
 de-DE	ovos-media-classifier	TVKeyword.voc	tv
 de-DE	ovos-media-classifier	TVKeyword.voc	kanal
@@ -359869,6 +360034,10 @@ en-US	ovos-media-classifier	TeaserKeyword.voc	teasers
 en-US	ovos-media-classifier	TeaserKeyword.voc	teaser trailer
 ca-ES	ovos-media-classifier	TrailerKeyword.voc	tràiler
 da-DK	ovos-media-classifier	TrailerKeyword.voc	trailer
+da-DK	ovos-media-classifier	TrailerKeyword.voc	traileren
+da-DK	ovos-media-classifier	TrailerKeyword.voc	trailere
+da-DK	ovos-media-classifier	TrailerKeyword.voc	forhåndsvisning
+da-DK	ovos-media-classifier	TrailerKeyword.voc	smugkig
 de-DE	ovos-media-classifier	TrailerKeyword.voc	trailer
 en-US	ovos-media-classifier	TrailerKeyword.voc	trailer
 en-US	ovos-media-classifier	TrailerKeyword.voc	trailers
@@ -360087,6 +360256,10 @@ pt-PT	ovos-media-classifier	VerbVideo.voc	vê
 pt-PT	ovos-media-classifier	VerbVideo.voc	assistir
 ca-ES	ovos-media-classifier	VideoKeyword.voc	vídeo
 da-DK	ovos-media-classifier	VideoKeyword.voc	video
+da-DK	ovos-media-classifier	VideoKeyword.voc	videoen
+da-DK	ovos-media-classifier	VideoKeyword.voc	videoer
+da-DK	ovos-media-classifier	VideoKeyword.voc	klip
+da-DK	ovos-media-classifier	VideoKeyword.voc	klippet
 de-DE	ovos-media-classifier	VideoKeyword.voc	video
 en-US	ovos-media-classifier	VideoKeyword.voc	video
 en-US	ovos-media-classifier	VideoKeyword.voc	videos
@@ -368237,6 +368410,10 @@ ca-ES	ovos-media-classifier	audio_only.voc	sols àudio
 da-DK	ovos-media-classifier	audio_only.voc	ingen video
 da-DK	ovos-media-classifier	audio_only.voc	kun audio
 da-DK	ovos-media-classifier	audio_only.voc	kun lyd
+da-DK	ovos-media-classifier	audio_only.voc	kun lyden
+da-DK	ovos-media-classifier	audio_only.voc	lyd kun
+da-DK	ovos-media-classifier	audio_only.voc	uden billede
+da-DK	ovos-media-classifier	audio_only.voc	uden video
 de-DE	ovos-media-classifier	audio_only.voc	nur audio
 de-DE	ovos-media-classifier	audio_only.voc	kein ton
 de-DE	ovos-media-classifier	audio_only.voc	kein video
@@ -379851,26 +380028,81 @@ ca-ES	ovos-media-classifier	featured.intent	toca sa{media} destacat
 ca-ES	ovos-media-classifier	featured.intent	toca {media} destacada
 ca-ES	ovos-media-classifier	featured.intent	toca {media} destacat
 da-DK	ovos-media-classifier	featured.intent	display fremhævede {media}
-da-DK	ovos-media-classifier	featured.intent	vis {media} afspilningsliste
-da-DK	ovos-media-classifier	featured.intent	vis {media} katalog
-da-DK	ovos-media-classifier	featured.intent	vis {media} samling
 da-DK	ovos-media-classifier	featured.intent	vis fremhævede {media}
+da-DK	ovos-media-classifier	featured.intent	vis fremhævede {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	vis fremhævede {media} katalog
+da-DK	ovos-media-classifier	featured.intent	vis fremhævede {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	vis fremhævede {media} samling
+da-DK	ovos-media-classifier	featured.intent	vis fremhævede {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	vis udvalgt {media}
 da-DK	ovos-media-classifier	featured.intent	vis udvalgt {media} afspilningsliste
 da-DK	ovos-media-classifier	featured.intent	vis udvalgt {media} katalog
+da-DK	ovos-media-classifier	featured.intent	vis udvalgt {media} kataloget
 da-DK	ovos-media-classifier	featured.intent	vis udvalgt {media} samling
-da-DK	ovos-media-classifier	featured.intent	visning {media} afspilningsliste
-da-DK	ovos-media-classifier	featured.intent	visning {media} katalog
-da-DK	ovos-media-classifier	featured.intent	visning {media} samling
+da-DK	ovos-media-classifier	featured.intent	vis udvalgt {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	vis udvalgte {media}
+da-DK	ovos-media-classifier	featured.intent	vis udvalgte {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	vis udvalgte {media} katalog
+da-DK	ovos-media-classifier	featured.intent	vis udvalgte {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	vis udvalgte {media} samling
+da-DK	ovos-media-classifier	featured.intent	vis udvalgte {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	vis {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	vis {media} katalog
+da-DK	ovos-media-classifier	featured.intent	vis {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	vis {media} samling
+da-DK	ovos-media-classifier	featured.intent	vis {media} samlingen
 da-DK	ovos-media-classifier	featured.intent	visning udvalgt {media} afspilningsliste
 da-DK	ovos-media-classifier	featured.intent	visning udvalgt {media} katalog
 da-DK	ovos-media-classifier	featured.intent	visning udvalgt {media} samling
-da-DK	ovos-media-classifier	featured.intent	åben {media} afspilningsliste
-da-DK	ovos-media-classifier	featured.intent	åben {media} katalog
-da-DK	ovos-media-classifier	featured.intent	åben {media} samling
+da-DK	ovos-media-classifier	featured.intent	visning {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	visning {media} katalog
+da-DK	ovos-media-classifier	featured.intent	visning {media} samling
 da-DK	ovos-media-classifier	featured.intent	åben fremhævede {media}
+da-DK	ovos-media-classifier	featured.intent	åben fremhævede {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åben fremhævede {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åben fremhævede {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åben fremhævede {media} samling
+da-DK	ovos-media-classifier	featured.intent	åben fremhævede {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åben udvalgt {media}
 da-DK	ovos-media-classifier	featured.intent	åben udvalgt {media} afspilningsliste
 da-DK	ovos-media-classifier	featured.intent	åben udvalgt {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åben udvalgt {media} kataloget
 da-DK	ovos-media-classifier	featured.intent	åben udvalgt {media} samling
+da-DK	ovos-media-classifier	featured.intent	åben udvalgt {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åben udvalgte {media}
+da-DK	ovos-media-classifier	featured.intent	åben udvalgte {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åben udvalgte {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åben udvalgte {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åben udvalgte {media} samling
+da-DK	ovos-media-classifier	featured.intent	åben udvalgte {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åben {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åben {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åben {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åben {media} samling
+da-DK	ovos-media-classifier	featured.intent	åben {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åbn fremhævede {media}
+da-DK	ovos-media-classifier	featured.intent	åbn fremhævede {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åbn fremhævede {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åbn fremhævede {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åbn fremhævede {media} samling
+da-DK	ovos-media-classifier	featured.intent	åbn fremhævede {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgt {media}
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgt {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgt {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgt {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgt {media} samling
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgt {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgte {media}
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgte {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgte {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgte {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgte {media} samling
+da-DK	ovos-media-classifier	featured.intent	åbn udvalgte {media} samlingen
+da-DK	ovos-media-classifier	featured.intent	åbn {media} afspilningsliste
+da-DK	ovos-media-classifier	featured.intent	åbn {media} katalog
+da-DK	ovos-media-classifier	featured.intent	åbn {media} kataloget
+da-DK	ovos-media-classifier	featured.intent	åbn {media} samling
+da-DK	ovos-media-classifier	featured.intent	åbn {media} samlingen
 de-DE	ovos-media-classifier	featured.intent	anzeigen vorgestellte {medien}
 de-DE	ovos-media-classifier	featured.intent	zeige {medien} katalog
 de-DE	ovos-media-classifier	featured.intent	zeige {medien} sammlung
@@ -391486,14 +391718,20 @@ ca-ES	ovos-media-classifier	media_stop.intent	para ses àudio
 ca-ES	ovos-media-classifier	media_stop.intent	para't
 ca-ES	ovos-media-classifier	media_stop.intent	para-ho tot
 ca-ES	ovos-media-classifier	media_stop.intent	prou
+da-DK	ovos-media-classifier	media_stop.intent	sluk musikken
 da-DK	ovos-media-classifier	media_stop.intent	stop
 da-DK	ovos-media-classifier	media_stop.intent	stop afspilning
+da-DK	ovos-media-classifier	media_stop.intent	stop afspilningen
 da-DK	ovos-media-classifier	media_stop.intent	stop alt
+da-DK	ovos-media-classifier	media_stop.intent	stop det hele
 da-DK	ovos-media-classifier	media_stop.intent	stop film
+da-DK	ovos-media-classifier	media_stop.intent	stop filmen
 da-DK	ovos-media-classifier	media_stop.intent	stop medie
 da-DK	ovos-media-classifier	media_stop.intent	stop medieafspilning
 da-DK	ovos-media-classifier	media_stop.intent	stop musik
+da-DK	ovos-media-classifier	media_stop.intent	stop musikken
 da-DK	ovos-media-classifier	media_stop.intent	stop støj
+da-DK	ovos-media-classifier	media_stop.intent	stop støjen
 de-DE	ovos-media-classifier	media_stop.intent	stoppe film
 de-DE	ovos-media-classifier	media_stop.intent	stoppe filme
 de-DE	ovos-media-classifier	media_stop.intent	stoppe lärm
@@ -405973,6 +406211,29 @@ ca-ES	ovos-media-classifier	open.intent	obre sa reproductor musical
 ca-ES	ovos-media-classifier	open.intent	obre sa reproductor mèdia
 ca-ES	ovos-media-classifier	open.intent	obre sa reproductor música
 ca-ES	ovos-media-classifier	open.intent	obre sa reproductor vídeo
+da-DK	ovos-media-classifier	open.intent	vis o c p
+da-DK	ovos-media-classifier	open.intent	vis o c p hjemmeside
+da-DK	ovos-media-classifier	open.intent	vis o c p hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	vis o c p menu
+da-DK	ovos-media-classifier	open.intent	vis ocp
+da-DK	ovos-media-classifier	open.intent	vis ocp hjemmeside
+da-DK	ovos-media-classifier	open.intent	vis ocp hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	vis ocp menu
+da-DK	ovos-media-classifier	open.intent	vis common play menu
+da-DK	ovos-media-classifier	open.intent	vis fælles afspilning menu
+da-DK	ovos-media-classifier	open.intent	vis gui katalog
+da-DK	ovos-media-classifier	open.intent	vis gui menu
+da-DK	ovos-media-classifier	open.intent	vis medie katalog
+da-DK	ovos-media-classifier	open.intent	vis medie menu
+da-DK	ovos-media-classifier	open.intent	vis medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	vis musik katalog
+da-DK	ovos-media-classifier	open.intent	vis musik menu
+da-DK	ovos-media-classifier	open.intent	vis open voice os afspiller menu
+da-DK	ovos-media-classifier	open.intent	vis open voice os medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	vis ovos afspiller menu
+da-DK	ovos-media-classifier	open.intent	vis ovos medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	vis video katalog
+da-DK	ovos-media-classifier	open.intent	vis video menu
 da-DK	ovos-media-classifier	open.intent	åben o c p
 da-DK	ovos-media-classifier	open.intent	åben o c p afspiller
 da-DK	ovos-media-classifier	open.intent	åben o c p hjemmeside
@@ -405985,8 +406246,14 @@ da-DK	ovos-media-classifier	open.intent	åben ocp hjemmeside
 da-DK	ovos-media-classifier	open.intent	åben ocp hjemmeskærm
 da-DK	ovos-media-classifier	open.intent	åben ocp medieafspiller
 da-DK	ovos-media-classifier	open.intent	åben ocp menu
+da-DK	ovos-media-classifier	open.intent	åben afspilleren
 da-DK	ovos-media-classifier	open.intent	åben common afspiller
 da-DK	ovos-media-classifier	open.intent	åben common medieafspiller
+da-DK	ovos-media-classifier	open.intent	åben common play
+da-DK	ovos-media-classifier	open.intent	åben common play hjemmeside
+da-DK	ovos-media-classifier	open.intent	åben common play hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åben common play menu
+da-DK	ovos-media-classifier	open.intent	åben fælles afspilning
 da-DK	ovos-media-classifier	open.intent	åben fælles afspilning hjemmeside
 da-DK	ovos-media-classifier	open.intent	åben fælles afspilning hjemmeskærm
 da-DK	ovos-media-classifier	open.intent	åben fælles afspilning menu
@@ -406001,14 +406268,30 @@ da-DK	ovos-media-classifier	open.intent	åben medie afspilning
 da-DK	ovos-media-classifier	open.intent	åben medie færdigheder
 da-DK	ovos-media-classifier	open.intent	åben medie katalog
 da-DK	ovos-media-classifier	open.intent	åben medie menu
+da-DK	ovos-media-classifier	open.intent	åben medieafspiller
+da-DK	ovos-media-classifier	open.intent	åben medieafspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åben medieafspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åben medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	åben medieafspilleren
+da-DK	ovos-media-classifier	open.intent	åben mediekataloget
 da-DK	ovos-media-classifier	open.intent	åben musik afspiller
 da-DK	ovos-media-classifier	open.intent	åben musik afspilning
 da-DK	ovos-media-classifier	open.intent	åben musik færdigheder
 da-DK	ovos-media-classifier	open.intent	åben musik katalog
 da-DK	ovos-media-classifier	open.intent	åben musik menu
+da-DK	ovos-media-classifier	open.intent	åben musikkataloget
 da-DK	ovos-media-classifier	open.intent	åben open voice os afspiller
+da-DK	ovos-media-classifier	open.intent	åben open voice os afspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åben open voice os afspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åben open voice os afspiller menu
 da-DK	ovos-media-classifier	open.intent	åben open voice os medieafspiller
+da-DK	ovos-media-classifier	open.intent	åben open voice os medieafspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åben open voice os medieafspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åben open voice os medieafspiller menu
 da-DK	ovos-media-classifier	open.intent	åben ovos afspiller
+da-DK	ovos-media-classifier	open.intent	åben ovos afspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åben ovos afspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åben ovos afspiller menu
 da-DK	ovos-media-classifier	open.intent	åben ovos almindelig afspilning hjemmeside
 da-DK	ovos-media-classifier	open.intent	åben ovos almindelig afspilning hjemmeskærm
 da-DK	ovos-media-classifier	open.intent	åben ovos almindelig afspilning menu
@@ -406022,10 +406305,72 @@ da-DK	ovos-media-classifier	open.intent	åben video afspilning
 da-DK	ovos-media-classifier	open.intent	åben video færdigheder
 da-DK	ovos-media-classifier	open.intent	åben video katalog
 da-DK	ovos-media-classifier	open.intent	åben video menu
+da-DK	ovos-media-classifier	open.intent	åben videokataloget
 da-DK	ovos-media-classifier	open.intent	åben åben stemme os almindeligt spil
 da-DK	ovos-media-classifier	open.intent	åben åben voice os-afspiller hjemmeside
 da-DK	ovos-media-classifier	open.intent	åben åben voice os-afspiller hjemmeskærm
 da-DK	ovos-media-classifier	open.intent	åben åben voice os-afspiller menu
+da-DK	ovos-media-classifier	open.intent	åbn o c p
+da-DK	ovos-media-classifier	open.intent	åbn o c p hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn o c p hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn o c p menu
+da-DK	ovos-media-classifier	open.intent	åbn ocp
+da-DK	ovos-media-classifier	open.intent	åbn ocp hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn ocp hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn ocp menu
+da-DK	ovos-media-classifier	open.intent	åbn afspilleren
+da-DK	ovos-media-classifier	open.intent	åbn common play
+da-DK	ovos-media-classifier	open.intent	åbn common play hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn common play hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn common play menu
+da-DK	ovos-media-classifier	open.intent	åbn fælles afspilning
+da-DK	ovos-media-classifier	open.intent	åbn fælles afspilning hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn fælles afspilning hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn fælles afspilning menu
+da-DK	ovos-media-classifier	open.intent	åbn gui afspiller
+da-DK	ovos-media-classifier	open.intent	åbn gui afspilning
+da-DK	ovos-media-classifier	open.intent	åbn gui færdigheder
+da-DK	ovos-media-classifier	open.intent	åbn gui katalog
+da-DK	ovos-media-classifier	open.intent	åbn gui menu
+da-DK	ovos-media-classifier	open.intent	åbn medie afspiller
+da-DK	ovos-media-classifier	open.intent	åbn medie afspilning
+da-DK	ovos-media-classifier	open.intent	åbn medie færdigheder
+da-DK	ovos-media-classifier	open.intent	åbn medie katalog
+da-DK	ovos-media-classifier	open.intent	åbn medie menu
+da-DK	ovos-media-classifier	open.intent	åbn medieafspiller
+da-DK	ovos-media-classifier	open.intent	åbn medieafspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn medieafspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	åbn medieafspilleren
+da-DK	ovos-media-classifier	open.intent	åbn mediekataloget
+da-DK	ovos-media-classifier	open.intent	åbn musik afspiller
+da-DK	ovos-media-classifier	open.intent	åbn musik afspilning
+da-DK	ovos-media-classifier	open.intent	åbn musik færdigheder
+da-DK	ovos-media-classifier	open.intent	åbn musik katalog
+da-DK	ovos-media-classifier	open.intent	åbn musik menu
+da-DK	ovos-media-classifier	open.intent	åbn musikkataloget
+da-DK	ovos-media-classifier	open.intent	åbn open voice os afspiller
+da-DK	ovos-media-classifier	open.intent	åbn open voice os afspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn open voice os afspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn open voice os afspiller menu
+da-DK	ovos-media-classifier	open.intent	åbn open voice os medieafspiller
+da-DK	ovos-media-classifier	open.intent	åbn open voice os medieafspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn open voice os medieafspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn open voice os medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	åbn ovos afspiller
+da-DK	ovos-media-classifier	open.intent	åbn ovos afspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn ovos afspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn ovos afspiller menu
+da-DK	ovos-media-classifier	open.intent	åbn ovos medieafspiller
+da-DK	ovos-media-classifier	open.intent	åbn ovos medieafspiller hjemmeside
+da-DK	ovos-media-classifier	open.intent	åbn ovos medieafspiller hjemmeskærm
+da-DK	ovos-media-classifier	open.intent	åbn ovos medieafspiller menu
+da-DK	ovos-media-classifier	open.intent	åbn video afspiller
+da-DK	ovos-media-classifier	open.intent	åbn video afspilning
+da-DK	ovos-media-classifier	open.intent	åbn video færdigheder
+da-DK	ovos-media-classifier	open.intent	åbn video katalog
+da-DK	ovos-media-classifier	open.intent	åbn video menu
+da-DK	ovos-media-classifier	open.intent	åbn videokataloget
 de-DE	ovos-media-classifier	open.intent	öffne common play
 de-DE	ovos-media-classifier	open.intent	öffne common play homescreen
 de-DE	ovos-media-classifier	open.intent	öffne common play menü
@@ -407683,11 +408028,33 @@ ca-ES	ovos-media-classifier	pause.intent	pausa sa reproducció
 ca-ES	ovos-media-classifier	pause.intent	pausa sa vídeo
 da-DK	ovos-media-classifier	pause.intent	pause
 da-DK	ovos-media-classifier	pause.intent	pause afspilning
+da-DK	ovos-media-classifier	pause.intent	pause afspilningen
+da-DK	ovos-media-classifier	pause.intent	pause film
+da-DK	ovos-media-classifier	pause.intent	pause filmen
 da-DK	ovos-media-classifier	pause.intent	pause medier
+da-DK	ovos-media-classifier	pause.intent	pause medierne
 da-DK	ovos-media-classifier	pause.intent	pause musik
+da-DK	ovos-media-classifier	pause.intent	pause musikken
+da-DK	ovos-media-classifier	pause.intent	pause nummer
+da-DK	ovos-media-classifier	pause.intent	pause nummeret
 da-DK	ovos-media-classifier	pause.intent	pause sang
+da-DK	ovos-media-classifier	pause.intent	pause sangen
+da-DK	ovos-media-classifier	pause.intent	pause spil
+da-DK	ovos-media-classifier	pause.intent	pause spillet
 da-DK	ovos-media-classifier	pause.intent	pause spor
+da-DK	ovos-media-classifier	pause.intent	pause sporet
 da-DK	ovos-media-classifier	pause.intent	pause video
+da-DK	ovos-media-classifier	pause.intent	pause videoen
+da-DK	ovos-media-classifier	pause.intent	sæt afspilningen på pause
+da-DK	ovos-media-classifier	pause.intent	sæt filmen på pause
+da-DK	ovos-media-classifier	pause.intent	sæt medierne på pause
+da-DK	ovos-media-classifier	pause.intent	sæt musikken på pause
+da-DK	ovos-media-classifier	pause.intent	sæt nummeret på pause
+da-DK	ovos-media-classifier	pause.intent	sæt på pause
+da-DK	ovos-media-classifier	pause.intent	sæt sangen på pause
+da-DK	ovos-media-classifier	pause.intent	sæt spillet på pause
+da-DK	ovos-media-classifier	pause.intent	sæt sporet på pause
+da-DK	ovos-media-classifier	pause.intent	sæt videoen på pause
 de-DE	ovos-media-classifier	pause.intent	pause
 de-DE	ovos-media-classifier	pause.intent	pause lied
 de-DE	ovos-media-classifier	pause.intent	pause medien
@@ -416511,27 +416878,66 @@ ca-ES	ovos-media-classifier	prev.intent	àudio previ
 ca-ES	ovos-media-classifier	prev.intent	àudio prèvia
 ca-ES	ovos-media-classifier	prev.intent	àudio últim
 ca-ES	ovos-media-classifier	prev.intent	àudio última
+da-DK	ovos-media-classifier	prev.intent	afspil den forrige
+da-DK	ovos-media-classifier	prev.intent	afspil det forrige
 da-DK	ovos-media-classifier	prev.intent	afspil forrige
+da-DK	ovos-media-classifier	prev.intent	afspil forrige film
 da-DK	ovos-media-classifier	prev.intent	afspil forrige medie
 da-DK	ovos-media-classifier	prev.intent	afspil forrige medier
+da-DK	ovos-media-classifier	prev.intent	afspil forrige melodi
 da-DK	ovos-media-classifier	prev.intent	afspil forrige musik
+da-DK	ovos-media-classifier	prev.intent	afspil forrige nummer
 da-DK	ovos-media-classifier	prev.intent	afspil forrige sang
 da-DK	ovos-media-classifier	prev.intent	afspil forrige spor
 da-DK	ovos-media-classifier	prev.intent	afspil forrige video
 da-DK	ovos-media-classifier	prev.intent	forrige
 da-DK	ovos-media-classifier	prev.intent	forrige film
+da-DK	ovos-media-classifier	prev.intent	forrige medie
 da-DK	ovos-media-classifier	prev.intent	forrige medier
 da-DK	ovos-media-classifier	prev.intent	forrige melodi
 da-DK	ovos-media-classifier	prev.intent	forrige musik
+da-DK	ovos-media-classifier	prev.intent	forrige nummer
 da-DK	ovos-media-classifier	prev.intent	forrige sang
 da-DK	ovos-media-classifier	prev.intent	forrige spor
 da-DK	ovos-media-classifier	prev.intent	forrige video
+da-DK	ovos-media-classifier	prev.intent	gå et tilbage
+da-DK	ovos-media-classifier	prev.intent	gå til den forrige
+da-DK	ovos-media-classifier	prev.intent	gå til det forrige
+da-DK	ovos-media-classifier	prev.intent	gå til forrige film
+da-DK	ovos-media-classifier	prev.intent	gå til forrige medie
+da-DK	ovos-media-classifier	prev.intent	gå til forrige melodi
+da-DK	ovos-media-classifier	prev.intent	gå til forrige musik
+da-DK	ovos-media-classifier	prev.intent	gå til forrige nummer
+da-DK	ovos-media-classifier	prev.intent	gå til forrige sang
+da-DK	ovos-media-classifier	prev.intent	gå til forrige spor
+da-DK	ovos-media-classifier	prev.intent	gå til forrige video
 da-DK	ovos-media-classifier	prev.intent	gå tilbage
-da-DK	ovos-media-classifier	prev.intent	gå tilbage en medie
-da-DK	ovos-media-classifier	prev.intent	gå tilbage en musik
+da-DK	ovos-media-classifier	prev.intent	gå tilbage en film
+da-DK	ovos-media-classifier	prev.intent	gå tilbage en melodi
 da-DK	ovos-media-classifier	prev.intent	gå tilbage en sang
-da-DK	ovos-media-classifier	prev.intent	gå tilbage en spor
 da-DK	ovos-media-classifier	prev.intent	gå tilbage en video
+da-DK	ovos-media-classifier	prev.intent	gå tilbage et medie
+da-DK	ovos-media-classifier	prev.intent	gå tilbage et nummer
+da-DK	ovos-media-classifier	prev.intent	gå tilbage et spor
+da-DK	ovos-media-classifier	prev.intent	skift til forrige film
+da-DK	ovos-media-classifier	prev.intent	skift til forrige medie
+da-DK	ovos-media-classifier	prev.intent	skift til forrige melodi
+da-DK	ovos-media-classifier	prev.intent	skift til forrige musik
+da-DK	ovos-media-classifier	prev.intent	skift til forrige nummer
+da-DK	ovos-media-classifier	prev.intent	skift til forrige sang
+da-DK	ovos-media-classifier	prev.intent	skift til forrige spor
+da-DK	ovos-media-classifier	prev.intent	skift til forrige video
+da-DK	ovos-media-classifier	prev.intent	spil den forrige
+da-DK	ovos-media-classifier	prev.intent	spil det forrige
+da-DK	ovos-media-classifier	prev.intent	spil forrige film
+da-DK	ovos-media-classifier	prev.intent	spil forrige medie
+da-DK	ovos-media-classifier	prev.intent	spil forrige melodi
+da-DK	ovos-media-classifier	prev.intent	spil forrige musik
+da-DK	ovos-media-classifier	prev.intent	spil forrige nummer
+da-DK	ovos-media-classifier	prev.intent	spil forrige sang
+da-DK	ovos-media-classifier	prev.intent	spil forrige spor
+da-DK	ovos-media-classifier	prev.intent	spil forrige video
+da-DK	ovos-media-classifier	prev.intent	spol tilbage til forrige
 da-DK	ovos-media-classifier	prev.intent	tidligere
 de-DE	ovos-media-classifier	prev.intent	vorheriges
 de-DE	ovos-media-classifier	prev.intent	gehe ein lied zurück
@@ -420565,11 +420971,24 @@ ca-ES	ovos-media-classifier	read.intent	llig s'àudio llibre {query}
 ca-ES	ovos-media-classifier	read.intent	llig s'àudiollibre {query}
 ca-ES	ovos-media-classifier	read.intent	llig {query}
 ca-ES	ovos-media-classifier	read.intent	llig àudio llibre {query}
+da-DK	ovos-media-classifier	read.intent	afspil lydbogen {query}
 da-DK	ovos-media-classifier	read.intent	læs bog {query}
+da-DK	ovos-media-classifier	read.intent	læs bogen {query}
+da-DK	ovos-media-classifier	read.intent	læs højt fra bog {query}
+da-DK	ovos-media-classifier	read.intent	læs højt fra bogen {query}
+da-DK	ovos-media-classifier	read.intent	læs højt fra lydbog {query}
+da-DK	ovos-media-classifier	read.intent	læs højt fra lydbogen {query}
 da-DK	ovos-media-classifier	read.intent	læs lydbog {query}
+da-DK	ovos-media-classifier	read.intent	læs lydbogen {query}
+da-DK	ovos-media-classifier	read.intent	læs op bog {query}
+da-DK	ovos-media-classifier	read.intent	læs op bogen {query}
+da-DK	ovos-media-classifier	read.intent	læs op lydbog {query}
+da-DK	ovos-media-classifier	read.intent	læs op lydbogen {query}
 da-DK	ovos-media-classifier	read.intent	læs {query}
 da-DK	ovos-media-classifier	read.intent	læs {query} bog
+da-DK	ovos-media-classifier	read.intent	læs {query} højt
 da-DK	ovos-media-classifier	read.intent	læs {query} lydbog
+da-DK	ovos-media-classifier	read.intent	læs {query} op
 de-DE	ovos-media-classifier	read.intent	lese buch {query}
 de-DE	ovos-media-classifier	read.intent	lese hörbuch {query}
 de-DE	ovos-media-classifier	read.intent	lese {query}
@@ -433914,26 +434333,103 @@ ca-ES	ovos-media-classifier	resume.intent	reprén sa pista
 ca-ES	ovos-media-classifier	resume.intent	reprén sa reproducció
 ca-ES	ovos-media-classifier	resume.intent	reprén sa vídeo
 ca-ES	ovos-media-classifier	resume.intent	segueix
+da-DK	ovos-media-classifier	resume.intent	afspil
+da-DK	ovos-media-classifier	resume.intent	afspil igen
+da-DK	ovos-media-classifier	resume.intent	fortsæt
 da-DK	ovos-media-classifier	resume.intent	fortsæt afspilning
+da-DK	ovos-media-classifier	resume.intent	fortsæt afspilningen
+da-DK	ovos-media-classifier	resume.intent	fortsæt film
+da-DK	ovos-media-classifier	resume.intent	fortsæt filmen
+da-DK	ovos-media-classifier	resume.intent	fortsæt med afspilningen
+da-DK	ovos-media-classifier	resume.intent	fortsæt med filmen
+da-DK	ovos-media-classifier	resume.intent	fortsæt med medierne
+da-DK	ovos-media-classifier	resume.intent	fortsæt med musikken
+da-DK	ovos-media-classifier	resume.intent	fortsæt med nummeret
+da-DK	ovos-media-classifier	resume.intent	fortsæt med sangen
+da-DK	ovos-media-classifier	resume.intent	fortsæt med spillet
+da-DK	ovos-media-classifier	resume.intent	fortsæt med sporet
+da-DK	ovos-media-classifier	resume.intent	fortsæt med videoen
 da-DK	ovos-media-classifier	resume.intent	fortsæt medier
+da-DK	ovos-media-classifier	resume.intent	fortsæt medierne
 da-DK	ovos-media-classifier	resume.intent	fortsæt musik
+da-DK	ovos-media-classifier	resume.intent	fortsæt musikken
+da-DK	ovos-media-classifier	resume.intent	fortsæt nummer
+da-DK	ovos-media-classifier	resume.intent	fortsæt nummeret
 da-DK	ovos-media-classifier	resume.intent	fortsæt sang
+da-DK	ovos-media-classifier	resume.intent	fortsæt sangen
+da-DK	ovos-media-classifier	resume.intent	fortsæt spil
+da-DK	ovos-media-classifier	resume.intent	fortsæt spillet
 da-DK	ovos-media-classifier	resume.intent	fortsæt spor
+da-DK	ovos-media-classifier	resume.intent	fortsæt sporet
 da-DK	ovos-media-classifier	resume.intent	fortsæt video
+da-DK	ovos-media-classifier	resume.intent	fortsæt videoen
 da-DK	ovos-media-classifier	resume.intent	genoptag
 da-DK	ovos-media-classifier	resume.intent	genoptag afspilning
+da-DK	ovos-media-classifier	resume.intent	genoptag afspilningen
+da-DK	ovos-media-classifier	resume.intent	genoptag film
+da-DK	ovos-media-classifier	resume.intent	genoptag filmen
 da-DK	ovos-media-classifier	resume.intent	genoptag medier
+da-DK	ovos-media-classifier	resume.intent	genoptag medierne
 da-DK	ovos-media-classifier	resume.intent	genoptag musik
+da-DK	ovos-media-classifier	resume.intent	genoptag musikken
+da-DK	ovos-media-classifier	resume.intent	genoptag nummer
+da-DK	ovos-media-classifier	resume.intent	genoptag nummeret
 da-DK	ovos-media-classifier	resume.intent	genoptag sang
+da-DK	ovos-media-classifier	resume.intent	genoptag sangen
+da-DK	ovos-media-classifier	resume.intent	genoptag spil
+da-DK	ovos-media-classifier	resume.intent	genoptag spillet
 da-DK	ovos-media-classifier	resume.intent	genoptag spor
+da-DK	ovos-media-classifier	resume.intent	genoptag sporet
 da-DK	ovos-media-classifier	resume.intent	genoptag video
+da-DK	ovos-media-classifier	resume.intent	genoptag videoen
 da-DK	ovos-media-classifier	resume.intent	genstart afspilning
+da-DK	ovos-media-classifier	resume.intent	genstart afspilningen
+da-DK	ovos-media-classifier	resume.intent	genstart film
+da-DK	ovos-media-classifier	resume.intent	genstart filmen
 da-DK	ovos-media-classifier	resume.intent	genstart medier
+da-DK	ovos-media-classifier	resume.intent	genstart medierne
 da-DK	ovos-media-classifier	resume.intent	genstart musik
+da-DK	ovos-media-classifier	resume.intent	genstart musikken
+da-DK	ovos-media-classifier	resume.intent	genstart nummer
+da-DK	ovos-media-classifier	resume.intent	genstart nummeret
 da-DK	ovos-media-classifier	resume.intent	genstart sang
+da-DK	ovos-media-classifier	resume.intent	genstart sangen
+da-DK	ovos-media-classifier	resume.intent	genstart spil
+da-DK	ovos-media-classifier	resume.intent	genstart spillet
 da-DK	ovos-media-classifier	resume.intent	genstart spor
+da-DK	ovos-media-classifier	resume.intent	genstart sporet
 da-DK	ovos-media-classifier	resume.intent	genstart video
+da-DK	ovos-media-classifier	resume.intent	genstart videoen
 da-DK	ovos-media-classifier	resume.intent	spil
+da-DK	ovos-media-classifier	resume.intent	spil afspilningen igen
+da-DK	ovos-media-classifier	resume.intent	spil filmen igen
+da-DK	ovos-media-classifier	resume.intent	spil medierne igen
+da-DK	ovos-media-classifier	resume.intent	spil musikken igen
+da-DK	ovos-media-classifier	resume.intent	spil nummeret igen
+da-DK	ovos-media-classifier	resume.intent	spil sangen igen
+da-DK	ovos-media-classifier	resume.intent	spil spillet igen
+da-DK	ovos-media-classifier	resume.intent	spil sporet igen
+da-DK	ovos-media-classifier	resume.intent	spil videoen igen
+da-DK	ovos-media-classifier	resume.intent	spil videre
+da-DK	ovos-media-classifier	resume.intent	start afspilningen igen
+da-DK	ovos-media-classifier	resume.intent	start filmen igen
+da-DK	ovos-media-classifier	resume.intent	start igen
+da-DK	ovos-media-classifier	resume.intent	start medierne igen
+da-DK	ovos-media-classifier	resume.intent	start musikken igen
+da-DK	ovos-media-classifier	resume.intent	start nummeret igen
+da-DK	ovos-media-classifier	resume.intent	start sangen igen
+da-DK	ovos-media-classifier	resume.intent	start spillet igen
+da-DK	ovos-media-classifier	resume.intent	start sporet igen
+da-DK	ovos-media-classifier	resume.intent	start videoen igen
+da-DK	ovos-media-classifier	resume.intent	tag afspilningen af pause
+da-DK	ovos-media-classifier	resume.intent	tag filmen af pause
+da-DK	ovos-media-classifier	resume.intent	tag medierne af pause
+da-DK	ovos-media-classifier	resume.intent	tag musikken af pause
+da-DK	ovos-media-classifier	resume.intent	tag nummeret af pause
+da-DK	ovos-media-classifier	resume.intent	tag sangen af pause
+da-DK	ovos-media-classifier	resume.intent	tag spillet af pause
+da-DK	ovos-media-classifier	resume.intent	tag sporet af pause
+da-DK	ovos-media-classifier	resume.intent	tag videoen af pause
 de-DE	ovos-media-classifier	resume.intent	lied pause beenden
 de-DE	ovos-media-classifier	resume.intent	lied fortfahren
 de-DE	ovos-media-classifier	resume.intent	lied fortsetzen
@@ -434436,7 +434932,10 @@ ca-ES	ovos-media-classifier	save_game.intent	guarda la partida
 ca-ES	ovos-media-classifier	save_game.intent	guarda sa joc
 ca-ES	ovos-media-classifier	save_game.intent	guarda sa partida
 da-DK	ovos-media-classifier	save_game.intent	gem
+da-DK	ovos-media-classifier	save_game.intent	gem mit spil
+da-DK	ovos-media-classifier	save_game.intent	gem spil
 da-DK	ovos-media-classifier	save_game.intent	gem spillet
+da-DK	ovos-media-classifier	save_game.intent	gem spillet nu
 de-DE	ovos-media-classifier	save_game.intent	sicher spiel
 de-DE	ovos-media-classifier	save_game.intent	sicher spielstand
 de-DE	ovos-media-classifier	save_game.intent	sicher das spiel
@@ -446053,8 +446552,11 @@ ca-ES	ovos-media-classifier	video_only.voc	només vídeo
 ca-ES	ovos-media-classifier	video_only.voc	sense reproducció d'àudio
 ca-ES	ovos-media-classifier	video_only.voc	sols vídeo
 da-DK	ovos-media-classifier	video_only.voc	cast ikke til lyd
+da-DK	ovos-media-classifier	video_only.voc	ikke på lydafspilleren
 da-DK	ovos-media-classifier	video_only.voc	ingen lydafspiller
 da-DK	ovos-media-classifier	video_only.voc	kun video
+da-DK	ovos-media-classifier	video_only.voc	send ikke til lyd
+da-DK	ovos-media-classifier	video_only.voc	video kun
 de-DE	ovos-media-classifier	video_only.voc	kein audioplayer
 de-DE	ovos-media-classifier	video_only.voc	nicht auf audio übertragen
 de-DE	ovos-media-classifier	video_only.voc	nur video
@@ -458269,6 +458771,76 @@ pt-PT	ovos-skill-fallback-learn	list.intent	quanto aprendeste
 sv-SE	ovos-skill-fallback-learn	list.intent	vad har du lärt dig
 sv-SE	ovos-skill-fallback-learn	list.intent	vad har jag lärt dig
 sv-SE	ovos-skill-fallback-learn	list.intent	hur mycket har du lärt dig
+ca-ES	ovos-skill-fallback-learn	remember.intent	recorda que {subject} és {answer}
+ca-ES	ovos-skill-fallback-learn	remember.intent	recorda't que {subject} és {answer}
+ca-ES	ovos-skill-fallback-learn	remember.intent	no oblidis que {subject} és {answer}
+ca-ES	ovos-skill-fallback-learn	remember.intent	apunta que {subject} és {answer}
+ca-ES	ovos-skill-fallback-learn	remember.intent	recorda {subject} és {answer}
+da-DK	ovos-skill-fallback-learn	remember.intent	husk at {subject} er {answer}
+da-DK	ovos-skill-fallback-learn	remember.intent	husk {subject} er {answer}
+da-DK	ovos-skill-fallback-learn	remember.intent	husk lige at {subject} er {answer}
+da-DK	ovos-skill-fallback-learn	remember.intent	husk at {subject} hedder {answer}
+da-DK	ovos-skill-fallback-learn	remember.intent	glem ikke at {subject} er {answer}
+de-DE	ovos-skill-fallback-learn	remember.intent	merk dir dass {subject} {answer} ist
+de-DE	ovos-skill-fallback-learn	remember.intent	merk dir {subject} ist {answer}
+de-DE	ovos-skill-fallback-learn	remember.intent	denk daran dass {subject} {answer} ist
+de-DE	ovos-skill-fallback-learn	remember.intent	vergiss nicht dass {subject} {answer} ist
+de-DE	ovos-skill-fallback-learn	remember.intent	merke dir {subject} ist {answer}
+en-US	ovos-skill-fallback-learn	remember.intent	remember that {subject} is {answer}
+en-US	ovos-skill-fallback-learn	remember.intent	remember {subject} is {answer}
+en-US	ovos-skill-fallback-learn	remember.intent	please remember that {subject} is {answer}
+en-US	ovos-skill-fallback-learn	remember.intent	remember that {subject} are {answer}
+en-US	ovos-skill-fallback-learn	remember.intent	don't forget that {subject} is {answer}
+es-ES	ovos-skill-fallback-learn	remember.intent	recuerda que {subject} es {answer}
+es-ES	ovos-skill-fallback-learn	remember.intent	acuérdate de que {subject} es {answer}
+es-ES	ovos-skill-fallback-learn	remember.intent	no olvides que {subject} es {answer}
+es-ES	ovos-skill-fallback-learn	remember.intent	recuerda {subject} es {answer}
+es-ES	ovos-skill-fallback-learn	remember.intent	apunta que {subject} es {answer}
+eu-ES	ovos-skill-fallback-learn	remember.intent	gogoratu {subject} {answer} dela
+eu-ES	ovos-skill-fallback-learn	remember.intent	gogoan izan {subject} {answer} dela
+eu-ES	ovos-skill-fallback-learn	remember.intent	ez ahaztu {subject} {answer} dela
+eu-ES	ovos-skill-fallback-learn	remember.intent	gogoratu {subject} {answer} da
+eu-ES	ovos-skill-fallback-learn	remember.intent	idatzi {subject} {answer} dela
+fr-FR	ovos-skill-fallback-learn	remember.intent	souviens toi que {subject} est {answer}
+fr-FR	ovos-skill-fallback-learn	remember.intent	retiens que {subject} est {answer}
+fr-FR	ovos-skill-fallback-learn	remember.intent	n'oublie pas que {subject} est {answer}
+fr-FR	ovos-skill-fallback-learn	remember.intent	rappelle toi que {subject} est {answer}
+fr-FR	ovos-skill-fallback-learn	remember.intent	mémorise que {subject} est {answer}
+gl-ES	ovos-skill-fallback-learn	remember.intent	lembra que {subject} é {answer}
+gl-ES	ovos-skill-fallback-learn	remember.intent	acórdate de que {subject} é {answer}
+gl-ES	ovos-skill-fallback-learn	remember.intent	non esquezas que {subject} é {answer}
+gl-ES	ovos-skill-fallback-learn	remember.intent	apunta que {subject} é {answer}
+gl-ES	ovos-skill-fallback-learn	remember.intent	lembra {subject} é {answer}
+it-IT	ovos-skill-fallback-learn	remember.intent	ricorda che {subject} è {answer}
+it-IT	ovos-skill-fallback-learn	remember.intent	ricordati che {subject} è {answer}
+it-IT	ovos-skill-fallback-learn	remember.intent	non dimenticare che {subject} è {answer}
+it-IT	ovos-skill-fallback-learn	remember.intent	tieni a mente che {subject} è {answer}
+it-IT	ovos-skill-fallback-learn	remember.intent	ricorda {subject} è {answer}
+nb-NO	ovos-skill-fallback-learn	remember.intent	husk at {subject} er {answer}
+nb-NO	ovos-skill-fallback-learn	remember.intent	husk {subject} er {answer}
+nb-NO	ovos-skill-fallback-learn	remember.intent	husk på at {subject} er {answer}
+nb-NO	ovos-skill-fallback-learn	remember.intent	husk at {subject} heter {answer}
+nb-NO	ovos-skill-fallback-learn	remember.intent	ikke glem at {subject} er {answer}
+nl-NL	ovos-skill-fallback-learn	remember.intent	onthoud dat {subject} {answer} is
+nl-NL	ovos-skill-fallback-learn	remember.intent	onthoud {subject} is {answer}
+nl-NL	ovos-skill-fallback-learn	remember.intent	vergeet niet dat {subject} {answer} is
+nl-NL	ovos-skill-fallback-learn	remember.intent	onthoud dat {subject} is {answer}
+nl-NL	ovos-skill-fallback-learn	remember.intent	denk eraan dat {subject} {answer} is
+pt-BR	ovos-skill-fallback-learn	remember.intent	lembre que {subject} é {answer}
+pt-BR	ovos-skill-fallback-learn	remember.intent	lembra que {subject} é {answer}
+pt-BR	ovos-skill-fallback-learn	remember.intent	não esqueça que {subject} é {answer}
+pt-BR	ovos-skill-fallback-learn	remember.intent	guarde que {subject} é {answer}
+pt-BR	ovos-skill-fallback-learn	remember.intent	lembre {subject} é {answer}
+pt-PT	ovos-skill-fallback-learn	remember.intent	lembra te que {subject} é {answer}
+pt-PT	ovos-skill-fallback-learn	remember.intent	lembra que {subject} é {answer}
+pt-PT	ovos-skill-fallback-learn	remember.intent	não te esqueças que {subject} é {answer}
+pt-PT	ovos-skill-fallback-learn	remember.intent	memoriza que {subject} é {answer}
+pt-PT	ovos-skill-fallback-learn	remember.intent	lembra te {subject} é {answer}
+sv-SE	ovos-skill-fallback-learn	remember.intent	kom ihåg att {subject} är {answer}
+sv-SE	ovos-skill-fallback-learn	remember.intent	kom ihåg {subject} är {answer}
+sv-SE	ovos-skill-fallback-learn	remember.intent	kom ihåg att {subject} heter {answer}
+sv-SE	ovos-skill-fallback-learn	remember.intent	glöm inte att {subject} är {answer}
+sv-SE	ovos-skill-fallback-learn	remember.intent	minns att {subject} är {answer}
 ca-ES	ovos-skill-fallback-learn	teach.intent	la resposta a {question} és {answer}
 ca-ES	ovos-skill-fallback-learn	teach.intent	quan dic {question} dius {answer}
 ca-ES	ovos-skill-fallback-learn	teach.intent	quan dic {question} respons {answer}
@@ -458405,6 +458977,93 @@ sv-SE	ovos-skill-fallback-learn	teach.intent	om någon frågar {question} så sv
 sv-SE	ovos-skill-fallback-learn	teach.intent	om någon frågar {question} så säger du {answer}
 sv-SE	ovos-skill-fallback-learn	teach.intent	om någon frågar {question} är svaret {answer}
 sv-SE	ovos-skill-fallback-learn	teach.intent	lär dig att {question} besvaras med {answer}
+ca-ES	ovos-skill-fallback-learn	wrong.intent	això està malament
+ca-ES	ovos-skill-fallback-learn	wrong.intent	això no és correcte
+ca-ES	ovos-skill-fallback-learn	wrong.intent	això no és veritat
+ca-ES	ovos-skill-fallback-learn	wrong.intent	resposta incorrecta
+ca-ES	ovos-skill-fallback-learn	wrong.intent	no això està malament
+ca-ES	ovos-skill-fallback-learn	wrong.intent	estava malament
+da-DK	ovos-skill-fallback-learn	wrong.intent	det er forkert
+da-DK	ovos-skill-fallback-learn	wrong.intent	det er ikke rigtigt
+da-DK	ovos-skill-fallback-learn	wrong.intent	det passer ikke
+da-DK	ovos-skill-fallback-learn	wrong.intent	forkert svar
+da-DK	ovos-skill-fallback-learn	wrong.intent	nej det er forkert
+da-DK	ovos-skill-fallback-learn	wrong.intent	det var forkert
+da-DK	ovos-skill-fallback-learn	wrong.intent	det er ikke rigtig
+de-DE	ovos-skill-fallback-learn	wrong.intent	das ist falsch
+de-DE	ovos-skill-fallback-learn	wrong.intent	das stimmt nicht
+de-DE	ovos-skill-fallback-learn	wrong.intent	das ist nicht richtig
+de-DE	ovos-skill-fallback-learn	wrong.intent	falsche antwort
+de-DE	ovos-skill-fallback-learn	wrong.intent	nein das ist falsch
+de-DE	ovos-skill-fallback-learn	wrong.intent	das war falsch
+en-US	ovos-skill-fallback-learn	wrong.intent	that's wrong
+en-US	ovos-skill-fallback-learn	wrong.intent	that is wrong
+en-US	ovos-skill-fallback-learn	wrong.intent	that's not right
+en-US	ovos-skill-fallback-learn	wrong.intent	that is not right
+en-US	ovos-skill-fallback-learn	wrong.intent	wrong answer
+en-US	ovos-skill-fallback-learn	wrong.intent	no that's wrong
+en-US	ovos-skill-fallback-learn	wrong.intent	that's not true
+en-US	ovos-skill-fallback-learn	wrong.intent	that was wrong
+es-ES	ovos-skill-fallback-learn	wrong.intent	eso está mal
+es-ES	ovos-skill-fallback-learn	wrong.intent	eso no es correcto
+es-ES	ovos-skill-fallback-learn	wrong.intent	eso no es verdad
+es-ES	ovos-skill-fallback-learn	wrong.intent	respuesta incorrecta
+es-ES	ovos-skill-fallback-learn	wrong.intent	no eso está mal
+es-ES	ovos-skill-fallback-learn	wrong.intent	estaba mal
+eu-ES	ovos-skill-fallback-learn	wrong.intent	hori gaizki dago
+eu-ES	ovos-skill-fallback-learn	wrong.intent	hori ez da zuzena
+eu-ES	ovos-skill-fallback-learn	wrong.intent	hori ez da egia
+eu-ES	ovos-skill-fallback-learn	wrong.intent	erantzun okerra
+eu-ES	ovos-skill-fallback-learn	wrong.intent	ez hori gaizki dago
+eu-ES	ovos-skill-fallback-learn	wrong.intent	gaizki zegoen
+fr-FR	ovos-skill-fallback-learn	wrong.intent	c'est faux
+fr-FR	ovos-skill-fallback-learn	wrong.intent	ce n'est pas juste
+fr-FR	ovos-skill-fallback-learn	wrong.intent	ce n'est pas vrai
+fr-FR	ovos-skill-fallback-learn	wrong.intent	mauvaise réponse
+fr-FR	ovos-skill-fallback-learn	wrong.intent	non c'est faux
+fr-FR	ovos-skill-fallback-learn	wrong.intent	c'était faux
+gl-ES	ovos-skill-fallback-learn	wrong.intent	iso está mal
+gl-ES	ovos-skill-fallback-learn	wrong.intent	iso non é correcto
+gl-ES	ovos-skill-fallback-learn	wrong.intent	iso non é verdade
+gl-ES	ovos-skill-fallback-learn	wrong.intent	resposta incorrecta
+gl-ES	ovos-skill-fallback-learn	wrong.intent	non iso está mal
+gl-ES	ovos-skill-fallback-learn	wrong.intent	estaba mal
+it-IT	ovos-skill-fallback-learn	wrong.intent	è sbagliato
+it-IT	ovos-skill-fallback-learn	wrong.intent	non è giusto
+it-IT	ovos-skill-fallback-learn	wrong.intent	non è vero
+it-IT	ovos-skill-fallback-learn	wrong.intent	risposta sbagliata
+it-IT	ovos-skill-fallback-learn	wrong.intent	no è sbagliato
+it-IT	ovos-skill-fallback-learn	wrong.intent	era sbagliato
+nb-NO	ovos-skill-fallback-learn	wrong.intent	det er feil
+nb-NO	ovos-skill-fallback-learn	wrong.intent	det er ikke riktig
+nb-NO	ovos-skill-fallback-learn	wrong.intent	det stemmer ikke
+nb-NO	ovos-skill-fallback-learn	wrong.intent	feil svar
+nb-NO	ovos-skill-fallback-learn	wrong.intent	nei det er feil
+nb-NO	ovos-skill-fallback-learn	wrong.intent	det var feil
+nl-NL	ovos-skill-fallback-learn	wrong.intent	dat is fout
+nl-NL	ovos-skill-fallback-learn	wrong.intent	dat klopt niet
+nl-NL	ovos-skill-fallback-learn	wrong.intent	dat is niet goed
+nl-NL	ovos-skill-fallback-learn	wrong.intent	fout antwoord
+nl-NL	ovos-skill-fallback-learn	wrong.intent	nee dat is fout
+nl-NL	ovos-skill-fallback-learn	wrong.intent	dat was fout
+pt-BR	ovos-skill-fallback-learn	wrong.intent	isso está errado
+pt-BR	ovos-skill-fallback-learn	wrong.intent	isso não está certo
+pt-BR	ovos-skill-fallback-learn	wrong.intent	isso não é verdade
+pt-BR	ovos-skill-fallback-learn	wrong.intent	resposta errada
+pt-BR	ovos-skill-fallback-learn	wrong.intent	não isso está errado
+pt-BR	ovos-skill-fallback-learn	wrong.intent	estava errado
+pt-PT	ovos-skill-fallback-learn	wrong.intent	isso está errado
+pt-PT	ovos-skill-fallback-learn	wrong.intent	isso não está certo
+pt-PT	ovos-skill-fallback-learn	wrong.intent	isso não é verdade
+pt-PT	ovos-skill-fallback-learn	wrong.intent	resposta errada
+pt-PT	ovos-skill-fallback-learn	wrong.intent	não isso está errado
+pt-PT	ovos-skill-fallback-learn	wrong.intent	estava errado
+sv-SE	ovos-skill-fallback-learn	wrong.intent	det är fel
+sv-SE	ovos-skill-fallback-learn	wrong.intent	det stämmer inte
+sv-SE	ovos-skill-fallback-learn	wrong.intent	det är inte rätt
+sv-SE	ovos-skill-fallback-learn	wrong.intent	fel svar
+sv-SE	ovos-skill-fallback-learn	wrong.intent	nej det är fel
+sv-SE	ovos-skill-fallback-learn	wrong.intent	det var fel
 ca-ES	ovos-skill-geography	AboutCountry.voc	parla'm de
 ca-ES	ovos-skill-geography	AboutCountry.voc	què saps de
 da-DK	ovos-skill-geography	AboutCountry.voc	fortæl mig om
