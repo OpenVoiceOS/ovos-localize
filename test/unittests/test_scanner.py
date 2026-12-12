@@ -146,6 +146,26 @@ class MySkill(OVOSSkill):
         result = RepoScanner._find_locale_dir(tmp_path)
         assert result == locale
 
+    def test_find_locale_dir_skips_examples(self, tmp_path: Path) -> None:
+        """A locale/ under examples/ or test/ never wins over the package's."""
+        for sub in ("examples/capitals", "test/fixtures"):
+            en = tmp_path / sub / "locale" / "en-US"
+            en.mkdir(parents=True)
+            (en / "example.dialog").write_text("example\n")
+        locale = tmp_path / "my_lib" / "locale"
+        (locale / "en-US").mkdir(parents=True)
+        (locale / "en-US" / "hello.dialog").write_text("hello\n")
+
+        assert RepoScanner._find_locale_dir(tmp_path) == locale
+
+    def test_find_locale_dir_only_example(self, tmp_path: Path) -> None:
+        """A repo whose only locale/ is under examples/ still has it found."""
+        locale = tmp_path / "examples" / "demo" / "locale"
+        (locale / "en-US").mkdir(parents=True)
+        (locale / "en-US" / "hello.dialog").write_text("hello\n")
+
+        assert RepoScanner._find_locale_dir(tmp_path) == locale
+
     def test_scan_integration(self, tmp_path: Path) -> None:
         """Full scan of a mock skill repo."""
         # Create skill source
