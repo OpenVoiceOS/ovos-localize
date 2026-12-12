@@ -138932,18 +138932,23 @@
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercom-koden är inställd"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "meddelande från {sender}"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "message_sent.dialog", "text": "meddelandet skickat"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "message_sent_some.dialog", "text": "meddelandet är skickat, men {missing} fick det inte"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "name_not_understood.dialog", "text": "förlåt, jag uppfattade inte namnet"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "name_set.dialog", "text": "den här enheten heter nu {name} för intercom"}
-{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "own_code_not_set.dialog", "text": "den här enheten har ingen intercom-kod än. säg \"ställ in intercom-kod till\" följt av en kod"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "no_devices.dialog", "text": "jag känner inte till några andra enheter än"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "no_way_to_send.dialog", "text": "den här enheten är inte ansluten till de andra än. gå med i huset i kontrollpanelen, eller ange en intercom-kod för att använda det lokala nätverket"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "not_delivered_any.dialog", "text": "ingen av enheterna fick meddelandet"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "own_name_not_set.dialog", "text": "den här enheten har inget intercom-namn än. säg \"ställ in intercom-namn till\" följt av ett namn för enheten"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "reply_failed.dialog", "text": "jag kunde inte skicka ditt svar"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "reply_sent.dialog", "text": "svar skickat"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "say_your_reply.dialog", "text": "varsågod, säg ditt svar"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_code_mismatch.dialog", "text": "{target} har en annan intercom-kod än din. se till att samma kod är inställd på båda enheterna"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_no_code_set.dialog", "text": "{target} har ingen intercom-kod än. säg \"ställ in intercom-kod till\" följt av en kod, på enheten som heter {target}"}
-{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "jag hittar ingen enhet som heter {target} på nätverket"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "jag hittar ingen enhet som heter {target}"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_not_understood.dialog", "text": "förlåt, vilken enhet menade du?"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_refused.dialog", "text": "{target} tar inte emot meddelanden från den här enheten"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "target_unreachable.dialog", "text": "jag fick ingen kontakt med {target}"}
+{"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "test_message.dialog", "text": "det här är ett testmeddelande från porttelefonen"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "want_to_reply.dialog", "text": "vill du svara?"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "what_to_say.dialog", "text": "vad ska jag säga?"}
 {"lang": "sv-SE", "skill": "ovos-skill-ip", "dialog": "dot.dialog", "text": "punkt"}
@@ -139245,6 +139250,9 @@
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "bra övat! tills nästa gång."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "bra spelat i dag. vi ses!"}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "fint övat! hej så länge."}
+{"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "calm_band.dialog", "text": "nu börjar bandet spela."}
+{"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "calm_band_ends.dialog", "text": "sista varvet. sedan slutar bandet."}
+{"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "calm_next.dialog", "text": "nu: {what}."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "chord_bass.dialog", "text": "på basen spelas {chord} en ton i taget: {notes}. lyssna."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "chord_foreign.dialog", "text": "det är ett {notes} med som inte hör dit. kolla dina fingrar."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "chord_guitar.dialog", "text": "{chord}: {fingers}. lyssna."}
@@ -139313,6 +139321,9 @@
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "del {n} av {count}. lyssna."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "här är del {n} av {count}. lyssna."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "del {n} av {count} - lyssna med."}
+{"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "qa_chord.dialog", "text": "{chord} har de här tonerna: {notes}."}
+{"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_chord.dialog", "text": "ska jag visa dig hur du spelar det på ditt instrument?"}
+{"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_style.dialog", "text": "ska jag spela {style} för dig, så att du kan jamma med?"}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_1.dialog", "text": "ett korsförtecken höjer en ton ett halvt tonsteg. på pianot är det tangenten precis till höger - ofta en svart."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_2.dialog", "text": "ett b-förtecken sänker en ton ett halvt tonsteg: tangenten precis till vänster."}
 {"lang": "sv-SE", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_3.dialog", "text": "ett återställningstecken tar bort korset eller b:et igen. ett kors eller ett b gäller resten av takten."}

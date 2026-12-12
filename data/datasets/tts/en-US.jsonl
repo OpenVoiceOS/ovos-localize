@@ -139349,18 +139349,23 @@
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercom code set"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "message from {sender}"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "message_sent.dialog", "text": "message sent"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "message_sent_some.dialog", "text": "message sent, but {missing} didn't get it"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "name_not_understood.dialog", "text": "sorry, i didn't catch that name"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "name_set.dialog", "text": "this device is now called {name} for intercom"}
-{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "own_code_not_set.dialog", "text": "this device doesn't have an intercom code set yet. say \"set intercom code to\" followed by a code"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "no_devices.dialog", "text": "i don't know any other devices yet"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "no_way_to_send.dialog", "text": "this device isn't connected to the others yet. join the house in the control panel, or set an intercom code to use the local network"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "not_delivered_any.dialog", "text": "none of the devices got the message"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "own_name_not_set.dialog", "text": "this device doesn't have an intercom name set yet. say \"set intercom name to\" followed by a name for this device"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "reply_failed.dialog", "text": "i couldn't send your reply"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "reply_sent.dialog", "text": "reply sent"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "say_your_reply.dialog", "text": "go ahead, say your reply"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_code_mismatch.dialog", "text": "{target} has a different intercom code than yours. make sure the same code is set on both devices"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_no_code_set.dialog", "text": "{target} doesn't have an intercom code set yet. say \"set intercom code to\" followed by a code, on the device named {target}"}
-{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "i can't find a device called {target} on the network"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "i can't find a device called {target}"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_not_understood.dialog", "text": "sorry, which device did you mean?"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_refused.dialog", "text": "{target} doesn't take messages from this device"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "target_unreachable.dialog", "text": "i couldn't reach {target}"}
+{"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "test_message.dialog", "text": "this is a test message from the intercom"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "want_to_reply.dialog", "text": "do you want to reply?"}
 {"lang": "en-US", "skill": "ovos-skill-intercom", "dialog": "what_to_say.dialog", "text": "what should i say?"}
 {"lang": "en-US", "skill": "ovos-skill-ip", "dialog": "dot.dialog", "text": "dot"}
@@ -139671,6 +139676,9 @@
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "nice practice! until next time."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "good playing today. see you!"}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "well practised! bye for now."}
+{"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "calm_band.dialog", "text": "now the band starts playing."}
+{"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "calm_band_ends.dialog", "text": "last time round. then the band stops."}
+{"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "calm_next.dialog", "text": "next: {what}."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "chord_bass.dialog", "text": "on the bass, {chord} is played a note at a time: {notes}. listen."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "chord_foreign.dialog", "text": "there's a {notes} in there that doesn't belong. check your fingers."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "chord_guitar.dialog", "text": "{chord}: {fingers}. listen."}
@@ -139739,6 +139747,9 @@
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "piece {n} of {count}. listen."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "here's piece {n} of {count}. listen."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "piece {n} of {count} - have a listen."}
+{"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "qa_chord.dialog", "text": "{chord} has these notes: {notes}."}
+{"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_chord.dialog", "text": "shall i show you how to play it on your instrument?"}
+{"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_style.dialog", "text": "shall i play {style} for you, so you can jam along?"}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_1.dialog", "text": "a sharp raises a note by a half step. on the piano, that is the key just to the right - often a black one."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_2.dialog", "text": "a flat lowers a note by a half step: the key just to the left."}
 {"lang": "en-US", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_3.dialog", "text": "a natural takes a sharp or a flat away again. a sharp or a flat lasts to the end of the bar."}

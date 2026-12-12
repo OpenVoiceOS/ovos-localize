@@ -142459,18 +142459,23 @@
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "code intercom défini"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "message de {sender}"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "message_sent.dialog", "text": "message envoyé"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "message_sent_some.dialog", "text": "message envoyé, mais {missing} ne l'a pas reçu"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "name_not_understood.dialog", "text": "désolé, je n'ai pas compris le nom"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "name_set.dialog", "text": "cet appareil s'appelle maintenant {name} pour l'intercom"}
-{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "own_code_not_set.dialog", "text": "cet appareil n'a pas encore de code intercom. dis \"définis le code intercom à\" suivi d'un code"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "no_devices.dialog", "text": "je ne connais encore aucun autre appareil"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "no_way_to_send.dialog", "text": "cet appareil n'est pas encore relié aux autres. rejoins la maison dans le panneau de configuration, ou définis un code interphone pour utiliser le réseau local"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "not_delivered_any.dialog", "text": "aucun des appareils n'a reçu le message"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "own_name_not_set.dialog", "text": "cet appareil n'a pas encore de nom intercom. dis \"définis le nom intercom à\" suivi d'un nom pour cet appareil"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "reply_failed.dialog", "text": "je n'ai pas pu envoyer ta réponse"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "reply_sent.dialog", "text": "réponse envoyée"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "say_your_reply.dialog", "text": "vas-y, dis ta réponse"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_code_mismatch.dialog", "text": "{target} a un code intercom différent du tien. assure-toi que le même code est défini sur les deux appareils"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_no_code_set.dialog", "text": "{target} n'a pas encore de code intercom défini. dis \"définis le code intercom à\" suivi d'un code, sur l'appareil appelé {target}"}
-{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "je ne trouve pas d'appareil appelé {target} sur le réseau"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "je ne trouve pas d'appareil appelé {target}"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_not_understood.dialog", "text": "désolé, quel appareil voulais-tu dire?"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_refused.dialog", "text": "{target} n'accepte pas les messages de cet appareil"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "target_unreachable.dialog", "text": "je n'ai pas pu contacter {target}"}
+{"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "test_message.dialog", "text": "ceci est un message de test de l'interphone"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "want_to_reply.dialog", "text": "veux-tu répondre?"}
 {"lang": "fr-FR", "skill": "ovos-skill-intercom", "dialog": "what_to_say.dialog", "text": "que dois-je dire?"}
 {"lang": "fr-FR", "skill": "ovos-skill-ip", "dialog": "dot.dialog", "text": "point"}
@@ -142720,6 +142725,9 @@
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "bon entraînement ! à la prochaine."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "bien travaillé ! à la prochaine."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "bien joué aujourd'hui. salut !"}
+{"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "calm_band.dialog", "text": "maintenant, l'orchestre commence à jouer."}
+{"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "calm_band_ends.dialog", "text": "dernier tour. ensuite, l'orchestre s'arrête."}
+{"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "calm_next.dialog", "text": "maintenant : {what}."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "chord_bass.dialog", "text": "à la basse, {chord} se joue note par note : {notes}. écoute."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "chord_foreign.dialog", "text": "il y a un {notes} qui n'a rien à faire là. vérifie tes doigts."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "chord_guitar.dialog", "text": "{chord} : {fingers}. écoute."}
@@ -142768,6 +142776,9 @@
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "pause.dialog", "text": "on réessaie, ou on passe au suivant ?"}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "paused.dialog", "text": "pause. dis continue quand tu es prêt."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "morceau {n} sur {count}. écoute."}
+{"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "qa_chord.dialog", "text": "{chord} a ces notes : {notes}."}
+{"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_chord.dialog", "text": "je te montre comment le jouer sur ton instrument ?"}
+{"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_style.dialog", "text": "je te joue du {style}, pour que tu puisses improviser avec ?"}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_1.dialog", "text": "un dièse monte une note d'un demi-ton. au piano, c'est la touche juste à droite, souvent une noire."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_2.dialog", "text": "un bémol descend une note d'un demi-ton : la touche juste à gauche."}
 {"lang": "fr-FR", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_3.dialog", "text": "un bécarre annule le dièse ou le bémol. un dièse ou un bémol vaut jusqu'à la fin de la mesure."}

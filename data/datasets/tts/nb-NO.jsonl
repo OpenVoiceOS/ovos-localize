@@ -290,18 +290,23 @@
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercom-koden er satt"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "melding fra {sender}"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "message_sent.dialog", "text": "melding sendt"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "message_sent_some.dialog", "text": "meldingen er sendt, men {missing} fikk den ikke"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "name_not_understood.dialog", "text": "beklager, jeg fikk ikke med meg navnet"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "name_set.dialog", "text": "denne enheten heter nå {name} for intercom"}
-{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "own_code_not_set.dialog", "text": "denne enheten har ingen intercom-kode ennå. si \"sett intercom-kode til\" etterfulgt av en kode"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "no_devices.dialog", "text": "jeg kjenner ingen andre enheter ennå"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "no_way_to_send.dialog", "text": "denne enheten er ikke koblet til de andre ennå. bli med i huset i kontrollpanelet, eller sett en intercom-kode for å bruke det lokale nettverket"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "not_delivered_any.dialog", "text": "ingen av enhetene fikk meldingen"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "own_name_not_set.dialog", "text": "denne enheten har ikke noe intercom-navn ennå. si \"sett intercom-navn til\" etterfulgt av et navn for enheten"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "reply_failed.dialog", "text": "jeg fikk ikke sendt svaret ditt"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "reply_sent.dialog", "text": "svar sendt"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "say_your_reply.dialog", "text": "vær så god, si svaret ditt"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_code_mismatch.dialog", "text": "{target} har en annen intercom-kode enn din. sørg for at samme kode er satt på begge enhetene"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_no_code_set.dialog", "text": "{target} har ingen intercom-kode ennå. si \"sett intercom-kode til\" etterfulgt av en kode, på enheten som heter {target}"}
-{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "jeg finner ingen enhet som heter {target} på nettverket"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "jeg finner ingen enhet som heter {target}"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_not_understood.dialog", "text": "beklager, hvilken enhet mente du?"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_refused.dialog", "text": "{target} tar ikke imot meldinger fra denne enheten"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "target_unreachable.dialog", "text": "jeg fikk ikke kontakt med {target}"}
+{"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "test_message.dialog", "text": "dette er en testmelding fra samtaleanlegget"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "want_to_reply.dialog", "text": "vil du svare?"}
 {"lang": "nb-NO", "skill": "ovos-skill-intercom", "dialog": "what_to_say.dialog", "text": "hva skal jeg si?"}
 {"lang": "nb-NO", "skill": "ovos-skill-jamband", "dialog": "break.dialog", "text": "break!"}
@@ -472,6 +477,9 @@
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "godt øvd! til neste gang."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "godt spilt i dag. vi ses!"}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "flott øvd! ha det så lenge."}
+{"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "calm_band.dialog", "text": "nå begynner bandet å spille."}
+{"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "calm_band_ends.dialog", "text": "siste runde. så stopper bandet."}
+{"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "calm_next.dialog", "text": "nå: {what}."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "chord_bass.dialog", "text": "på bassen spilles {chord} én tone om gangen: {notes}. hør her."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "chord_foreign.dialog", "text": "det er en {notes} med som ikke hører til. sjekk fingrene dine."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "chord_guitar.dialog", "text": "{chord}: {fingers}. hør her."}
@@ -540,6 +548,9 @@
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "stykke {n} av {count}. hør her."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "her er stykke {n} av {count}. hør her."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "stykke {n} av {count} - lytt med."}
+{"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "qa_chord.dialog", "text": "{chord} har disse tonene: {notes}."}
+{"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_chord.dialog", "text": "skal jeg vise deg hvordan du spiller den på instrumentet ditt?"}
+{"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_style.dialog", "text": "skal jeg spille {style} for deg, så du kan jamme med?"}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_1.dialog", "text": "et kryss hever en tone et halvt trinn. på pianoet er det tangenten rett til høyre - ofte en svart."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_2.dialog", "text": "en b senker en tone et halvt trinn: tangenten rett til venstre."}
 {"lang": "nb-NO", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_3.dialog", "text": "et oppløsningstegn tar krysset eller b-en bort igjen. et kryss eller en b gjelder resten av takten."}

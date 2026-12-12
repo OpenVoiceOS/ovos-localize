@@ -912,6 +912,17 @@
 {"lang": "eu-ES", "skill": "ovos-skill-icanhazdadjokes", "intent": "joke.intent", "template": "alaitu nazazu {query} buruzko txiste batekin", "slots": ["query"], "entity_values": {"query": ["Aita", "Norris", "Programatzailea", "garatzailea"]}}
 {"lang": "eu-ES", "skill": "ovos-skill-icanhazdadjokes", "intent": "joke.intent", "template": "{query} buruzko txiste barregarri bat", "slots": ["query"], "entity_values": {"query": ["Aita", "Norris", "Programatzailea", "garatzailea"]}}
 {"lang": "eu-ES", "skill": "ovos-skill-icanhazdadjokes", "intent": "joke.intent", "template": "{query} buruzko txantxa bat egin", "slots": ["query"], "entity_values": {"query": ["Aita", "Norris", "Programatzailea", "garatzailea"]}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "say_in.intent", "template": "esan hori {target}", "slots": ["target"], "entity_values": {"target": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "say_in.intent", "template": "esan hau {target}", "slots": ["target"], "entity_values": {"target": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "send_message.intent", "template": "bidali mezu bat {target}", "slots": ["target"], "entity_values": {"target": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "send_message.intent", "template": "bidali mezua {target}", "slots": ["target"], "entity_values": {"target": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "send_message.intent", "template": "bidali interfono-mezu bat {target}", "slots": ["target"], "entity_values": {"target": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "send_message_with_text.intent", "template": "bidali mezu bat {target} esanez {message}", "slots": ["target", "message"], "entity_values": {"target": [], "message": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "send_message_with_text.intent", "template": "bidali mezua {target} esanez {message}", "slots": ["target", "message"], "entity_values": {"target": [], "message": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "send_message_with_text.intent", "template": "bidali mezu bat {target} eta esan {message}", "slots": ["target", "message"], "entity_values": {"target": [], "message": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "set_intercom_code.intent", "template": "ezarri interfonoaren kodea {code}", "slots": ["code"], "entity_values": {"code": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "set_intercom_name.intent", "template": "ezarri interfonoaren izena {name}", "slots": ["name"], "entity_values": {"name": []}}
+{"lang": "eu-ES", "skill": "ovos-skill-intercom", "intent": "set_intercom_name.intent", "template": "deitu gailu honi {name} interfonoan", "slots": ["name"], "entity_values": {"name": []}}
 {"lang": "eu-ES", "skill": "ovos-skill-jamband", "intent": "delete_jam.intent", "template": "ezabatu {name} jam", "slots": ["name"], "entity_values": {"name": []}}
 {"lang": "eu-ES", "skill": "ovos-skill-jamband", "intent": "delete_jam.intent", "template": "ezabatu nire jam {name}", "slots": ["name"], "entity_values": {"name": []}}
 {"lang": "eu-ES", "skill": "ovos-skill-jamband", "intent": "delete_jam.intent", "template": "kendu {name} jam", "slots": ["name"], "entity_values": {"name": []}}

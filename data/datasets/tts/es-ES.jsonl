@@ -138920,18 +138920,23 @@
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "código de intercomunicador establecido"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "mensaje de {sender}"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "message_sent.dialog", "text": "mensaje enviado"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "message_sent_some.dialog", "text": "mensaje enviado, pero {missing} no lo recibió"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "name_not_understood.dialog", "text": "lo siento, no entendí el nombre"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "name_set.dialog", "text": "este dispositivo ahora se llama {name} para el intercomunicador"}
-{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "own_code_not_set.dialog", "text": "este dispositivo aún no tiene un código de intercomunicador. di \"establece el código de intercomunicador en\" seguido de un código"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "no_devices.dialog", "text": "todavía no conozco otros dispositivos"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "no_way_to_send.dialog", "text": "este dispositivo aún no está conectado con los demás. únete a la casa en el panel de control, o pon un código de intercomunicador para usar la red local"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "not_delivered_any.dialog", "text": "ninguno de los dispositivos recibió el mensaje"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "own_name_not_set.dialog", "text": "este dispositivo aún no tiene un nombre de intercomunicador. di \"establece el nombre de intercomunicador en\" seguido de un nombre para este dispositivo"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "reply_failed.dialog", "text": "no pude enviar tu respuesta"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "reply_sent.dialog", "text": "respuesta enviada"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "say_your_reply.dialog", "text": "adelante, di tu respuesta"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_code_mismatch.dialog", "text": "{target} tiene un código de intercomunicador diferente al tuyo. asegúrate de que el mismo código esté establecido en ambos dispositivos"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_no_code_set.dialog", "text": "{target} aún no tiene un código de intercomunicador establecido. di \"establece el código de intercomunicador en\" seguido de un código, en el dispositivo llamado {target}"}
-{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "no puedo encontrar un dispositivo llamado {target} en la red"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "no puedo encontrar un dispositivo llamado {target}"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_not_understood.dialog", "text": "lo siento, ¿qué dispositivo querías decir?"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_refused.dialog", "text": "{target} no acepta mensajes de este dispositivo"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "target_unreachable.dialog", "text": "no pude contactar con {target}"}
+{"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "test_message.dialog", "text": "este es un mensaje de prueba del intercomunicador"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "want_to_reply.dialog", "text": "¿quieres responder?"}
 {"lang": "es-ES", "skill": "ovos-skill-intercom", "dialog": "what_to_say.dialog", "text": "¿qué debo decir?"}
 {"lang": "es-ES", "skill": "ovos-skill-ip", "dialog": "dot.dialog", "text": "punto"}
@@ -139233,6 +139238,9 @@
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "bass_line.dialog", "text": "trozo {n} de {count}. escucha."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "¡buena práctica! hasta la próxima."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "hoy has tocado bien. ¡hasta luego!"}
+{"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "calm_band.dialog", "text": "ahora la banda empieza a tocar."}
+{"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "calm_band_ends.dialog", "text": "última vuelta. luego la banda para."}
+{"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "calm_next.dialog", "text": "ahora: {what}."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "chord_bass.dialog", "text": "en el bajo, {chord} se toca nota a nota: {notes}. escucha."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "chord_foreign.dialog", "text": "hay un {notes} que no pertenece al acorde. revisa tus dedos."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "chord_guitar.dialog", "text": "{chord}: {fingers}. escucha."}
@@ -139283,6 +139291,9 @@
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "pause.dialog", "text": "¿lo intentamos otra vez, o pasamos al siguiente?"}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "paused.dialog", "text": "en pausa. di continúa cuando estés listo."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "trozo {n} de {count}. escucha."}
+{"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "qa_chord.dialog", "text": "{chord} tiene estas notas: {notes}."}
+{"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_chord.dialog", "text": "¿te enseño cómo tocarlo en tu instrumento?"}
+{"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_style.dialog", "text": "¿te toco {style} para que improvises conmigo?"}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_1.dialog", "text": "un sostenido sube una nota medio tono. en el piano es la tecla justo a la derecha, muchas veces negra."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_2.dialog", "text": "un bemol baja una nota medio tono: la tecla justo a la izquierda."}
 {"lang": "es-ES", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_3.dialog", "text": "un becuadro quita el sostenido o el bemol. un sostenido o un bemol vale hasta el final del compás."}

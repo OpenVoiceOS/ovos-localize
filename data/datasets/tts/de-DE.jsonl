@@ -139127,18 +139127,23 @@
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercom-code ist gesetzt"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "nachricht von {sender}"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "message_sent.dialog", "text": "nachricht gesendet"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "message_sent_some.dialog", "text": "nachricht gesendet, aber {missing} hat sie nicht bekommen"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "name_not_understood.dialog", "text": "entschuldigung, den namen habe ich nicht verstanden"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "name_set.dialog", "text": "dieses gerät heißt jetzt {name} für intercom"}
-{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "own_code_not_set.dialog", "text": "dieses gerät hat noch keinen intercom-code. sage \"setze intercom-code auf\" gefolgt von einem code"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "no_devices.dialog", "text": "ich kenne noch keine anderen geräte"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "no_way_to_send.dialog", "text": "dieses gerät ist noch nicht mit den anderen verbunden. tritt in der systemsteuerung dem haus bei, oder setze einen intercom-code, um das lokale netzwerk zu nutzen"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "not_delivered_any.dialog", "text": "keines der geräte hat die nachricht bekommen"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "own_name_not_set.dialog", "text": "dieses gerät hat noch keinen intercom-namen. sage \"setze intercom-namen auf\" gefolgt von einem namen für dieses gerät"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "reply_failed.dialog", "text": "ich konnte deine antwort nicht senden"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "reply_sent.dialog", "text": "antwort gesendet"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "say_your_reply.dialog", "text": "sag deine antwort"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_code_mismatch.dialog", "text": "{target} hat einen anderen intercom-code als du. stelle sicher, dass auf beiden geräten derselbe code gesetzt ist"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_no_code_set.dialog", "text": "{target} hat noch keinen intercom-code gesetzt. sage \"setze intercom-code auf\" gefolgt von einem code, auf dem gerät namens {target}"}
-{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "ich kann kein gerät namens {target} im netzwerk finden"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_not_found.dialog", "text": "ich kann kein gerät namens {target} finden"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_not_understood.dialog", "text": "entschuldigung, welches gerät meintest du?"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_refused.dialog", "text": "{target} nimmt keine nachrichten von diesem gerät an"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "target_unreachable.dialog", "text": "ich konnte {target} nicht erreichen"}
+{"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "test_message.dialog", "text": "das ist eine testnachricht der gegensprechanlage"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "want_to_reply.dialog", "text": "möchtest du antworten?"}
 {"lang": "de-DE", "skill": "ovos-skill-intercom", "dialog": "what_to_say.dialog", "text": "was soll ich sagen?"}
 {"lang": "de-DE", "skill": "ovos-skill-ip", "dialog": "dot.dialog", "text": "punkt"}
@@ -139436,6 +139441,9 @@
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "gut geübt! bis zum nächsten mal."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "gut geübt! bis bald."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "bye.dialog", "text": "schön gespielt heute. tschüss!"}
+{"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "calm_band.dialog", "text": "jetzt fängt die band an zu spielen."}
+{"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "calm_band_ends.dialog", "text": "letzte runde. dann hört die band auf."}
+{"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "calm_next.dialog", "text": "jetzt: {what}."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "chord_bass.dialog", "text": "auf dem bass spielt man {chord} ton für ton: {notes}. hör zu."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "chord_foreign.dialog", "text": "da ist ein {notes} dabei, das nicht dazugehört. prüf deine finger."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "chord_guitar.dialog", "text": "{chord}: {fingers}. hör zu."}
@@ -139485,6 +139493,9 @@
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "pause.dialog", "text": "sollen wir es nochmal versuchen, oder zum nächsten?"}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "paused.dialog", "text": "pause. sag weiter, wenn du bereit bist."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "phrase.dialog", "text": "stück {n} von {count}. hör zu."}
+{"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "qa_chord.dialog", "text": "{chord} hat diese töne: {notes}."}
+{"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_chord.dialog", "text": "soll ich dir zeigen, wie du ihn auf deinem instrument spielst?"}
+{"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "qa_offer_style.dialog", "text": "soll ich dir {style} vorspielen, damit du mitjammen kannst?"}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_1.dialog", "text": "ein kreuz erhöht einen ton um einen halbton. auf dem klavier ist das die taste gleich rechts - oft eine schwarze."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_2.dialog", "text": "ein b erniedrigt einen ton um einen halbton: die taste gleich links."}
 {"lang": "de-DE", "skill": "ovos-skill-music-teacher", "dialog": "read_acc_3.dialog", "text": "ein auflösungszeichen nimmt das kreuz oder das b wieder weg. kreuz und b gelten bis zum ende des takts."}
