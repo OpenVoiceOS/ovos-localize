@@ -27871,13 +27871,14 @@
 {"lang": "it-IT", "skill": "ovos-skill-spelling", "intent": "spell.intent", "template": "[puoi dirmi] (qual è|qual'è) l'ortografia di {word}", "slots": ["word"], "entity_values": {"word": []}}
 {"lang": "it-IT", "skill": "ovos-skill-spelling", "intent": "spell.intent", "template": "[(puoi|potresti)] (dirmi|dammi) l'ortografia di {word}", "slots": ["word"], "entity_values": {"word": []}}
 {"lang": "it-IT", "skill": "ovos-skill-spelling", "intent": "spell.intent", "template": "[l'] ortografia di [la parola] {word}", "slots": ["word"], "entity_values": {"word": []}}
-{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "install.intent", "template": "installa la skill {name}", "slots": ["name"], "entity_values": {"name": []}}
+{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "install.intent", "template": "installa (la|una) skill {name}", "slots": ["name"], "entity_values": {"name": []}}
+{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "install.intent", "template": "installa la skill (del|della|dei|delle|degli) {name}", "slots": ["name"], "entity_values": {"name": []}}
 {"lang": "it-IT", "skill": "ovos-skill-store", "intent": "install.intent", "template": "installa {name}", "slots": ["name"], "entity_values": {"name": []}}
 {"lang": "it-IT", "skill": "ovos-skill-store", "intent": "install.intent", "template": "aggiungi la skill {name}", "slots": ["name"], "entity_values": {"name": []}}
-{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "trova una skill (per|su) {query}", "slots": ["query"], "entity_values": {"query": []}}
-{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "c'è una skill (per|su) {query}", "slots": ["query"], "entity_values": {"query": []}}
-{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "cerca nel negozio [di skill] {query}", "slots": ["query"], "entity_values": {"query": []}}
-{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "che skill ci sono per {query}", "slots": ["query"], "entity_values": {"query": []}}
+{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "(trova|cerca) una skill (per|su|che) {query}", "slots": ["query"], "entity_values": {"query": []}}
+{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "c'è una skill (per|su|che) {query}", "slots": ["query"], "entity_values": {"query": []}}
+{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "cerca (nello store|nel negozio) [delle skill] {query}", "slots": ["query"], "entity_values": {"query": []}}
+{"lang": "it-IT", "skill": "ovos-skill-store", "intent": "search.intent", "template": "che skill (ci sono|hai) per {query}", "slots": ["query"], "entity_values": {"query": []}}
 {"lang": "it-IT", "skill": "ovos-skill-trivia-quiz", "intent": "play_category.intent", "template": "trivia su {category}", "slots": ["category"], "entity_values": {"category": []}}
 {"lang": "it-IT", "skill": "ovos-skill-trivia-quiz", "intent": "play_category.intent", "template": "quiz di cultura generale su {category}", "slots": ["category"], "entity_values": {"category": []}}
 {"lang": "it-IT", "skill": "ovos-skill-trivia-quiz", "intent": "play_category.intent", "template": "inizia un quiz di cultura generale su {category}", "slots": ["category"], "entity_values": {"category": []}}
