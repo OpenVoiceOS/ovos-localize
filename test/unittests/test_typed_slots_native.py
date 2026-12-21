@@ -1,7 +1,13 @@
 """Typed-slot surfaces come from numtag and chronologia.
 
-Expected values are the output of ovos-number-parser 24.7.0a1 and
-ovos-date-parser 22.0.1a9 for the same anchors, computed before the switch.
+The number rows match numtag.spell and, anchor for anchor, the output of
+ovos-number-parser 24.7.0a1 computed before the switch. The date rows for
+pt-PT, de-DE, fr-FR, es-ES, it-IT and fi-FI match ovos-date-parser 22.0.1a9
+computed before the switch: chronologia writes the same text as the date
+parser for those anchors, and it does not write fi-FI, so the date parser
+still answers there. The en-US date rows are chronologia's own text, which
+differs from ovos-date-parser ("friday, march fifteenth, twenty twenty
+four"), so they pin the switch.
 """
 import pytest
 
@@ -17,6 +23,11 @@ NUMBERS = {
 }
 
 DATES = {
+    # chronologia writes en-US differently from ovos-date-parser, so these
+    # rows fail if the chronologia call is reverted
+    "en-US": ["Friday March fifteenth twenty twenty-four",
+              "Thursday July fourth twenty twenty-four",
+              "Friday November twenty-second twenty twenty-four"],
     "pt-PT": ["sexta-feira, quinze de março de dois mil e vinte e quatro",
               "quinta-feira, quatro de julho de dois mil e vinte e quatro",
               "sexta-feira, vinte e dois de novembro de dois mil e vinte e quatro"],
