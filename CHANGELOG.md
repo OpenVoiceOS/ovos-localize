@@ -1,8 +1,8 @@
 # Changelog
 
-## [0.1.0a42](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a42) (2026-12-23)
+## [0.1.0a43](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a43) (2026-12-23)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a41...0.1.0a42)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a41...0.1.0a43)
 
 **Merged pull requests:**
 
