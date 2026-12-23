@@ -480,6 +480,14 @@
       return langs.find(l => l === 'en-US') || langs.find(l => l.split('-')[0].toLowerCase() === 'en');
     }
 
+    // The tag a repository files a language under. The dashboard merges
+    // equivalent tags (an-ES into an), and the folder keeps its own.
+    function ownLang(tags, lang, mergeMap) {
+      if (tags.includes(lang)) return lang;
+      const merged = mergeMap[lang] || lang;
+      return tags.find(t => mergeMap[t] === merged) || lang;
+    }
+
     async function fetchSkill(skillId) {
       const skill = await fetchJSON(`data/skills/${skillId}.json`);
       if (skill.chunks && skill.chunks.length > 0) {
@@ -788,11 +796,13 @@
      * @param {string} targetLang Language tag being translated into.
      * @param {string} [fileKey]  Resource name, when the reference is another file.
      * @param {object} [rules]    The table from data/locale_rules.json.
+     * @param {string} [ownPath]  Path of any file the repository has in the
+     *   target language. Its folder wins over the composed one.
      * @returns {{path: string, reason: string, collidesWith: string[]}}
      *   The target path, or an empty path and the reason it is refused:
      *   no-locale-root, unknown-tag or region-collision.
      */
-    function localePathForLangDetailed(refPath, targetLang, fileKey, rules) {
+    function localePathForLangDetailed(refPath, targetLang, fileKey, rules, ownPath) {
       const noRoot = { path: '', reason: 'no-locale-root', collidesWith: [] };
       const table = (rules || {}).tags;
       // No table is not the same answer as "this tag is not in the table".
@@ -808,19 +818,25 @@
       // (ocp/res/locale/en-us/Music.voc), and taking the first would read
       // 'locale' as the language.
       const isRoot = (seg) => seg === 'locale' || seg === 'res';
-      let idx = -1;
-      for (let i = parts.length - 1; i >= 0; i--) {
-        if (isRoot(parts[i]) && parts.length >= i + 3 && parts[i + 1] && !isRoot(parts[i + 1])) {
-          idx = i;
-          break;
+      const rootIndex = (segs) => {
+        for (let i = segs.length - 1; i >= 0; i--) {
+          if (isRoot(segs[i]) && segs.length >= i + 3 && segs[i + 1] && !isRoot(segs[i + 1])) return i;
         }
-      }
+        return -1;
+      };
+      const idx = rootIndex(parts);
       if (idx === -1) return noRoot;
       const rule = table[String(targetLang).trim().toLowerCase()];
       if (!rule) return { path: '', reason: 'unknown-tag', collidesWith: [] };
       const refSeg = parts[idx + 1];
+      const ownParts = String(ownPath || '').split('/');
+      const ownIdx = rootIndex(ownParts);
+      const ownSeg = ownIdx === -1 ? '' : ownParts[ownIdx + 1];
+      // A folder that the submission guard refuses is not followed.
+      const accepted = [rule.canonical, rule.canonical.toLowerCase(), ...(rule.bare_ok ? [rule.primary] : [])];
+      const own = accepted.includes(ownSeg) ? ownSeg : '';
       let seg;
-      if (refSeg.includes('-')) {
+      if ((own || refSeg).includes('-')) {
         seg = rule.canonical;
       } else {
         if (!rule.bare_ok) {
@@ -828,7 +844,8 @@
         }
         seg = rule.primary;
       }
-      if (refSeg === refSeg.toLowerCase()) seg = seg.toLowerCase();
+      if (own) seg = own;
+      else if (refSeg === refSeg.toLowerCase()) seg = seg.toLowerCase();
       const path = fileKey
         ? parts.slice(0, idx + 1).concat([seg, fileKey]).join('/')
         : parts.slice(0, idx + 1).concat([seg], parts.slice(idx + 2)).join('/');
@@ -2268,6 +2285,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       window._entityDb = entityDb;
       window._entityDisplayLangs = displayLangs;
       window._entityMeta = meta;
+      window._entityMergeMap = coverage.merge_map;
       filterEntities();
     }
 
@@ -2344,7 +2362,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
             </div>` : ''}
             <div class="flex flex-wrap gap-1.5">
               ${displayLangs.map(lang => {
-                const ld = entity.langs[lang];
+                const ld = entity.langs[ownLang(Object.keys(entity.langs), lang, window._entityMergeMap)];
                 const count = ld?.count || 0;
                 const target = Math.max(enCount, 5);
                 const hasData = count > 0;
@@ -2374,8 +2392,10 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
 
     async function renderSkillDetail(el, skillId, activeLang) {
       const skill = await fetchSkill(skillId);
+      const { merge_map: mergeMap } = await fetchJSON('data/coverage.json');
       const allSkillLangs = skill.languages;
-      const userLangs = getUserLangs();
+      activeLang = ownLang(allSkillLangs, activeLang, mergeMap);
+      const userLangs = getUserLangs().map(l => ownLang(allSkillLangs, l, mergeMap));
       const tabLangs = userLangs.length > 0 ? allSkillLangs.filter(l => userLangs.includes(l)) : allSkillLangs;
       if (!tabLangs.includes(activeLang) && allSkillLangs.includes(activeLang)) tabLangs.push(activeLang);
 
@@ -2503,6 +2523,9 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
     // =========================================================================
     async function renderEditor(el, skillId, fileKey, lang) {
       const skill = await fetchSkill(skillId);
+      const { merge_map: mergeMap } = await fetchJSON('data/coverage.json');
+      lang = ownLang(skill.languages, lang, mergeMap);
+      const ownPath = Object.values(skill.files).map(f => f.langs[lang]?.file_path).find(Boolean);
       const fileData = skill.files[fileKey];
       const [org, repo] = skill.repo.split('/');
 
@@ -2587,7 +2610,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       let pathCollidesWith = [];
       let pathRefusal = '';
       if (!filePath && srcData?.file_path) {
-        const placed = localePathForLangDetailed(srcData.file_path, lang, null, localeRules);
+        const placed = localePathForLangDetailed(srcData.file_path, lang, null, localeRules, ownPath);
         newFilePath = placed.path;
         pathCollidesWith = placed.collidesWith;
         pathRefusal = placed.reason;
@@ -2598,7 +2621,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         const anyLangs = Object.keys(anyFile?.langs || {});
         const anyPath = anyFile?.langs?.[englishLang(anyLangs) || anyLangs[0]]?.file_path || '';
         if (anyPath) {
-          const placed = localePathForLangDetailed(anyPath, lang, fileKey, localeRules);
+          const placed = localePathForLangDetailed(anyPath, lang, fileKey, localeRules, ownPath);
           newFilePath = placed.path;
           if (placed.collidesWith.length) pathCollidesWith = placed.collidesWith;
           pathRefusal = placed.reason;
