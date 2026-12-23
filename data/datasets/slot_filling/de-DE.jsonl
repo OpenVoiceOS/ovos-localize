@@ -1904,17 +1904,38 @@
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "wir haben kein {item} mehr", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "denk dran {item} zu kaufen", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "{item} auf die einkaufsliste bitte", "slots": ["item"], "entity_values": {"item": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "setz {item} auf die wunschliste für {who}", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "setz {item} auf die geschenkeliste für {who}", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "schreib {item} auf die wunschliste für {who}", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "schreib {item} auf die geschenkeliste für {who}", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "setz {item} auf {who} wunschliste", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "setz {item} auf {who} geschenkeliste", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "setz {item} auf die wunschliste", "slots": ["item"], "entity_values": {"item": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "add.intent", "template": "setz {item} auf die geschenkeliste", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "clear.intent", "template": "leere die liste {list}", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "clear.intent", "template": "lösche die liste {list}", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "clear.intent", "template": "lösche alles auf die liste {list}", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "clear.intent", "template": "entferne alles von der liste {list}", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "clear.intent", "template": "fang die liste {list} neu an", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "clear.intent", "template": "setz die liste {list} zurück", "slots": ["list"], "entity_values": {"list": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "erstelle eine wunschliste für {who}", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "erstelle eine geschenkeliste für {who}", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "mach eine wunschliste für {who}", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "mach eine geschenkeliste für {who}", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "erstelle eine liste namens {title}", "slots": ["title"], "entity_values": {"title": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "mach eine liste namens {title}", "slots": ["title"], "entity_values": {"title": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "create.intent", "template": "leg eine neue liste namens {title} an", "slots": ["title"], "entity_values": {"title": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "was steht auf die liste {list}", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "lies die liste {list} vor", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "lies mir die liste {list} vor", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "was ist auf die liste {list}", "slots": ["list"], "entity_values": {"list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "sag mir was auf die liste {list} steht", "slots": ["list"], "entity_values": {"list": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "was steht auf der wunschliste für {who}", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "was steht auf der geschenkeliste für {who}", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "was steht auf {who} wunschliste", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "was steht auf {who} geschenkeliste", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "lies die wunschliste für {who} vor", "slots": ["who"], "entity_values": {"who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "read.intent", "template": "lies die geschenkeliste für {who} vor", "slots": ["who"], "entity_values": {"who": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der liste {list}", "slots": ["item", "list"], "entity_values": {"item": [], "list": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der liste", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der einkaufsliste", "slots": ["item"], "entity_values": {"item": []}}
@@ -1927,6 +1948,12 @@
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "wir haben {item} gekauft", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "ich habe {item} gekauft", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "wir haben {item} besorgt", "slots": ["item"], "entity_values": {"item": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der wunschliste für {who}", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der geschenkeliste für {who}", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "streich {item} von {who} wunschliste", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "streich {item} von {who} geschenkeliste", "slots": ["item", "who"], "entity_values": {"item": [], "who": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der wunschliste", "slots": ["item"], "entity_values": {"item": []}}
+{"lang": "de-DE", "skill": "ovos-skill-lists", "intent": "remove.intent", "template": "nimm {item} von der geschenkeliste", "slots": ["item"], "entity_values": {"item": []}}
 {"lang": "de-DE", "skill": "ovos-skill-mark1-ctrl", "intent": "blink.intent", "template": "blinzle nach {direction}", "slots": ["direction"], "entity_values": {"direction": ["rechts", "links"]}}
 {"lang": "de-DE", "skill": "ovos-skill-mark1-ctrl", "intent": "brightness.intent", "template": "(ein wenig|) heller auf {brightness} (Prozent|)", "slots": ["brightness"], "entity_values": {"brightness": ["20", "50", "75", "100", "20 Prozent", "50 Prozent", "100 Prozent", "voll", "hell", "halb", "dunkel", "niedrig", "automatisch", "automatisch"]}}
 {"lang": "de-DE", "skill": "ovos-skill-mark1-ctrl", "intent": "brightness.intent", "template": "(ändere|setze|wechsele) (die|deine) (Augen|) (Helligkeit|Beleuchtung) (Stufe|) auf {brightness} (Prozent|)", "slots": ["brightness"], "entity_values": {"brightness": ["20", "50", "75", "100", "20 Prozent", "50 Prozent", "100 Prozent", "voll", "hell", "halb", "dunkel", "niedrig", "automatisch", "automatisch"]}}
