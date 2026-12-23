@@ -161555,8 +161555,8 @@ pt-PT	ovos-skill-weather	current_sunrise_future_local.dialog	o sol vai nascer à
 ru-RU	ovos-skill-weather	current_sunrise_future_local.dialog	восход будет в {time} сегодня
 sv-FI	ovos-skill-weather	current_sunrise_future_local.dialog	soluppgången kommer att vara {time} idag
 sv-SE	ovos-skill-weather	current_sunrise_future_local.dialog	soluppgången kommer att vara {time} idag
-tr-TR	ovos-skill-weather	current_sunrise_future_local.dialog	güneş bugün saat 0'da doğacak.
-tr-TR	ovos-skill-weather	current_sunrise_future_local.dialog	gün doğumu bugün saat 0'da olacak
+tr-TR	ovos-skill-weather	current_sunrise_future_local.dialog	güneş bugün saat {time}'da doğacak.
+tr-TR	ovos-skill-weather	current_sunrise_future_local.dialog	gün doğumu bugün saat {time}'da olacak
 ca-ES	ovos-skill-weather	current_sunrise_future_location.dialog	avui a {location} el sol s'ha post a {time}.
 ca-ES	ovos-skill-weather	current_sunrise_future_location.dialog	el sol ha sortit avui a {time} a {location}
 cs-CZ	ovos-skill-weather	current_sunrise_future_location.dialog	slunce dnes vyšlo v {time} v {location}
@@ -161836,7 +161836,6 @@ tr-TR	ovos-skill-weather	current_sunset_future_location.dialog	gün batımı bug
 tr-TR	ovos-skill-weather	current_sunset_future_location.dialog	{location}'da güneş bugün {time}'de batacak
 ca-ES	ovos-skill-weather	current_sunset_past_local.dialog	avui el sol s'ha post a les {time}
 ca-ES	ovos-skill-weather	current_sunset_past_local.dialog	avui la posta de sol era a les {time}
-ca-ES	ovos-skill-weather	current_sunset_past_local.dialog	avui, la sortida del sol és a les {time}
 cs-CZ	ovos-skill-weather	current_sunset_past_local.dialog	slunce dnes zapadlo v {time}
 cs-CZ	ovos-skill-weather	current_sunset_past_local.dialog	západ slunce byl dnes na {time}
 da-DK	ovos-skill-weather	current_sunset_past_local.dialog	solnedgang var kl. {time} i dag
@@ -161855,7 +161854,6 @@ es-ES	ovos-skill-weather	current_sunset_past_local.dialog	la puesta de sol era a
 eu-ES	ovos-skill-weather	current_sunset_past_local.dialog	eguzkia {time} gorde da gaur
 eu-ES	ovos-skill-weather	current_sunset_past_local.dialog	eguzkia {time} sartu da gaur
 eu-ES	ovos-skill-weather	current_sunset_past_local.dialog	ilunabarra {time} izan da gaur
-fa-IR	ovos-skill-weather	current_sunset_past_local.dialog	طلوع خورشید در {time} امروز
 fa-IR	ovos-skill-weather	current_sunset_past_local.dialog	خورشید در حالی که {time} امروز
 fa-IR	ovos-skill-weather	current_sunset_past_local.dialog	خورشید در حال سقوط است {time} امروز
 fi-FI	ovos-skill-weather	current_sunset_past_local.dialog	auringonlasku oli tänään {time}
@@ -161881,7 +161879,6 @@ nl-NL	ovos-skill-weather	current_sunset_past_local.dialog	de zon ging vandaag om
 nl-NL	ovos-skill-weather	current_sunset_past_local.dialog	zonsondergang was op {time} vandaag
 oc-FR	ovos-skill-weather	current_sunset_past_local.dialog	uèi lo solelh s'es pondut a las {time}
 oc-FR	ovos-skill-weather	current_sunset_past_local.dialog	uèi la ponduda de sol èra a las {time}
-oc-FR	ovos-skill-weather	current_sunset_past_local.dialog	uèi, la sortida del solelh es a las {time}
 pl-PL	ovos-skill-weather	current_sunset_past_local.dialog	zachód słońca był dziś na poziomie {time}
 pt-BR	ovos-skill-weather	current_sunset_past_local.dialog	o pôr do sol foi às {time} hoje
 pt-BR	ovos-skill-weather	current_sunset_past_local.dialog	o sol se pôs às {time} de hoje
@@ -161918,7 +161915,6 @@ eu-ES	ovos-skill-weather	current_sunset_past_location.dialog	eguzkia {time} gord
 eu-ES	ovos-skill-weather	current_sunset_past_location.dialog	eguzkia {time} sartu da gaur {location}
 eu-ES	ovos-skill-weather	current_sunset_past_location.dialog	ilunabarra {time} izan da gaur {location}
 fa-IR	ovos-skill-weather	current_sunset_past_location.dialog	در {location} خورشید در حال سقوط است {time} امروز
-fa-IR	ovos-skill-weather	current_sunset_past_location.dialog	طلوع خورشید در {time} امروز در {location}
 fa-IR	ovos-skill-weather	current_sunset_past_location.dialog	خورشید در حالی که {time} امروز در {location}
 fi-FI	ovos-skill-weather	current_sunset_past_location.dialog	auringonlasku oli {time} tänään {location}:ssä
 fi-FI	ovos-skill-weather	current_sunset_past_location.dialog	aurinko laski {time} tänään {location}:ssä.
@@ -163359,56 +163355,56 @@ sv-SE	ovos-skill-weather	daily_temperature_high_location.dialog	den kommer att v
 sv-SE	ovos-skill-weather	daily_temperature_high_location.dialog	{location} kommer att ha en höjdpunkt på {temperature} grader {day}
 tr-TR	ovos-skill-weather	daily_temperature_high_location.dialog	0 en yüksek {temperature} derece {day} olacak
 tr-TR	ovos-skill-weather	daily_temperature_high_location.dialog	1'de {day}'de {temperature} derece kadar yüksek olacaktır.
-ca-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	la previsió d'avui és d'una màxima de {high_temperature} i una mínima de {low_temperature}.
-cs-CZ	ovos-skill-weather	daily_temperature_high_low_local.dialog	podle dnešní předpovědi bude nejvyšší teplota {high_temperature} a nejnižší {low_temperature}.
-da-DK	ovos-skill-weather	daily_temperature_high_low_local.dialog	prognosen for i dag lyder på et maksimum på {high_temperature} og et minimum på {low_temperature}.
-de-DE	ovos-skill-weather	daily_temperature_high_low_local.dialog	die vorhersage für heute ist ein hoch von {high_temperature} und ein tief von {low_temperature}.
-en-US	ovos-skill-weather	daily_temperature_high_low_local.dialog	today's forecast is for a high of {high_temperature} and a low of {low_temperature}.
-es-CO	ovos-skill-weather	daily_temperature_high_low_local.dialog	la previsión para hoy es de una máxima de {high_temperature} y una mínima de {low_temperature}.
-es-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	la previsión para hoy es de una máxima de {high_temperature} y una mínima de {low_temperature}.
-eu-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	gaurko iragarpenak {high_temperature} maximoa eta {low_temperature} minimoa eman ditu.
-fa-IR	ovos-skill-weather	daily_temperature_high_low_local.dialog	پیش بینی های امروز به میزان قابل توجهی در {high_temperature} و کمی از {low_temperature}.
-fi-FI	ovos-skill-weather	daily_temperature_high_low_local.dialog	tämän päivän ennuste on korkeimmillaan {high_temperature} ja matalimmillaan {low_temperature}.
-fr-FR	ovos-skill-weather	daily_temperature_high_low_local.dialog	les prévisions pour aujourd'hui annoncent un maximum de {high_temperature} et un minimum de {low_temperature}.
-gl-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	a previsión para hoxe é unha máxima de {high_temperature} e unha mínima de {low_temperature}.
-hu-HU	ovos-skill-weather	daily_temperature_high_low_local.dialog	a mai előrejelzés szerint a legmagasabb hőmérséklet {high_temperature}, a legalacsonyabb pedig {low_temperature} lesz.
-it-IT	ovos-skill-weather	daily_temperature_high_low_local.dialog	le previsioni per oggi indicano una massima di {high_temperature} e una minima di {low_temperature}.
-kab	ovos-skill-weather	daily_temperature_high_low_local.dialog	asanay n wass-a: tafesna tameqrant d {high_temperature}, tamecṭuḥt d {low_temperature}.
-nb-NO	ovos-skill-weather	daily_temperature_high_low_local.dialog	værmeldingen for i dag sier en makstemperatur på {high_temperature} og en minimumstemperatur på {low_temperature}.
-nl-NL	ovos-skill-weather	daily_temperature_high_low_local.dialog	de voorspelling voor vandaag is een maximum van {high_temperature} en een minimum van {low_temperature}.
-oc-FR	ovos-skill-weather	daily_temperature_high_low_local.dialog	la prevision d'es uèi d'una maximala de {high_temperature} e una minima de {low_temperature}.
-pl-PL	ovos-skill-weather	daily_temperature_high_low_local.dialog	dzisiejsza prognoza przewiduje wyż {high_temperature} i niż {low_temperature}.
-pt-BR	ovos-skill-weather	daily_temperature_high_low_local.dialog	a previsão para hoje é de uma máxima de {high_temperature} e uma mínima de {low_temperature}.
-pt-PT	ovos-skill-weather	daily_temperature_high_low_local.dialog	a previsão para hoje é de uma máxima de {high_temperature} e uma mínima de {low_temperature}.
-ru-RU	ovos-skill-weather	daily_temperature_high_low_local.dialog	прогноз на сегодня - максимум {high_temperature} и минимум {low_temperature}.
-sv-FI	ovos-skill-weather	daily_temperature_high_low_local.dialog	dagens prognos visar en högsta temperatur på {high_temperature} och en lägsta temperatur på {low_temperature}.
-sv-SE	ovos-skill-weather	daily_temperature_high_low_local.dialog	dagens prognos visar en högsta temperatur på {high_temperature} och en lägsta temperatur på {low_temperature}.
-tr-TR	ovos-skill-weather	daily_temperature_high_low_local.dialog	bugünün tahmini en yüksek {high_temperature}, en düşük {low_temperature}.
-ca-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	la previsió d'avui a {location} és una màxima de {high_temperature} i una mínima de {low_temperature}.
-cs-CZ	ovos-skill-weather	daily_temperature_high_low_location.dialog	dnešní předpověď v {location} hlásí maxima {high_temperature} a minima {low_temperature}.
-da-DK	ovos-skill-weather	daily_temperature_high_low_location.dialog	prognosen for i dag i {location} er et højpunkt på {high_temperature} og et lavpunkt på {low_temperature}.
-de-DE	ovos-skill-weather	daily_temperature_high_low_location.dialog	die vorhersage für den heutigen tag in {location} ist ein hoch von {high_temperature} und ein tief von {low_temperature}.
-en-US	ovos-skill-weather	daily_temperature_high_low_location.dialog	today's forecast in {location} is for a high of {high_temperature} and a low of {low_temperature}.
-es-CO	ovos-skill-weather	daily_temperature_high_low_location.dialog	la previsión para hoy es de una máxima de {high_temperature} y una mínima de {low_temperature} en {location}.
-es-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	la previsión para hoy es de una máxima de {high_temperature} y una mínima de {low_temperature} en {location}.
-eu-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	gaurko iragarpenak {high_temperature} maximoa eta {low_temperature} minimoa eman ditu {location}.
-fa-IR	ovos-skill-weather	daily_temperature_high_low_location.dialog	پیش بینی های امروز در {location} برای یک سطح بالا از {high_temperature} و کمی از {low_temperature}.
-fi-FI	ovos-skill-weather	daily_temperature_high_low_location.dialog	tämän päivän ennuste {location}:ssa on korkeimmillaan {high_temperature} ja matalimmillaan {low_temperature}.
-fr-FR	ovos-skill-weather	daily_temperature_high_low_location.dialog	les prévisions pour aujourd'hui à {location} font état d'un maximum de {high_temperature} et d'un minimum de {low_temperature}.
-gl-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	a previsión de hoxe en {location} é unha máxima de {high_temperature} e unha mínima de {low_temperature}.
-hu-HU	ovos-skill-weather	daily_temperature_high_low_location.dialog	a mai előrejelzés szerint {location}-ban a legmagasabb hőmérséklet {high_temperature}, a legalacsonyabb pedig {low_temperature} lesz.
-it-IT	ovos-skill-weather	daily_temperature_high_low_location.dialog	le previsioni per oggi a {location} prevedono una massima di {high_temperature} e una minima di {low_temperature}.
-kab	ovos-skill-weather	daily_temperature_high_low_location.dialog	asanay n wass-a di {location}: tafesna tameqrant d {high_temperature}, tamecṭuḥt d {low_temperature}.
-nb-NO	ovos-skill-weather	daily_temperature_high_low_location.dialog	værmeldingen for i dag i {location} sier en makstemperatur på {high_temperature} og en minimumstemperatur på {low_temperature}.
-nl-NL	ovos-skill-weather	daily_temperature_high_low_location.dialog	de voorspelling voor vandaag in {location} is een maximum van {high_temperature} en een minimum van {low_temperature}.
-oc-FR	ovos-skill-weather	daily_temperature_high_low_location.dialog	la prevision d'uèi a {location} es una maximala de {high_temperature} e una minima de {low_temperature}.
-pl-PL	ovos-skill-weather	daily_temperature_high_low_location.dialog	dzisiejsza prognoza w {location} przewiduje wyż {high_temperature} i niż {low_temperature}.
-pt-BR	ovos-skill-weather	daily_temperature_high_low_location.dialog	a previsão para hoje em {location} é de uma máxima de {high_temperature} e uma mínima de {low_temperature}.
-pt-PT	ovos-skill-weather	daily_temperature_high_low_location.dialog	a previsão para hoje em {location} é de uma máxima de {high_temperature} e uma mínima de {low_temperature}.
-ru-RU	ovos-skill-weather	daily_temperature_high_low_location.dialog	сегодня в {location} прогнозируется максимум {high_temperature} и минимум {low_temperature}.
-sv-FI	ovos-skill-weather	daily_temperature_high_low_location.dialog	dagens prognos för {location} är en högsta nivå på {high_temperature} och en lägsta nivå på {low_temperature}.
-sv-SE	ovos-skill-weather	daily_temperature_high_low_location.dialog	dagens prognos för {location} är en högsta nivå på {high_temperature} och en lägsta nivå på {low_temperature}.
-tr-TR	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location} için bugünün tahmini en yüksek {high_temperature}, en düşük {low_temperature}.
+ca-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: una màxima de {high_temperature} i una mínima de {low_temperature}.
+cs-CZ	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: nejvyšší teplota {high_temperature} a nejnižší {low_temperature}.
+da-DK	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: et maksimum på {high_temperature} og et minimum på {low_temperature}.
+de-DE	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: ein hoch von {high_temperature} und ein tief von {low_temperature}.
+en-US	ovos-skill-weather	daily_temperature_high_low_local.dialog	the forecast for {day} is for a high of {high_temperature} and a low of {low_temperature}.
+es-CO	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: una máxima de {high_temperature} y una mínima de {low_temperature}.
+es-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: una máxima de {high_temperature} y una mínima de {low_temperature}.
+eu-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: {high_temperature} maximoa eta {low_temperature} minimoa.
+fa-IR	ovos-skill-weather	daily_temperature_high_low_local.dialog	پیش بینی های {day} به میزان قابل توجهی در {high_temperature} و کمی از {low_temperature}.
+fi-FI	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: korkeimmillaan {high_temperature} ja matalimmillaan {low_temperature}.
+fr-FR	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: un maximum de {high_temperature} et un minimum de {low_temperature}.
+gl-ES	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: unha máxima de {high_temperature} e unha mínima de {low_temperature}.
+hu-HU	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: a legmagasabb hőmérséklet {high_temperature}, a legalacsonyabb pedig {low_temperature} lesz.
+it-IT	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: una massima di {high_temperature} e una minima di {low_temperature}.
+kab	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: tafesna tameqrant d {high_temperature}, tamecṭuḥt d {low_temperature}.
+nb-NO	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: en makstemperatur på {high_temperature} og en minimumstemperatur på {low_temperature}.
+nl-NL	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: een maximum van {high_temperature} en een minimum van {low_temperature}.
+oc-FR	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: una maximala de {high_temperature} e una minima de {low_temperature}.
+pl-PL	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: wyż {high_temperature} i niż {low_temperature}.
+pt-BR	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: uma máxima de {high_temperature} e uma mínima de {low_temperature}.
+pt-PT	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: uma máxima de {high_temperature} e uma mínima de {low_temperature}.
+ru-RU	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: максимум {high_temperature} и минимум {low_temperature}.
+sv-FI	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: en högsta temperatur på {high_temperature} och en lägsta temperatur på {low_temperature}.
+sv-SE	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: en högsta temperatur på {high_temperature} och en lägsta temperatur på {low_temperature}.
+tr-TR	ovos-skill-weather	daily_temperature_high_low_local.dialog	{day}: en yüksek {high_temperature}, en düşük {low_temperature}.
+ca-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: una màxima de {high_temperature} i una mínima de {low_temperature}.
+cs-CZ	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: maxima {high_temperature} a minima {low_temperature}.
+da-DK	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: et højpunkt på {high_temperature} og et lavpunkt på {low_temperature}.
+de-DE	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: ein hoch von {high_temperature} und ein tief von {low_temperature}.
+en-US	ovos-skill-weather	daily_temperature_high_low_location.dialog	the forecast for {day} in {location} is for a high of {high_temperature} and a low of {low_temperature}.
+es-CO	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: una máxima de {high_temperature} y una mínima de {low_temperature}.
+es-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: una máxima de {high_temperature} y una mínima de {low_temperature}.
+eu-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: {high_temperature} maximoa eta {low_temperature} minimoa.
+fa-IR	ovos-skill-weather	daily_temperature_high_low_location.dialog	پیش بینی های {day} در {location} برای یک سطح بالا از {high_temperature} و کمی از {low_temperature}.
+fi-FI	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: korkeimmillaan {high_temperature} ja matalimmillaan {low_temperature}.
+fr-FR	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: un maximum de {high_temperature} et un minimum de {low_temperature}.
+gl-ES	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: unha máxima de {high_temperature} e unha mínima de {low_temperature}.
+hu-HU	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: a legmagasabb hőmérséklet {high_temperature}, a legalacsonyabb pedig {low_temperature} lesz.
+it-IT	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: una massima di {high_temperature} e una minima di {low_temperature}.
+kab	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: tafesna tameqrant d {high_temperature}, tamecṭuḥt d {low_temperature}.
+nb-NO	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: en makstemperatur på {high_temperature} og en minimumstemperatur på {low_temperature}.
+nl-NL	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: een maximum van {high_temperature} en een minimum van {low_temperature}.
+oc-FR	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: una maximala de {high_temperature} e una minima de {low_temperature}.
+pl-PL	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: wyż {high_temperature} i niż {low_temperature}.
+pt-BR	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: uma máxima de {high_temperature} e uma mínima de {low_temperature}.
+pt-PT	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: uma máxima de {high_temperature} e uma mínima de {low_temperature}.
+ru-RU	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: максимум {high_temperature} и минимум {low_temperature}.
+sv-FI	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: en högsta nivå på {high_temperature} och en lägsta nivå på {low_temperature}.
+sv-SE	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: en högsta nivå på {high_temperature} och en lägsta nivå på {low_temperature}.
+tr-TR	ovos-skill-weather	daily_temperature_high_low_location.dialog	{location}, {day}: en yüksek {high_temperature}, en düşük {low_temperature}.
 ca-ES	ovos-skill-weather	daily_temperature_local.dialog	el {day} estarem a {temperature}
 ca-ES	ovos-skill-weather	daily_temperature_local.dialog	el {day} la temperatura serà de {temperature} graus.
 cs-CZ	ovos-skill-weather	daily_temperature_local.dialog	{day} bude {temperature}
@@ -353490,6 +353486,7 @@ vi-VN	chronologia	marker_minute_word.voc	phút
 zh-CN	chronologia	marker_minute_word.voc	分
 mwr	chronologia	marker_minutes_length.voc	तांई
 fr-FR	chronologia	marker_modifier_of.voc	de
+fa-IR	chronologia	marker_month_homograph.voc	می
 ca-ES	chronologia	marker_month_marker.voc	passat
 ca-ES	chronologia	marker_month_marker.voc	anterior
 ca-ES	chronologia	marker_month_marker.voc	últim
@@ -359739,8 +359736,8 @@ cs-CZ	chronologia	named_day_-1.voc	včerejších
 cs-CZ	chronologia	named_day_-1.voc	včerejšími
 cs-CZ	chronologia	named_day_-1.voc	včerejšíma
 cy	chronologia	named_day_-1.voc	ddoe
-da-DK	chronologia	named_day_-1.voc	igår
 da-DK	chronologia	named_day_-1.voc	i går
+da-DK	chronologia	named_day_-1.voc	igår
 da-DK	chronologia	named_day_-1.voc	gårsdagen
 da-DK	chronologia	named_day_-1.voc	gårsdagens
 de-DE	chronologia	named_day_-1.voc	gestern
@@ -359870,15 +359867,15 @@ mt	chronologia	named_day_-1.voc	lbieraħ
 mt	chronologia	named_day_-1.voc	ilbieraħ
 mt	chronologia	named_day_-1.voc	il-bieraħ
 mwl	chronologia	named_day_-1.voc	onte
+nb-NO	chronologia	named_day_-1.voc	i går
 nb-NO	chronologia	named_day_-1.voc	igår
 nb-NO	chronologia	named_day_-1.voc	går
-nb-NO	chronologia	named_day_-1.voc	i går
 nb-NO	chronologia	named_day_-1.voc	gårsdagen
 nb-NO	chronologia	named_day_-1.voc	gårsdagens
 nl-NL	chronologia	named_day_-1.voc	gisteren
+nn-NO	chronologia	named_day_-1.voc	i går
 nn-NO	chronologia	named_day_-1.voc	igår
 nn-NO	chronologia	named_day_-1.voc	går
-nn-NO	chronologia	named_day_-1.voc	i går
 nn-NO	chronologia	named_day_-1.voc	gårsdagen
 nn-NO	chronologia	named_day_-1.voc	gårsdagens
 nn-NO	chronologia	named_day_-1.voc	gårdagen
@@ -359945,8 +359942,8 @@ sr	chronologia	named_day_-1.voc	јучерашњу
 sr	chronologia	named_day_-1.voc	јучерашњом
 sr	chronologia	named_day_-1.voc	јучерашњих
 sr	chronologia	named_day_-1.voc	јучерашњима
-sv-SE	chronologia	named_day_-1.voc	igår
 sv-SE	chronologia	named_day_-1.voc	i går
+sv-SE	chronologia	named_day_-1.voc	igår
 sw	chronologia	named_day_-1.voc	jana
 ta	chronologia	named_day_-1.voc	நேற்று
 th-TH	chronologia	named_day_-1.voc	เมื่อวาน
@@ -360102,8 +360099,8 @@ cs-CZ	chronologia	named_day_0.voc	dnešními
 cs-CZ	chronologia	named_day_0.voc	dnešníma
 cy	chronologia	named_day_0.voc	heddiw
 cy	chronologia	named_day_0.voc	heddi
-da-DK	chronologia	named_day_0.voc	idag
 da-DK	chronologia	named_day_0.voc	i dag
+da-DK	chronologia	named_day_0.voc	idag
 da-DK	chronologia	named_day_0.voc	dagens ret
 da-DK	chronologia	named_day_0.voc	dagens morgenmad
 da-DK	chronologia	named_day_0.voc	dagens frokost
@@ -360191,11 +360188,11 @@ mt	chronologia	named_day_0.voc	illum
 mt	chronologia	named_day_0.voc	llum
 mwl	chronologia	named_day_0.voc	hoije
 mwr	chronologia	named_day_0.voc	आज
-nb-NO	chronologia	named_day_0.voc	idag
 nb-NO	chronologia	named_day_0.voc	i dag
+nb-NO	chronologia	named_day_0.voc	idag
 nl-NL	chronologia	named_day_0.voc	vandaag
-nn-NO	chronologia	named_day_0.voc	idag
 nn-NO	chronologia	named_day_0.voc	i dag
+nn-NO	chronologia	named_day_0.voc	idag
 oc	chronologia	named_day_0.voc	uèi
 oc	chronologia	named_day_0.voc	uei
 pl-PL	chronologia	named_day_0.voc	dziś
@@ -360223,8 +360220,8 @@ sl-SI	chronologia	named_day_0.voc	danes
 sq	chronologia	named_day_0.voc	sot
 sr	chronologia	named_day_0.voc	danas
 sr	chronologia	named_day_0.voc	данас
-sv-SE	chronologia	named_day_0.voc	idag
 sv-SE	chronologia	named_day_0.voc	i dag
+sv-SE	chronologia	named_day_0.voc	idag
 sw	chronologia	named_day_0.voc	leo
 ta	chronologia	named_day_0.voc	இன்று
 th-TH	chronologia	named_day_0.voc	วันนี้
@@ -360235,10 +360232,10 @@ vi-VN	chronologia	named_day_0.voc	hôm nay
 zh-CN	chronologia	named_day_0.voc	今天
 an	chronologia	named_day_1.voc	demán
 an	chronologia	named_day_1.voc	manyana
+ar	chronologia	named_day_1.voc	غدًا
 ar	chronologia	named_day_1.voc	غد
 ar	chronologia	named_day_1.voc	غدا
 ar	chronologia	named_day_1.voc	الغد
-ar	chronologia	named_day_1.voc	غدًا
 ast	chronologia	named_day_1.voc	mañana
 ast	chronologia	named_day_1.voc	manana
 az-AZ	chronologia	named_day_1.voc	sabah
@@ -360267,8 +360264,8 @@ cs-CZ	chronologia	named_day_1.voc	zítřejšími
 cs-CZ	chronologia	named_day_1.voc	zítřejšíma
 cy	chronologia	named_day_1.voc	yfory
 cy	chronologia	named_day_1.voc	fory
-da-DK	chronologia	named_day_1.voc	imorgen
 da-DK	chronologia	named_day_1.voc	i morgen
+da-DK	chronologia	named_day_1.voc	imorgen
 de-DE	chronologia	named_day_1.voc	morgen
 de-DE	chronologia	named_day_1.voc	morgige
 de-DE	chronologia	named_day_1.voc	morgigen
@@ -360404,15 +360401,15 @@ mk	chronologia	named_day_1.voc	утре
 ms	chronologia	named_day_1.voc	esok
 mt	chronologia	named_day_1.voc	għada
 mwl	chronologia	named_day_1.voc	manhana
+nb-NO	chronologia	named_day_1.voc	i morgen
 nb-NO	chronologia	named_day_1.voc	imorgen
 nb-NO	chronologia	named_day_1.voc	morgen
-nb-NO	chronologia	named_day_1.voc	i morgen
 nb-NO	chronologia	named_day_1.voc	morgendagen
 nb-NO	chronologia	named_day_1.voc	morgendagens
 nl-NL	chronologia	named_day_1.voc	morgen
+nn-NO	chronologia	named_day_1.voc	i morgon
 nn-NO	chronologia	named_day_1.voc	imorgon
 nn-NO	chronologia	named_day_1.voc	morgon
-nn-NO	chronologia	named_day_1.voc	i morgon
 nn-NO	chronologia	named_day_1.voc	morgondagen
 nn-NO	chronologia	named_day_1.voc	morgondagens
 oc	chronologia	named_day_1.voc	deman
@@ -360477,8 +360474,8 @@ sr	chronologia	named_day_1.voc	сутрашњу
 sr	chronologia	named_day_1.voc	сутрашњом
 sr	chronologia	named_day_1.voc	сутрашњих
 sr	chronologia	named_day_1.voc	сутрашњима
-sv-SE	chronologia	named_day_1.voc	imorgon
 sv-SE	chronologia	named_day_1.voc	i morgon
+sv-SE	chronologia	named_day_1.voc	imorgon
 sv-SE	chronologia	named_day_1.voc	morgondagen
 sv-SE	chronologia	named_day_1.voc	morgondagens
 sw	chronologia	named_day_1.voc	kesho
@@ -367608,6 +367605,11 @@ da-DK	ovos-media	nothing_playing.dialog	jeg afspiller ikke noget lige nu
 en-US	ovos-media	nothing_playing.dialog	nothing is playing right now
 en-US	ovos-media	nothing_playing.dialog	there's nothing playing at the moment
 en-US	ovos-media	nothing_playing.dialog	i'm not playing anything right now
+da-DK	ovos-media	now_playing_album.dialog	det her er fra albummet {album}
+da-DK	ovos-media	now_playing_album.dialog	denne sang er fra albummet {album}
+en-US	ovos-media	now_playing_album.dialog	this is from the album {album}
+en-US	ovos-media	now_playing_album.dialog	this song is from {album}
+en-US	ovos-media	now_playing_album.dialog	the album is {album}
 da-DK	ovos-media	now_playing_artist.dialog	det her er {artist}
 da-DK	ovos-media	now_playing_artist.dialog	det er {artist}
 da-DK	ovos-media	now_playing_artist.dialog	denne sang er af {artist}
@@ -516764,14 +516766,11 @@ pt-BR	ovos-skill-prospector	skill_status.dialog	{skill} está na versão {versio
 pt-PT	ovos-skill-prospector	skill_status.dialog	{skill} está na versão {version}, com {to_fix} coisas para corrigir.
 sv-SE	ovos-skill-prospector	skill_status.dialog	{skill} är i version {version}, med {to_fix} saker att rätta.
 ca-ES	ovos-skill-prospector	skill_status.intent	com està el skill {skill}
-ca-ES	ovos-skill-prospector	skill_status.intent	com està {skill}
 ca-ES	ovos-skill-prospector	skill_status.intent	què saps del skill {skill}
 ca-ES	ovos-skill-prospector	skill_status.intent	el skill {skill} està actualitzat
 ca-ES	ovos-skill-prospector	skill_status.intent	el skill {skill} està publicat
 ca-ES	ovos-skill-prospector	skill_status.intent	el skill {skill} està sa
-da-DK	ovos-skill-prospector	skill_status.intent	hvordan har {skill} det
 da-DK	ovos-skill-prospector	skill_status.intent	hvordan har {skill} skillen det
-da-DK	ovos-skill-prospector	skill_status.intent	hvordan står det til med {skill}
 da-DK	ovos-skill-prospector	skill_status.intent	hvordan står det til med {skill} skillen
 da-DK	ovos-skill-prospector	skill_status.intent	hvad ved du om {skill} skillen
 da-DK	ovos-skill-prospector	skill_status.intent	er {skill} skillen opdateret
@@ -516779,14 +516778,12 @@ da-DK	ovos-skill-prospector	skill_status.intent	er {skill} skillen sund
 da-DK	ovos-skill-prospector	skill_status.intent	er {skill} skillen udgivet
 de-DE	ovos-skill-prospector	skill_status.intent	wie geht es dem {skill} skill
 de-DE	ovos-skill-prospector	skill_status.intent	wie geht es {skill} skill
-de-DE	ovos-skill-prospector	skill_status.intent	wie geht es {skill}
 de-DE	ovos-skill-prospector	skill_status.intent	was weißt du über den {skill} skill
 de-DE	ovos-skill-prospector	skill_status.intent	ist der {skill} skill aktuell
 de-DE	ovos-skill-prospector	skill_status.intent	ist der {skill} skill gesund
 de-DE	ovos-skill-prospector	skill_status.intent	ist der {skill} skill veröffentlicht
 en-US	ovos-skill-prospector	skill_status.intent	how is the {skill} skill doing
 en-US	ovos-skill-prospector	skill_status.intent	how is {skill} skill doing
-en-US	ovos-skill-prospector	skill_status.intent	how is {skill} doing
 en-US	ovos-skill-prospector	skill_status.intent	what do you know about the {skill} skill
 en-US	ovos-skill-prospector	skill_status.intent	how healthy is the {skill} skill
 en-US	ovos-skill-prospector	skill_status.intent	how healthy is the {skill} skill in
@@ -516803,64 +516800,52 @@ en-US	ovos-skill-prospector	skill_status.intent	is {skill} skill healthy
 en-US	ovos-skill-prospector	skill_status.intent	is {skill} skill released
 en-US	ovos-skill-prospector	skill_status.intent	is {skill} skill up to date
 es-ES	ovos-skill-prospector	skill_status.intent	cómo está el skill {skill}
-es-ES	ovos-skill-prospector	skill_status.intent	cómo está {skill}
 es-ES	ovos-skill-prospector	skill_status.intent	qué sabes del skill {skill}
 es-ES	ovos-skill-prospector	skill_status.intent	está el skill {skill} actualizado
 es-ES	ovos-skill-prospector	skill_status.intent	está el skill {skill} publicado
 es-ES	ovos-skill-prospector	skill_status.intent	está el skill {skill} sano
 eu-ES	ovos-skill-prospector	skill_status.intent	nola dago {skill} skilla
-eu-ES	ovos-skill-prospector	skill_status.intent	nola dago {skill}
 eu-ES	ovos-skill-prospector	skill_status.intent	zer dakizu {skill} skillari buruz
 eu-ES	ovos-skill-prospector	skill_status.intent	{skill} skilla argitaratuta dago
 eu-ES	ovos-skill-prospector	skill_status.intent	{skill} skilla eguneratuta dago
 eu-ES	ovos-skill-prospector	skill_status.intent	{skill} skilla osasuntsu dago
 fr-FR	ovos-skill-prospector	skill_status.intent	comment va le skill {skill}
-fr-FR	ovos-skill-prospector	skill_status.intent	comment va {skill}
 fr-FR	ovos-skill-prospector	skill_status.intent	que sais-tu du skill {skill}
 fr-FR	ovos-skill-prospector	skill_status.intent	le skill {skill} est-il en bonne santé
 fr-FR	ovos-skill-prospector	skill_status.intent	le skill {skill} est-il publié
 fr-FR	ovos-skill-prospector	skill_status.intent	le skill {skill} est-il à jour
 gl-ES	ovos-skill-prospector	skill_status.intent	como está o skill {skill}
-gl-ES	ovos-skill-prospector	skill_status.intent	como está {skill}
 gl-ES	ovos-skill-prospector	skill_status.intent	que sabes do skill {skill}
 gl-ES	ovos-skill-prospector	skill_status.intent	está o skill {skill} actualizado
 gl-ES	ovos-skill-prospector	skill_status.intent	está o skill {skill} publicado
 gl-ES	ovos-skill-prospector	skill_status.intent	está o skill {skill} san
 it-IT	ovos-skill-prospector	skill_status.intent	come sta lo skill {skill}
-it-IT	ovos-skill-prospector	skill_status.intent	come sta {skill}
 it-IT	ovos-skill-prospector	skill_status.intent	cosa sai dello skill {skill}
 it-IT	ovos-skill-prospector	skill_status.intent	lo skill {skill} è aggiornato
 it-IT	ovos-skill-prospector	skill_status.intent	lo skill {skill} è in salute
 it-IT	ovos-skill-prospector	skill_status.intent	lo skill {skill} è pubblicato
-nb-NO	ovos-skill-prospector	skill_status.intent	hvordan har {skill} det
 nb-NO	ovos-skill-prospector	skill_status.intent	hvordan har {skill} skillen det
-nb-NO	ovos-skill-prospector	skill_status.intent	hvordan står det til med {skill}
 nb-NO	ovos-skill-prospector	skill_status.intent	hvordan står det til med {skill} skillen
 nb-NO	ovos-skill-prospector	skill_status.intent	hva vet du om {skill} skillen
 nb-NO	ovos-skill-prospector	skill_status.intent	er {skill} skillen frisk
 nb-NO	ovos-skill-prospector	skill_status.intent	er {skill} skillen oppdatert
 nb-NO	ovos-skill-prospector	skill_status.intent	er {skill} skillen utgitt
 nl-NL	ovos-skill-prospector	skill_status.intent	hoe gaat het met de {skill} skill
-nl-NL	ovos-skill-prospector	skill_status.intent	hoe gaat het met {skill}
 nl-NL	ovos-skill-prospector	skill_status.intent	wat weet je over de {skill} skill
 nl-NL	ovos-skill-prospector	skill_status.intent	is de {skill} skill bijgewerkt
 nl-NL	ovos-skill-prospector	skill_status.intent	is de {skill} skill gezond
 nl-NL	ovos-skill-prospector	skill_status.intent	is de {skill} skill uitgebracht
 pt-BR	ovos-skill-prospector	skill_status.intent	como está o skill {skill}
-pt-BR	ovos-skill-prospector	skill_status.intent	como está {skill}
 pt-BR	ovos-skill-prospector	skill_status.intent	o que você sabe sobre o skill {skill}
 pt-BR	ovos-skill-prospector	skill_status.intent	o skill {skill} está atualizado
 pt-BR	ovos-skill-prospector	skill_status.intent	o skill {skill} está publicado
 pt-BR	ovos-skill-prospector	skill_status.intent	o skill {skill} está saudável
 pt-PT	ovos-skill-prospector	skill_status.intent	como está o skill {skill}
-pt-PT	ovos-skill-prospector	skill_status.intent	como está {skill}
 pt-PT	ovos-skill-prospector	skill_status.intent	o que sabes sobre o skill {skill}
 pt-PT	ovos-skill-prospector	skill_status.intent	o skill {skill} está atualizado
 pt-PT	ovos-skill-prospector	skill_status.intent	o skill {skill} está publicado
 pt-PT	ovos-skill-prospector	skill_status.intent	o skill {skill} está saudável
-sv-SE	ovos-skill-prospector	skill_status.intent	hur mår {skill}
 sv-SE	ovos-skill-prospector	skill_status.intent	hur mår {skill} skillen
-sv-SE	ovos-skill-prospector	skill_status.intent	hur står det till med {skill}
 sv-SE	ovos-skill-prospector	skill_status.intent	hur står det till med {skill} skillen
 sv-SE	ovos-skill-prospector	skill_status.intent	vad vet du om {skill} skillen
 sv-SE	ovos-skill-prospector	skill_status.intent	är {skill} skillen frisk
