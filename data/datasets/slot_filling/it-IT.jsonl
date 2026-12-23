@@ -14242,8 +14242,7 @@
 {"lang": "it-IT", "skill": "ovos-media-classifier", "intent": "visual_story.intent", "template": "<lead_watch> the digital story {visual_story_title}", "slots": ["visual_story_title"], "entity_values": {"visual_story_title": []}}
 {"lang": "it-IT", "skill": "ovos-media-classifier", "intent": "visual_story.intent", "template": "<lead_watch> got the motion comic {visual_story_title}", "slots": ["visual_story_title"], "entity_values": {"visual_story_title": []}}
 {"lang": "it-IT", "skill": "ovos-media-classifier", "intent": "visual_story.intent", "template": "<lead_watch> do you have the webtoon {visual_story_title}", "slots": ["visual_story_title"], "entity_values": {"visual_story_title": []}}
-{"lang": "it-IT", "skill": "ovos-ocp-pipeline-plugin", "intent": "play.intent", "template": "racconta {query}", "slots": ["query"], "entity_values": {"query": []}}
-{"lang": "it-IT", "skill": "ovos-ocp-pipeline-plugin", "intent": "play.intent", "template": "raccontami {query}", "slots": ["query"], "entity_values": {"query": []}}
+{"lang": "it-IT", "skill": "ovos-ocp-pipeline-plugin", "intent": "play.intent", "template": "(racconta|raccontami) la (favola|fiaba) (di|del|della|dei|delle|degli) {query}", "slots": ["query"], "entity_values": {"query": []}}
 {"lang": "it-IT", "skill": "ovos-ocp-pipeline-plugin", "intent": "play.intent", "template": "riproduci {query}", "slots": ["query"], "entity_values": {"query": []}}
 {"lang": "it-IT", "skill": "ovos-ocp-pipeline-plugin", "intent": "play.intent", "template": "riproducimi {query}", "slots": ["query"], "entity_values": {"query": []}}
 {"lang": "it-IT", "skill": "ovos-ocp-pipeline-plugin", "intent": "read.intent", "template": "leggi     {query}", "slots": ["query"], "entity_values": {"query": []}}

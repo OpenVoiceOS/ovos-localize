@@ -1386,6 +1386,8 @@
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "ComicBookKeyword.voc", "text": "manga"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "ComicBookKeyword.voc", "text": "graphic novel"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "ComicBookKeyword.voc", "text": "visual story"}
+{"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "CtrlStopWeak.voc", "text": "ausschalten"}
+{"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "CtrlStopWeak.voc", "text": "ausmachen"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "DocumentaryKeyword.voc", "text": "dokumentarfilm"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "DocumentaryKeyword.voc", "text": "dokumentation"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "DocumentaryKeyword.voc", "text": "dokumentarfilme"}
@@ -1893,6 +1895,7 @@
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "intent", "intent": "comic.intent", "text": "<lead_read> do you have the manga {comic_title}"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "intent", "intent": "comic.intent", "text": "<lead_read> got any {comic_genre} graphic novels"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "intent", "intent": "comic.intent", "text": "<lead_read> a {comic_genre} comic for the weekend"}
+{"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "voc", "intent": "ctrl_stop_particle.voc", "text": "aus"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "intent", "intent": "documentary.intent", "text": "<lead_watch> {documentary_title}"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "intent", "intent": "documentary.intent", "text": "<lead_watch> the documentary {documentary_title}"}
 {"lang": "de-DE", "skill": "ovos-media-classifier", "file_type": "intent", "intent": "documentary.intent", "text": "<lead_watch> a documentary"}
@@ -3517,6 +3520,13 @@
 {"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "intent", "intent": "prev.intent", "text": "vorheriges titel"}
 {"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "intent", "intent": "prev.intent", "text": "vorheriges track"}
 {"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "intent", "intent": "prev.intent", "text": "vorheriges video"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "der"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "die"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "das"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "den"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "ein"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "eine"}
+{"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "voc", "intent": "put_link.voc", "text": "einen"}
 {"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "intent", "intent": "read.intent", "text": "lese buch {query}"}
 {"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "intent", "intent": "read.intent", "text": "lese hörbuch {query}"}
 {"lang": "de-DE", "skill": "ovos-ocp-pipeline-plugin", "file_type": "intent", "intent": "read.intent", "text": "lese {query}"}
