@@ -39,13 +39,16 @@ MANIFEST = {
 ENABLED = ["an", "ast", "kab", "mwl"]
 
 
+def _serve(body):
+    return lambda route: route.fulfill(content_type="application/json", body=json.dumps(body))
+
+
 @pytest.fixture()
 def color_page(page, base_url):
     coverage = {"merge_map": merge_equivalent_langs([*MANIFEST["languages"], *ENABLED], canonical_codes=ENABLED)}
     assert [coverage["merge_map"][tag] for tag in ("mwl-PT", "an-ES", "ast-ES")] == ["mwl", "an", "ast"]
     for name, body in ((f"skills/{SKILL}", MANIFEST), ("coverage", coverage)):
-        page.route(f"**/data/{name}.json",
-                   lambda route, body=body: route.fulfill(content_type="application/json", body=json.dumps(body)))
+        page.route(f"**/data/{name}.json", _serve(body))
     return page
 
 
