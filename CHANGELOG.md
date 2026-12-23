@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.0a44](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a44) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a41...0.1.0a44)
+
+**Merged pull requests:**
+
+- ci: run the unit tests when data or config change [\#706](https://github.com/OpenVoiceOS/ovos-localize/pull/706) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- fix\(datasets\): refuse a row that is one short phrase repeated [\#698](https://github.com/OpenVoiceOS/ovos-localize/pull/698) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- feat\(skills\): re-enable OscillateLabsLLC/skill-homeassistant [\#506](https://github.com/OpenVoiceOS/ovos-localize/pull/506) ([JarbasAl](https://github.com/JarbasAl))
+
 ## [0.1.0a41](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a41) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a40...0.1.0a41)
@@ -224,10 +234,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a11...0.1.0a12)
 
-**Merged pull requests:**
-
-- feat\(sync\): session/batch submission payload contract \(B3.1\) [\#221](https://github.com/OpenVoiceOS/ovos-localize/pull/221) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [0.1.0a11](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a11) (2026-08-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a10...0.1.0a11)
@@ -279,8 +285,6 @@
 - feat: add andlo/ovos-skill-arxiv-papers to skills.txt [\#240](https://github.com/OpenVoiceOS/ovos-localize/pull/240) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-ovosblog to skills.txt [\#238](https://github.com/OpenVoiceOS/ovos-localize/pull/238) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-andersen-tales to skills.txt [\#236](https://github.com/OpenVoiceOS/ovos-localize/pull/236) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add andlo/ovos-skill-grimm-tales to skills.txt [\#234](https://github.com/OpenVoiceOS/ovos-localize/pull/234) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add andlo/ovos-skill-fairytales to skills.txt [\#230](https://github.com/OpenVoiceOS/ovos-localize/pull/230) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.1.0a6](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a6) (2026-08-26)
 
@@ -312,7 +316,6 @@
 - fix: a deliberately enabled language code wins over a stray region tag [\#392](https://github.com/OpenVoiceOS/ovos-localize/pull/392) ([JarbasAl](https://github.com/JarbasAl))
 - fix: submit translations against the branch the repo actually uses [\#391](https://github.com/OpenVoiceOS/ovos-localize/pull/391) ([JarbasAl](https://github.com/JarbasAl))
 - fix: replace removed ast.Str with ast.Constant [\#390](https://github.com/OpenVoiceOS/ovos-localize/pull/390) ([JarbasAl](https://github.com/JarbasAl))
-- feat: add andlo/ovos-common-reading-pipeline-plugin to skills.txt [\#232](https://github.com/OpenVoiceOS/ovos-localize/pull/232) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 
 
