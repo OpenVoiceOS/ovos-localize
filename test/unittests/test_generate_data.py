@@ -336,6 +336,16 @@ class TestSourceLanguage:
         scan = RepoScanner(str(tmp_path / "repos")).scan(str(tmp_path))
         assert build_skill_json(scan, "TestOrg", "test-skill")["source_lang"] == "pt-PT"
 
+    def test_a_bare_english_tree_is_the_source_when_outnumbered(self, tmp_path: Path) -> None:
+        """locale/en is en-GB, and leftover translations do not take the role from it either."""
+        locale = tmp_path / "locale"
+        for lang, names in (("en", ("a", "b")), ("en-AU", ("a",)), ("de-DE", ("a", "b", "old", "older"))):
+            (locale / lang).mkdir(parents=True)
+            for name in names:
+                (locale / lang / f"{name}.voc").write_text("word\n")
+        scan = RepoScanner(str(tmp_path / "repos")).scan(str(tmp_path))
+        assert build_skill_json(scan, "TestOrg", "test-skill")["source_lang"] == "en-GB"
+
     def test_coverage_ignores_files_missing_from_the_source(self, tmp_path: Path) -> None:
         skill = build_skill_json(self._scan(tmp_path), "TestOrg", "test-skill")
         matrix = build_coverage_json([skill])["matrix"]["test-skill"]

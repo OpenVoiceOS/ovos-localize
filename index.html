@@ -473,6 +473,13 @@
       }
     }
 
+    // English to read a translation against: en-US first, then any other
+    // English region, so a skill whose only English tree is a bare
+    // locale/en (en-GB) still has an English reference.
+    function englishLang(langs) {
+      return langs.find(l => l === 'en-US') || langs.find(l => l.split('-')[0].toLowerCase() === 'en');
+    }
+
     async function fetchSkill(skillId) {
       const skill = await fetchJSON(`data/skills/${skillId}.json`);
       if (skill.chunks && skill.chunks.length > 0) {
@@ -2281,7 +2288,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       if (countEl) countEl.textContent = `${filtered.length} entities`;
 
       list.innerHTML = filtered.map(entity => {
-        const enData = entity.langs['en-US'];
+        const enData = entity.langs[englishLang(Object.keys(entity.langs))];
         const enSamples = enData?.samples || [];
         const enCount = enData?.count || 0;
 
@@ -2298,7 +2305,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                   <span class="slot text-base">{${escapeHtml(entity.name)}}</span>
                   <span class="badge badge-red">no .entity file</span>
                 </div>
-                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/en-US">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a></div>
+                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/${englishLang(Object.keys(entity.langs)) || 'en-US'}">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a></div>
               </div>
               <div class="text-xs text-ovos-muted">
                 Used in: ${entity.used_in_intents.map(i => `<span class="mono">${escapeHtml(i)}</span>`).join(', ')}
@@ -2324,7 +2331,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                   <span class="slot text-base">{${escapeHtml(entity.name)}}</span>
                   <span class="badge badge-green">.entity</span>
                 </div>
-                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/en-US">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a>
+                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/${englishLang(Object.keys(entity.langs)) || 'en-US'}">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a>
                   ${entity.used_in_intents.length ? ` &middot; used in: ${entity.used_in_intents.map(i => `<span class="mono">${escapeHtml(i)}</span>`).join(', ')}` : ''}
                 </div>
               </div>
@@ -2361,8 +2368,8 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       for (const fd of Object.values(skill.files)) {
         for (const l of Object.keys(fd.langs)) counts[l] = (counts[l] || 0) + 1;
       }
-      if (!Object.keys(counts).length || counts['en-US']) return 'en-US';
-      return Object.keys(counts).sort().reduce((a, b) => counts[b] > counts[a] ? b : a);
+      const byCount = Object.keys(counts).sort().sort((a, b) => counts[b] - counts[a]);
+      return englishLang(byCount) || byCount[0] || 'en-US';
     }
 
     async function renderSkillDetail(el, skillId, activeLang) {
@@ -2521,8 +2528,9 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         const direct = candidateEntries
           .filter(([k, f]) => Object.values(f.langs || {}).some(ld => (ld.entries || []).some(e => pattern.test(e.text))))
           .map(([k, f]) => {
-            const srcLd = f.langs?.[lang] || f.langs?.['en-US'] || Object.values(f.langs || {})[0];
-            const displayLang = f.langs?.[lang] ? lang : (f.langs?.['en-US'] ? 'en-US' : Object.keys(f.langs || {})[0]);
+            const fileLangs = Object.keys(f.langs || {});
+            const displayLang = f.langs?.[lang] ? lang : (englishLang(fileLangs) || fileLangs[0]);
+            const srcLd = f.langs?.[displayLang];
             return { key: k, entries: (srcLd?.entries || []).filter(e => pattern.test(e.text)).slice(0, 6), displayLang, fallback: false };
           });
         if (direct.length) return direct;
@@ -2530,8 +2538,9 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         return candidateEntries
           .filter(([k, f]) => f.type === 'intent')
           .map(([k, f]) => {
-            const srcLd = f.langs?.[lang] || f.langs?.['en-US'] || Object.values(f.langs || {})[0];
-            const displayLang = f.langs?.[lang] ? lang : (f.langs?.['en-US'] ? 'en-US' : Object.keys(f.langs || {})[0]);
+            const fileLangs = Object.keys(f.langs || {});
+            const displayLang = f.langs?.[lang] ? lang : (englishLang(fileLangs) || fileLangs[0]);
+            const srcLd = f.langs?.[displayLang];
             return { key: k, entries: (srcLd?.entries || []).slice(0, 5), displayLang, fallback: true };
           });
       })();
@@ -2567,7 +2576,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       const skillSrc = skill.source_lang || pickSourceLang(skill);
       const defaultSrc = (storedSrc && availableSrcLangs.includes(storedSrc)) ? storedSrc
         : availableSrcLangs.includes(skillSrc) ? skillSrc
-        : availableSrcLangs[0] || lang;
+        : englishLang(availableSrcLangs) || availableSrcLangs[0] || lang;
       const srcLang = defaultSrc;
       const srcData = isCreateMode ? null : fileData?.langs?.[srcLang];
 
@@ -2586,7 +2595,8 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       if (!newFilePath && isCreateMode) {
         // For brand-new files, take the locale tree from another file in this skill
         const anyFile = Object.values(skill.files)[0];
-        const anyPath = anyFile?.langs?.['en-US']?.file_path || anyFile?.langs?.[Object.keys(anyFile?.langs || {})[0]]?.file_path || '';
+        const anyLangs = Object.keys(anyFile?.langs || {});
+        const anyPath = anyFile?.langs?.[englishLang(anyLangs) || anyLangs[0]]?.file_path || '';
         if (anyPath) {
           const placed = localePathForLangDetailed(anyPath, lang, fileKey, localeRules);
           newFilePath = placed.path;
@@ -2997,7 +3007,8 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
 
       // Reconstruct JSON from form fields
       const fields = document.querySelectorAll('.json-field');
-      const srcEntries = window._editorFileData?.langs?.[document.getElementById('src-lang-select')?.value || 'en-US']?.entries || [];
+      const editorLangs = window._editorFileData?.langs || {};
+      const srcEntries = editorLangs[document.getElementById('src-lang-select')?.value || englishLang(Object.keys(editorLangs))]?.entries || [];
 
       const obj = {};
       // Start with non-translatable fields from source

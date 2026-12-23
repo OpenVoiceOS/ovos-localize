@@ -22,6 +22,7 @@ from ovos_localize.bracket_expansion import clean_text, expand_template
 from ovos_localize.corpus.source import line_provenance, read_skill_source
 from ovos_localize.enums import FileType
 from ovos_localize.lang_utils import (
+    english_source_lang,
     lang_display_name,
     lang_display_name_native,
     merge_equivalent_langs,
@@ -163,14 +164,14 @@ def _detect_source_lang(skill: dict[str, Any]) -> str:
 
 
 def _pick_source_lang(lang_counts: dict[str, int]) -> str:
-    """Return en-US when the skill ships it, else the locale with the most files.
+    """Return the English the skill ships, else the locale with the most files.
 
-    Counting files alone lets translations of resources that en-US deleted
-    outnumber en-US and take the source role away from it.
+    en-US comes first, then the English region with the most files. Counting
+    files alone lets translations of resources that English deleted outnumber
+    English and take the source role away from it.
     """
-    if not lang_counts or "en-US" in lang_counts:
-        return "en-US"
-    return max(sorted(lang_counts), key=lang_counts.__getitem__)
+    by_count = sorted(lang_counts, key=lambda lang: (-lang_counts[lang], lang))
+    return english_source_lang(by_count) or next(iter(by_count), "en-US")
 
 
 def _compute_file_coverage(

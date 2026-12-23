@@ -8,6 +8,7 @@ import json
 import sys
 from pathlib import Path
 
+from ovos_localize.lang_utils import english_source_lang
 from ovos_localize.sync.github import scan_locale_directory
 from ovos_localize.validators.rules import validate_file
 
@@ -38,13 +39,18 @@ def validate_repo(repo_path: str, report_format: str = "text") -> int:
         print("No locale files found.")
         return 0
 
-    # The source (en-us) of each file is the en-us file with the same file
-    # name, extension included: hello.intent and hello.dialog are two files,
-    # and keying them by base_name alone made one the other's "source"
-    sources = {}
+    # The source of each file is the English file (en-US first) with the same
+    # file name, extension included: hello.intent and hello.dialog are two
+    # files, and keying them by base_name alone made one the other's "source"
+    parsed_by_name: dict[str, dict] = {}
     for sf in scanned_files:
-        if sf.lang == "en-US" and sf.parsed:
-            sources[Path(sf.relative_path).name] = sf.parsed
+        if sf.parsed:
+            parsed_by_name.setdefault(Path(sf.relative_path).name, {})[sf.lang] = sf.parsed
+    sources = {}
+    for name, by_lang in parsed_by_name.items():
+        source_lang = english_source_lang(by_lang)
+        if source_lang:
+            sources[name] = by_lang[source_lang]
 
     total_errors = 0
     total_warnings = 0

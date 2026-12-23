@@ -1,6 +1,6 @@
 """Write ``data/locale_rules.json``, the table the page reads.
 
-The page cannot run ``langcodes``, so it reads the answer instead of the
+The page cannot run ``linguatag``, so it reads the answer instead of the
 rule. This script builds that answer from the same functions the submission
 guard uses, over every tag the platform may be asked to write:
 
