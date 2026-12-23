@@ -33,6 +33,12 @@ jobs:
             core.setOutput('repo', meta.repo);
             core.setOutput('author', context.payload.issue.user.login);
 
+      - name: Checkout ovos-localize
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: config/app_orgs.txt
+          sparse-checkout-cone-mode: false
+
       - name: Validate repo has locale or res directory
         id: validate
         env:
@@ -45,11 +51,11 @@ jobs:
           case "$ORG$REPO" in
             *[!A-Za-z0-9._-]*) echo "::error::Invalid org or repo name"; exit 1 ;;
           esac
-          # OpenVoiceOS only. Anywhere else the token call in
-          # submit_translation.yml returns 404 and the translation cannot be
-          # delivered, so refuse the repository here rather than collecting
-          # work that will strand.
-          if [ "$ORG" != "OpenVoiceOS" ]; then
+          # Only orgs where the app is installed (config/app_orgs.txt).
+          # Anywhere else the token call in submit_translation.yml returns
+          # 404 and the translation cannot be delivered, so refuse the
+          # repository here rather than collecting work that will strand.
+          if ! grep -v '^#' config/app_orgs.txt | grep -qxF "$ORG"; then
             echo "not_official=true" >> "$GITHUB_OUTPUT"
           fi
           # Fetch recursive tree and look for a 'locale' or 'res' directory anywhere
@@ -156,9 +162,9 @@ jobs:
 
             let body;
             if (notOfficial) {
-              body = '⚠️ **Skill not added** — OVOS Localize only tracks repositories under the `OpenVoiceOS` org. ' +
-                     'Delivering a translation needs the OVOS Localize GitHub App installed on the target repository, ' +
-                     'which we cannot ask another owner to allow.\n\n' +
+              body = '⚠️ **Skill not added** — OVOS Localize only tracks repositories in the orgs listed in ' +
+                     '[config/app_orgs.txt](https://github.com/OpenVoiceOS/ovos-localize/blob/dev/config/app_orgs.txt). ' +
+                     'Delivering a translation needs the OVOS Localize GitHub App installed on the target repository.\n\n' +
                      'If you maintain skills elsewhere, fork this repository and point your fork at them. It is a static ' +
                      'site plus GitHub Actions with no server, so a fork is the whole cost. See ' +
                      '[FAQ](https://github.com/OpenVoiceOS/ovos-localize/blob/dev/FAQ.md).';

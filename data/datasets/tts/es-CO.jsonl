@@ -10,15 +10,18 @@
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alarm_ocp_request.dialog", "text": "¿qué música pongo para despertarte?"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert.dialog", "text": "alerta"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_expiration_past.dialog", "text": "tal vez calculé mal, pero el tiempo dado está en el pasado."}
+{"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_list_choose_between.dialog", "text": "¿cuál? di un número del 1 al {length}."}
+{"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_list_choose_between.dialog", "text": "¿a cuál te refieres? di un número entre 1 y {length}."}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_overlapping_ask.dialog", "text": "en este momento tienes {event} en {begin}. ¿guardar de todos modos?"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_overlapping_duration_ask.dialog", "text": "en este momento tienes {event} entre {begin} y {end}. ¿guardas de todos modos?"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_prenotification.dialog", "text": "quiero recordarte sobre {reminder} en {time_until}"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_prenotification_ask.dialog", "text": "¿desea una breve notificación previa a este acto?"}
-{"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled.dialog", "text": "{name} de tipo {type} ajustado"}
+{"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled.dialog", "text": "{name} de tipo {kind} ajustado"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_all_day.dialog", "text": "{kind} es ahora todo el día."}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_end.dialog", "text": "cambiado el final de {kind} a {end}."}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_prenotification.dialog", "text": "la prenotificación también ha cambiado a {prenotification}. ¿debo ajustar el intervalo de tiempo por adelantado?"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_repeat.dialog", "text": "cambiada la repetición a {repeat}."}
+{"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_unnamed.dialog", "text": "hora actualizada: {kind}."}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "at_time.dialog", "text": "a las {begin}"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "audio.dialog", "text": "audio"}
 {"lang": "es-CO", "skill": "ovos-skill-alerts", "dialog": "audiobook.dialog", "text": "audiolibro"}
@@ -148,10 +151,6 @@
 {"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_launch.dialog", "text": "desea iniciar la aplicación otra vez"}
 {"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_launch.dialog", "text": "desea abrir una nueva ventana de aplicación"}
 {"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_launch.dialog", "text": "desea iniciar una nueva ventana de aplicación"}
-{"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "desea cambiar a la aplicación abierta"}
-{"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "desea cambiar a la ventana abierta"}
-{"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "desea ir a la aplicación abierta"}
-{"lang": "es-CO", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "desea ir a la ventana abierta"}
 {"lang": "es-CO", "skill": "ovos-skill-boot-finished", "dialog": "confirm_no_speak_ready.dialog", "text": "está bien. dejaré de avisarte cuando esté listo."}
 {"lang": "es-CO", "skill": "ovos-skill-boot-finished", "dialog": "confirm_ready.dialog", "text": "mi sistema está completamente listo."}
 {"lang": "es-CO", "skill": "ovos-skill-boot-finished", "dialog": "confirm_ready.dialog", "text": "mi sistema está listo para funcionar."}
@@ -137017,6 +137016,7 @@
 {"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "day_9_month_9_events.dialog", "text": "2015 - isabel ii se convierte en la monarca reinante más larga del reino unido."}
 {"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "day_9_month_9_events.dialog", "text": "2016 - el gobierno de corea del norte lleva a cabo su quinto y según se informa más grande ensayo nuclear."}
 {"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "day_9_month_9_events.dialog", "text": "337 - constantino ii, constantio ii y constans suceden a su padre constantino i como coemperadores."}
+{"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "no_events_for_year.dialog", "text": "no sé nada que haya pasado en este año."}
 {"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "notfound.dialog", "text": "no encuentro ninguna entrada de wikipedia con eventos relacionados."}
 {"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "notfound.dialog", "text": "no he encontrado ninguna página de wikipedia con fechas relacionadas."}
 {"lang": "es-CO", "skill": "ovos-skill-days-in-history", "dialog": "searching.dialog", "text": "estoy consultando wikipedia para los eventos del {day}."}
@@ -138705,11 +138705,40 @@
 {"lang": "es-CO", "skill": "ovos-skill-parrot", "dialog": "repeat_tts.dialog", "text": "acabo de decir: {tts}"}
 {"lang": "es-CO", "skill": "ovos-skill-parrot", "dialog": "repeat_tts.dialog", "text": "he dicho: {tts}"}
 {"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "battle.dialog", "text": "{pokemon_a} es de tipo {type_a}, mientras que {pokemon_b} es de tipo {type_b}. el ganador sería {winner}!"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "bug.dialog", "text": "bicho"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "dark.dialog", "text": "siniestro"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "depends_on_moves.dialog", "text": "depende de los movimientos usados"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "dragon.dialog", "text": "dragón"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "electric.dialog", "text": "eléctrico"}
 {"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "error_no_pokemon.dialog", "text": "no me dijiste qué pokémon quieres conocer!"}
 {"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "error_not_found.dialog", "text": "no pude encontrar ese pokémon. intenta de nuevo más tarde!"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "fairy.dialog", "text": "hada"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "fighting.dialog", "text": "lucha"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "fire.dialog", "text": "fuego"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "flying.dialog", "text": "volador"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "ghost.dialog", "text": "fantasma"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "grass.dialog", "text": "planta"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "ground.dialog", "text": "tierra"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "ice.dialog", "text": "hielo"}
 {"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "moves.dialog", "text": "{pokemon_name} conoce estos movimientos: {moves}!"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "no_specific_advantages.dialog", "text": "sin ventajas de tipo específicas"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "normal.dialog", "text": "ataque medio"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "normal_type.dialog", "text": "normal"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "poison.dialog", "text": "veneno"}
 {"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "pokemon.dialog", "text": "{pokemon_name} número {pokedex_number} en la pokédex, es un pokémon de tipo {types}! tiene {attack_desc}! es muy {speed_desc}!"}
 {"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "pokemon_type.dialog", "text": "{pokemon_name} es de tipo {types}. {explanation}!"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "psychic.dialog", "text": "psíquico"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "rock.dialog", "text": "roca"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "steel.dialog", "text": "acero"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "strong.dialog", "text": "ataque fuerte"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_fire.dialog", "text": "fuerte contra tipos fuego"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_grass.dialog", "text": "fuerte contra tipos planta"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_normal.dialog", "text": "fuerte contra tipos normal"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_water.dialog", "text": "fuerte contra tipos agua"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "very_strong.dialog", "text": "ataque muy fuerte"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "very_weak.dialog", "text": "ataque muy débil"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "water.dialog", "text": "agua"}
+{"lang": "es-CO", "skill": "ovos-skill-pokepedia", "dialog": "weak.dialog", "text": "ataque débil"}
 {"lang": "es-CO", "skill": "ovos-skill-screenshot", "dialog": "screenshot_delayed.dialog", "text": "captura de pantalla en {delay} segundos"}
 {"lang": "es-CO", "skill": "ovos-skill-screenshot", "dialog": "screenshot_delayed.dialog", "text": "{delay} segundos y decir queso"}
 {"lang": "es-CO", "skill": "ovos-skill-screenshot", "dialog": "screenshot_failed.dialog", "text": "no pude tomar la captura de pantalla"}
@@ -138790,15 +138819,15 @@
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_light_location.dialog", "text": "el viento es flojo en {location} a {speed} {speed_unit} del {direction}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_light_location.dialog", "text": "en {location} hoy hay viento flojo del {direction} en {speed} {speed_unit}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_local.dialog", "text": "actualmente el viento es moderado {speed} {speed_unit} del {direction}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_local.dialog", "text": "hace un poco de viento hoy, actualmente {speed} {speed_unit}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_local.dialog", "text": "hace un poco de viento hoy, actualmente {speed} {speed_unit} del {direction}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_location.dialog", "text": "actualmente el viento es moderado {speed} {speed_unit} del {direction} en {location}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_location.dialog", "text": "hace un poco de viento en {location} hoy, actualmente {speed} {speed_unit}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_location.dialog", "text": "hace un poco de viento en {location} hoy, actualmente {speed} {speed_unit} del {direction}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "actualmente, el viento es de la {direction} en {speed} {speed_unit}, podría ser bueno para permanecer en el interior de hoy"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "el viento es muy fuerte del {direction} hoy, {speed} {speed_unit}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "hace mucho viento hoy, {speed} {speed_unit}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "hace mucho viento hoy, {speed} {speed_unit} del {direction}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "actualmente, el viento es del {direction} en {speed} {speed_unit} en {location}, un buen día para permanecer en el interior"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "el viento es muy fuerte desde el {direction} en {location} hoy, {speed} {speed_unit}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "{location} tendrá fuertes vientos hoy, {speed} {speed_unit}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "{location} tendrá fuertes vientos hoy, {speed} {speed_unit} del {direction}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_condition_expected_local.dialog", "text": "sí, la previsión es de {condition} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_condition_expected_local.dialog", "text": "sí, se espera que haya {condition} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_condition_expected_location.dialog", "text": "sí, la previsión es {condition} en {location} {day}"}
@@ -138835,8 +138864,8 @@
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_local.dialog", "text": "{day} será tan alto como {temperature}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_location.dialog", "text": "será tan alta como {temperature} grados en {location} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_location.dialog", "text": "{location} tendrá una máxima de {temperature} grados {day}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_local.dialog", "text": "la previsión para hoy es de una máxima de {high_temperature} y una mínima de {low_temperature}."}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_location.dialog", "text": "la previsión para hoy es de una máxima de {high_temperature} y una mínima de {low_temperature} en {location}."}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_local.dialog", "text": "{day}: una máxima de {high_temperature} y una mínima de {low_temperature}."}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_location.dialog", "text": "{location}, {day}: una máxima de {high_temperature} y una mínima de {low_temperature}."}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_local.dialog", "text": "{day} habrá {temperature}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_local.dialog", "text": "{day} la temperatura será de {temperature} grados."}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_temperature_location.dialog", "text": "{day} habrá {temperature} grados en {location}"}
@@ -138853,17 +138882,17 @@
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_weather_location.dialog", "text": "{day} será {condition}, con un máximo de {high_temperature} y un mínimo de {low_temperature} en {location}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_weather_location.dialog", "text": "{day}, {location} tendrá un máximo de {high_temperature} y un mínimo de {low_temperature}, con {condition}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_local.dialog", "text": "habrá un ligero viento procedente de la {direction} {day} en {speed} {speed_unit}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_local.dialog", "text": "no hará mucho viento {day}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_local.dialog", "text": "no hará mucho viento {day}, solo {speed} {speed_unit} del {direction}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_location.dialog", "text": "habrá un ligero viento procedente del {direction} en {location} {day} en {speed} {speed_unit}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "el viento será moderado, aproximadamente {speed} {speed_unit} del {direction} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "la previsión es de viento moderado del {direction} al {speed} {speed_unit} {day}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "se puede esperar un viento moderado de alrededor de {speed} {speed_unit} {day}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "se puede esperar un viento moderado de alrededor de {speed} {speed_unit} del {direction} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "el pronóstico {day} predice que {location} tendrá viento moderado del {direction} de {speed} {speed_unit}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "el viento será moderado en {location} {day}, sobre {speed} {speed_unit} del {direction}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "usted puede esperar un viento de alrededor de {speed} {speed_unit} en {location} {day}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_local.dialog", "text": "el viento será tan fuerte como {speed} {speed_unit} {day}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "usted puede esperar un viento de alrededor de {speed} {speed_unit} del {direction} en {location} {day}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_local.dialog", "text": "el viento será tan fuerte como {speed} {speed_unit} del {direction} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_local.dialog", "text": "habrá viento fuerte del {direction} de {speed} {speed_unit} {day}"}
-{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_location.dialog", "text": "el viento será tan fuerte como {speed} {speed_unit} en {location} {day}"}
+{"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_location.dialog", "text": "el viento será tan fuerte como {speed} {speed_unit} del {direction} en {location} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_location.dialog", "text": "habrá un fuerte viento del {direction} de {speed} {speed_unit} en {location} {day}"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "depositing_rime_fog.dialog", "text": "depositando niebla calcárea"}
 {"lang": "es-CO", "skill": "ovos-skill-weather", "dialog": "drizzle.dialog", "text": "llovizna"}

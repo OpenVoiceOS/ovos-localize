@@ -14,15 +14,18 @@
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alarm_ocp_request.dialog", "text": "کدام موسیقی را می توانم برای بیدار شدن از خواب بیدار کنم؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert.dialog", "text": "هشدار"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_expiration_past.dialog", "text": "شاید من اشتباه محاسبه کردم، اما زمان داده شده در گذشته است."}
+{"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_list_choose_between.dialog", "text": "کدام یک؟ یک عدد از 1 تا {length} بگویید."}
+{"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_list_choose_between.dialog", "text": "منظورتان کدام است؟ عددی بین 1 و {length} بگویید."}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_overlapping_ask.dialog", "text": "در این زمان شما به {event} در {begin} به هر نحوی نجات بدهید؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_overlapping_duration_ask.dialog", "text": "در این زمان شما به {event} در میان {begin} و {end} به هر نحوی نجات بدهید؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_prenotification.dialog", "text": "من می خواهم به شما یادآوری در مورد {reminder} در {time_until}"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_prenotification_ask.dialog", "text": "آیا می خواهید قبل از این رویداد یک اطلاعیه کوتاه داشته باشید؟"}
-{"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled.dialog", "text": "{name} از نوع {type} تنظیم شده"}
+{"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled.dialog", "text": "{name} از نوع {kind} تنظیم شده"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_all_day.dialog", "text": "{kind} حالا تمام روز است."}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_end.dialog", "text": "تغییراتی که به پایان می رسد {kind} برای {end} ."}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_prenotification.dialog", "text": "همچنین تغییرات پیش بینی شده در {prenotification} آیا می توانم پیش از این زمان را تنظیم کنم؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_repeat.dialog", "text": "تغییر تکرار به {repeat} ."}
+{"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "alert_rescheduled_unnamed.dialog", "text": "زمان {kind} تغییر کرد."}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "at_time.dialog", "text": "در {begin}"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "audio.dialog", "text": "audio"}
 {"lang": "fa-IR", "skill": "ovos-skill-alerts", "dialog": "audiobook.dialog", "text": "کتاب صوتی"}
@@ -155,10 +158,6 @@
 {"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_launch.dialog", "text": "آیا می‌خواهی پنجره برنامه جدید را باز کنی؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_launch.dialog", "text": "آیا می‌خواهی پنجره برنامه جدید را راه‌اندازی کنی؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_launch.dialog", "text": "آیا می‌خواهی پنجره برنامه جدید را شروع کنی؟"}
-{"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "آیا می‌خواهی به برنامه باز تغییر بدی؟"}
-{"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "آیا می‌خواهی به برنامه باز تمرکز کنی ؟"}
-{"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "آیا می‌خواهی به پنجره باز تغییر بدی؟"}
-{"lang": "fa-IR", "skill": "ovos-skill-application-launcher", "dialog": "confirm_switch.dialog", "text": "آیا می‌خواهی به پنجره باز تمرکز کنی ؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-boot-finished", "dialog": "confirm_no_speak_ready.dialog", "text": "من تا زمانی که آماده باشم به شما اطلاع می دهم."}
 {"lang": "fa-IR", "skill": "ovos-skill-boot-finished", "dialog": "confirm_ready.dialog", "text": "همه خدمات در حال اجرا و در حال اجرا هستند."}
 {"lang": "fa-IR", "skill": "ovos-skill-boot-finished", "dialog": "confirm_ready.dialog", "text": "همه چیز بالا و عملی است."}
@@ -307,6 +306,7 @@
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "date_relative_past.dialog", "text": "{date}، {num_days} پیش بود"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "day_current.dialog", "text": "امروز {day} است"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "day_current.dialog", "text": "روز جاری {day} است"}
+{"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "days_between.dialog", "text": "بین {from_date} و {to_date} فاصله {num_days} است"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "days_between_same.dialog", "text": "هر دو یک روز هستند، {date}"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "did_you_mean_timezone.dialog", "text": "منظورت موقعیت زمانی {zone_name} هست؟"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "extract_date_error.dialog", "text": "نمی‌دونم چه تاریخی رو می‌خوای"}
@@ -347,6 +347,11 @@
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "year_current.dialog", "text": "امسال {year} هست"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "year_current.dialog", "text": "توی سال {year} هستیم"}
 {"lang": "fa-IR", "skill": "ovos-skill-date-time", "dialog": "year_current.dialog", "text": "توی {year} هستیم"}
+{"lang": "fa-IR", "skill": "ovos-skill-days-in-history", "dialog": "no_events_for_year.dialog", "text": "من از هیچ اتفاقی که در این سال رخ داده خبر ندارم."}
+{"lang": "fa-IR", "skill": "ovos-skill-days-in-history", "dialog": "notfound.dialog", "text": "نمی‌توانم مدخل مناسبی با رویدادهای مرتبط در ویکی‌پدیا پیدا کنم"}
+{"lang": "fa-IR", "skill": "ovos-skill-days-in-history", "dialog": "searching.dialog", "text": "در ویکی‌پدیا رویدادهای تاریخی روز {day} را بررسی می‌کنم"}
+{"lang": "fa-IR", "skill": "ovos-skill-days-in-history", "dialog": "thats_all.dialog", "text": "این تمام اطلاعاتی است که می‌توانم پیدا کنم."}
+{"lang": "fa-IR", "skill": "ovos-skill-days-in-history", "dialog": "unknown_date.dialog", "text": "من از هیچ اتفاقی که در این روز رخ داده خبر ندارم."}
 {"lang": "fa-IR", "skill": "ovos-skill-ddg", "dialog": "no_answer.dialog", "text": "من نمی توانستم پاسخ را در duckduckgo پیدا کنم."}
 {"lang": "fa-IR", "skill": "ovos-skill-ddg", "dialog": "no_answer.dialog", "text": "عذرخواهی می کنم، duckduckgo نتایج را برنمی گرداند."}
 {"lang": "fa-IR", "skill": "ovos-skill-ddg", "dialog": "no_answer.dialog", "text": "من چیزی در duckduckgo برای آن پیدا نکردم."}
@@ -367,13 +372,13 @@
 {"lang": "fa-IR", "skill": "ovos-skill-diagnostics", "dialog": "uptime.dialog", "text": "من برای {uptime}"}
 {"lang": "fa-IR", "skill": "ovos-skill-diagnostics", "dialog": "uptime.dialog", "text": "بالا برای {uptime}"}
 {"lang": "fa-IR", "skill": "ovos-skill-diagnostics", "dialog": "user_location.dialog", "text": "موقعیت شما این است {location}"}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "already_dictating.dialog", "text": "دیکتاتوری در حال حاضر در دسترس است"}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "dictation.dialog", "text": "خواندن آخرین دیکتاتوری"}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "dictation.dialog", "text": "آخرین دیکتاتوری این بود که"}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "not_dictating.dialog", "text": "من در حال حاضر در حال دیکتاتوری نیستم."}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "start.dialog", "text": "دیکتاتوری آغاز شد"}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "start.dialog", "text": "من برای دیکتاتوری آماده ام."}
-{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "stop.dialog", "text": "دیکتاتوری متوقف شد"}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "already_dictating.dialog", "text": "دیکته از قبل فعال است"}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "dictation.dialog", "text": "خواندن آخرین دیکته"}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "dictation.dialog", "text": "آخرین دیکته این بود که"}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "not_dictating.dialog", "text": "من در حال حاضر در حال دیکته نیستم."}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "start.dialog", "text": "دیکته آغاز شد"}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "start.dialog", "text": "من برای دیکته آماده ام."}
+{"lang": "fa-IR", "skill": "ovos-skill-dictation", "dialog": "stop.dialog", "text": "دیکته متوقف شد"}
 {"lang": "fa-IR", "skill": "ovos-skill-fallback-unknown", "dialog": "question.dialog", "text": "متاسفم من نمی تونم در این باره کمکی بکنم"}
 {"lang": "fa-IR", "skill": "ovos-skill-fallback-unknown", "dialog": "question.dialog", "text": "متوجه نشدم، ولی من هر روز چیز های تازه یاد می گیرم"}
 {"lang": "fa-IR", "skill": "ovos-skill-fallback-unknown", "dialog": "question.dialog", "text": "مطمئن نیستم بتونم در این باره کمکی بکنم"}
@@ -2229,11 +2234,40 @@
 {"lang": "fa-IR", "skill": "ovos-skill-parrot", "dialog": "repeat_tts.dialog", "text": "همین الآن گفتم {tts}"}
 {"lang": "fa-IR", "skill": "ovos-skill-parrot", "dialog": "repeat_tts.dialog", "text": "گفتم {tts}"}
 {"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "battle.dialog", "text": "{pokemon_a} این است a {type_a} نوع، در حالی که {pokemon_b} این است a {type_b} به نظر می رسد که برنده، برنده خواهد بود. {winner} !"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "bug.dialog", "text": "حشره"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "dark.dialog", "text": "تاریک"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "depends_on_moves.dialog", "text": "بستگی به حرکات مورد استفاده دارد"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "dragon.dialog", "text": "اژدها"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "electric.dialog", "text": "الکتریکی"}
 {"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "error_no_pokemon.dialog", "text": "شما به من نگفتید که کدام پوکمون را می خواهید بدانید!"}
 {"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "error_not_found.dialog", "text": "من نمی توانستم آن پوکمون را در حال حاضر پیدا کنم.بعدی دوباره امتحان کنید!"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "fairy.dialog", "text": "پری"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "fighting.dialog", "text": "مبارزه"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "fire.dialog", "text": "آتش"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "flying.dialog", "text": "پرواز"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "ghost.dialog", "text": "ارواح"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "grass.dialog", "text": "گندم"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "ground.dialog", "text": "زمین"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "ice.dialog", "text": "یخ"}
 {"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "moves.dialog", "text": "{pokemon_name} این حرکات را می شناسید: {moves} !"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "no_specific_advantages.dialog", "text": "هیچ مزایای خاص"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "normal.dialog", "text": "حمله متوسط"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "normal_type.dialog", "text": "معمولی"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "poison.dialog", "text": "مسمومیت"}
 {"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "pokemon.dialog", "text": "{pokemon_name} شماره {pokedex_number} در بازی pokedex، یک {types} بایگانی برچسب ها: pokemon! {attack_desc} !بسیار زیاد است {speed_desc} !"}
 {"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "pokemon_type.dialog", "text": "{pokemon_name} این است a {types} نوع است. {explanation} !"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "psychic.dialog", "text": "روانشناختی"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "rock.dialog", "text": "سنگ"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "steel.dialog", "text": "فولاد"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "strong.dialog", "text": "حمله قوی"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_fire.dialog", "text": "قوی در برابر انواع آتش"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_grass.dialog", "text": "قوی در برابر انواع گندم"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_normal.dialog", "text": "قوی در برابر انواع معمولی"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "strong_against_water.dialog", "text": "قوی در برابر انواع آب"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "very_strong.dialog", "text": "حمله بسیار قوی"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "very_weak.dialog", "text": "حمله بسیار ضعیف"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "water.dialog", "text": "آب"}
+{"lang": "fa-IR", "skill": "ovos-skill-pokepedia", "dialog": "weak.dialog", "text": "حمله ضعیف"}
 {"lang": "fa-IR", "skill": "ovos-skill-screenshot", "dialog": "screenshot_delayed.dialog", "text": "یک عکس از صفحه نمایش در {delay} ثانیه"}
 {"lang": "fa-IR", "skill": "ovos-skill-screenshot", "dialog": "screenshot_failed.dialog", "text": "من نتوانستم عکس های صفحه نمایش را بگیریم."}
 {"lang": "fa-IR", "skill": "ovos-skill-screenshot", "dialog": "screenshot_failed.dialog", "text": "صفحه نمایش شکست خورده"}
@@ -2322,11 +2356,9 @@
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_future_location.dialog", "text": "در {location} خورشید در حال سقوط است {time} امروز"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_future_location.dialog", "text": "طلوع خورشید در {time} امروز در {location}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_future_location.dialog", "text": "خورشید در حال طلوع است {time} امروز در {location}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_past_local.dialog", "text": "طلوع خورشید در {time} امروز"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_past_local.dialog", "text": "خورشید در حالی که {time} امروز"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_past_local.dialog", "text": "خورشید در حال سقوط است {time} امروز"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_past_location.dialog", "text": "در {location} خورشید در حال سقوط است {time} امروز"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_past_location.dialog", "text": "طلوع خورشید در {time} امروز در {location}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_sunset_past_location.dialog", "text": "خورشید در حالی که {time} امروز در {location}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_temperature_local.dialog", "text": "در حال حاضر است {temperature} درجه {temperature_unit}."}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_temperature_location.dialog", "text": "در حال حاضر است {temperature} درجه {temperature_unit} در {location}."}
@@ -2337,15 +2369,15 @@
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_light_location.dialog", "text": "در {location} در حال حاضر باد درخشان از {direction} در {speed} {speed_unit}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_light_location.dialog", "text": "باد در نور است {location} در {speed} {speed_unit} از سوی {direction}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_local.dialog", "text": "در حال حاضر باد معتدل است. {speed} {speed_unit} از سوی {direction}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_local.dialog", "text": "امروز کمی باد است، در حال حاضر {speed} {speed_unit}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_local.dialog", "text": "امروز کمی باد است، در حال حاضر {speed} {speed_unit} از سوی {direction}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_location.dialog", "text": "در حال حاضر باد معتدل است. {speed} {speed_unit} از سوی {direction} در {location}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_location.dialog", "text": "کمی باد در آن وجود دارد. {location} امروز، در حال حاضر {speed} {speed_unit}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_moderate_location.dialog", "text": "کمی باد در آن وجود دارد. {location} امروز، در حال حاضر {speed} {speed_unit} از سوی {direction}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "در حال حاضر، باد از {direction} در {speed} {speed_unit} شاید خوب باشد که امروز در داخل بمانید."}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "امروز خیلی باد می کند, {speed} {speed_unit}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "امروز خیلی باد می کند, {speed} {speed_unit} از سوی {direction}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_local.dialog", "text": "باد بسیار قوی است از {direction} امروز, {speed} {speed_unit}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "در حال حاضر، باد از {direction} در {speed} {speed_unit} در {location} یک روز خوب برای اقامت در داخل"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "باد بسیار قوی است از {direction} در {location} امروز, {speed} {speed_unit}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "{location} امروز باد شدید خواهد بود., {speed} {speed_unit}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "current_wind_strong_location.dialog", "text": "{location} امروز باد شدید خواهد بود., {speed} {speed_unit} از سوی {direction}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_condition_expected_local.dialog", "text": "بله انتظار می رود {condition} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_condition_expected_local.dialog", "text": "بله، پیش بینی می کند که {condition} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_condition_expected_location.dialog", "text": "بله انتظار می رود {condition} در {location} {day}"}
@@ -2383,8 +2415,8 @@
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_local.dialog", "text": "{day} درجه حرارت به همان اندازه بالا خواهد بود که {temperature} درجه."}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_location.dialog", "text": "تا حدی بلند خواهد بود که {temperature} درجه در {location} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_location.dialog", "text": "{location} در این صورت، یک سطح بالایی از {temperature} درجه {day}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_local.dialog", "text": "پیش بینی های امروز به میزان قابل توجهی در {high_temperature} و کمی از {low_temperature}."}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_location.dialog", "text": "پیش بینی های امروز در {location} برای یک سطح بالا از {high_temperature} و کمی از {low_temperature}."}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_local.dialog", "text": "پیش بینی های {day} به میزان قابل توجهی در {high_temperature} و کمی از {low_temperature}."}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_high_low_location.dialog", "text": "پیش بینی های {day} در {location} برای یک سطح بالا از {high_temperature} و کمی از {low_temperature}."}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_local.dialog", "text": "{day} خواهد بود {temperature}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_local.dialog", "text": "{day} درجه حرارت خواهد بود {temperature} درجه."}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_temperature_location.dialog", "text": "{day} خواهد بود {temperature} درجه در {location}"}
@@ -2400,18 +2432,18 @@
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_weather_local.dialog", "text": "{day} بالا خواهد بود {high_temperature} و کم {low_temperature} با {condition}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_weather_location.dialog", "text": "{day} خواهد بود {condition} در حالی که با یک سطح بالا از {high_temperature} و کمی از {low_temperature} در {location}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_weather_location.dialog", "text": "{day}, {location} در این صورت، یک سطح بالایی از {high_temperature} و کمی از {low_temperature} با {condition}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_local.dialog", "text": "به اندازه کافی باد نخواهد بود. {day}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_local.dialog", "text": "به اندازه کافی باد نخواهد بود. {day}، فقط {speed} {speed_unit} از سوی {direction}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_local.dialog", "text": "و باد روشن از آن خواهد آمد. {direction} {day} در {speed} {speed_unit}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_light_location.dialog", "text": "و باد روشن از آن خواهد آمد. {direction} در {location} {day} در {speed} {speed_unit}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "پیش بینی می شود که یک باد معتدل از {direction} در {speed} {speed_unit} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "باد به اندازه کافی خنثی خواهد بود. {speed} {speed_unit} از سوی {direction} {day}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "شما می توانید انتظار باد متوسط در حدود {speed} {speed_unit} {day}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_local.dialog", "text": "شما می توانید انتظار باد متوسط در حدود {speed} {speed_unit} از سوی {direction} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "پیش بینی {day} پیشگویی {location} و باد معتدل از {direction} از {speed} {speed_unit}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "باد به اندازه کافی معتدل خواهد بود. {location} {day} در مورد {speed} {speed_unit} از سوی {direction}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "شما می توانید انتظار باد از حدود {speed} {speed_unit} در {location} {day}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_local.dialog", "text": "باد آنقدر قوی خواهد بود که {speed} {speed_unit} {day}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_moderate_location.dialog", "text": "شما می توانید انتظار باد از حدود {speed} {speed_unit} از سوی {direction} در {location} {day}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_local.dialog", "text": "باد آنقدر قوی خواهد بود که {speed} {speed_unit} از سوی {direction} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_local.dialog", "text": "باد قوی از سوی {direction} از {speed} {speed_unit} {day}"}
-{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_location.dialog", "text": "باد آنقدر قوی خواهد بود که {speed} {speed_unit} در {location} {day}"}
+{"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_location.dialog", "text": "باد آنقدر قوی خواهد بود که {speed} {speed_unit} از سوی {direction} در {location} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "daily_wind_strong_location.dialog", "text": "باد قوی از آنجا خواهد آمد. {direction} از {speed} {speed_unit} در {location} {day}"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "depositing_rime_fog.dialog", "text": "مه یخ‌زده"}
 {"lang": "fa-IR", "skill": "ovos-skill-weather", "dialog": "drizzle.dialog", "text": "نم‌نم باران"}
@@ -2517,3 +2549,9 @@
 {"lang": "fa-IR", "skill": "ovos-skill-word-of-the-day", "dialog": "word_of_day.dialog", "text": "کلمه روز {word} است"}
 {"lang": "fa-IR", "skill": "ovos-skill-wordnet", "dialog": "no_answer.dialog", "text": "وردنت جواب را نمی داند"}
 {"lang": "fa-IR", "skill": "ovos-skill-wordnet", "dialog": "unresolved.dialog", "text": "متوجه نشدم منظور شما کدام کلمه است"}
+{"lang": "fa-IR", "skill": "ovos-workshop", "dialog": "cant_load_game.dialog", "text": "امکان بارگذاری بازی وجود ندارد"}
+{"lang": "fa-IR", "skill": "ovos-workshop", "dialog": "cant_save_game.dialog", "text": "امکان ذخیره بازی وجود ندارد"}
+{"lang": "fa-IR", "skill": "ovos-workshop", "dialog": "game_pause.dialog", "text": "بازی متوقف شد"}
+{"lang": "fa-IR", "skill": "ovos-workshop", "dialog": "game_unpause.dialog", "text": "ادامه بازی"}
+{"lang": "fa-IR", "skill": "ovos-workshop", "dialog": "no_media_available.dialog", "text": "هیچ رسانه‌ای در دسترس نیست"}
+{"lang": "fa-IR", "skill": "ovos-workshop", "dialog": "skill_error.dialog", "text": "هنگام پردازش درخواست در {skill} خطایی رخ داد"}
