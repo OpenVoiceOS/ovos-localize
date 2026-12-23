@@ -211,12 +211,21 @@
      * Submit a translation by opening a pre-filled GitHub Issue.
      * A GitHub Action picks it up, creates a PR, and closes the issue.
      * The user only needs to be logged into GitHub — zero tokens required.
+     *
+     * A submission too long for a link goes through showPasteSubmission().
+     * Resolves to true once the GitHub page is opened, false on cancel.
      */
-    function submitTranslation(org, repo, filePath, newContent, lang, fileKey, branch) {
+    // GitHub answers "Your request URL is too long" (414) at about 8 100
+    // characters, and a 500 from about 7 000 when the user is logged out.
+    const MAX_ISSUE_URL = 6000;
+    // GitHub's limit on an issue body.
+    const MAX_ISSUE_BODY = 65536;
+
+    async function submitTranslation(org, repo, filePath, newContent, lang, fileKey, branch) {
       const b64Content = btoa(unescape(encodeURIComponent(newContent)));
 
       const title = encodeURIComponent(`[translate] ${lang}: ${org}/${repo} — ${fileKey}`);
-      const body = encodeURIComponent(
+      const body =
         `> Submitted via [OVOS Localize](https://openvoiceos.github.io/ovos-localize/). ` +
         `A bot will create a PR automatically.\n\n` +
         `<!-- TRANSLATION_META\n` +
@@ -227,11 +236,64 @@
         `file_key: ${fileKey}\n` +
         `branch: ${branch}\n` +
         `-->\n\n` +
-        `<content>\n${b64Content}\n</content>`
-      );
+        `<content>\n${b64Content}\n</content>`;
 
-      window.open(`https://github.com/${LOCALIZE_REPO}/issues/new?title=${title}&labels=translation&body=${body}`, '_blank');
+      if (body.length > MAX_ISSUE_BODY) {
+        throw new Error('this file is too large for a GitHub issue — use "Edit on GitHub" instead');
+      }
+      const shortUrl = `https://github.com/${LOCALIZE_REPO}/issues/new?title=${title}&labels=translation`;
+      const url = `${shortUrl}&body=${encodeURIComponent(body)}`;
+      if (url.length > MAX_ISSUE_URL) return showPasteSubmission(shortUrl, body);
+
+      window.open(url, '_blank');
       toast('GitHub issue page opened — click "Submit new issue" to complete.', 'green', 6000);
+      return true;
+    }
+
+    /**
+     * Submit a translation that does not fit in a link: copy the issue text,
+     * open an issue page with only the title filled in, and let the user paste.
+     */
+    function showPasteSubmission(url, body) {
+      return new Promise((resolve) => {
+        const el = document.getElementById('modal-container');
+        el.innerHTML = `
+          <div class="modal-backdrop">
+            <div class="modal" role="dialog" aria-modal="true" aria-labelledby="paste-title">
+              <h3 id="paste-title" class="text-lg font-bold mb-3">One extra step: paste the translation</h3>
+              <p class="text-sm text-ovos-muted mb-3">This translation is too long to send to GitHub in a link. The button copies it and opens a new GitHub issue. Paste it into the description there, without changing it, and click "Create".</p>
+              <textarea id="paste-body" readonly rows="5" aria-label="Text to paste into the GitHub issue" class="w-full text-xs font-mono p-2 rounded bg-ovos-bg border border-ovos-card text-ovos-muted"></textarea>
+              <p id="paste-error" role="alert" class="hidden text-sm text-red-400 mt-2">Your browser did not allow copying. Copy the text above yourself, then open GitHub.</p>
+              <div class="flex justify-end gap-2 mt-4">
+                <button id="paste-cancel" class="text-sm px-4 py-1.5 rounded-lg border border-ovos-card hover:bg-ovos-hover">Cancel</button>
+                <button id="paste-open" class="text-sm px-4 py-1.5 rounded-lg bg-ovos-accent text-ovos-bg font-bold hover:opacity-80">Copy and open GitHub</button>
+              </div>
+            </div>
+          </div>`;
+        const text = document.getElementById('paste-body');
+        const openBtn = document.getElementById('paste-open');
+        text.value = body;
+        openBtn.focus();
+        let copyFailed = false;
+        const finish = (opened) => { closeModal(); resolve(opened); };
+        document.getElementById('paste-cancel').onclick = () => finish(false);
+        openBtn.onclick = () => {
+          if (!copyFailed) {
+            // Synchronous on purpose: after an await, browsers may treat
+            // window.open as a popup and block it.
+            text.select();
+            if (!document.execCommand('copy')) {
+              copyFailed = true;
+              document.getElementById('paste-error').classList.remove('hidden');
+              openBtn.textContent = 'Open GitHub';
+              return;
+            }
+          }
+          window.open(url, '_blank');
+          toast('Paste the translation into the description on GitHub, then click "Create".', 'green', 10000);
+          finish(true);
+        };
+      });
     }
 
     function closeModal() { document.getElementById('modal-container').innerHTML = ''; }
@@ -3324,7 +3386,7 @@ optionally: [${(ctx.builder_chain.optionally||[]).join(', ')}]</pre>
       btn.innerHTML = '<span class="spinner"></span> Submitting...';
       try {
         const content = newContent.endsWith('\n') ? newContent : newContent + '\n';
-        await submitTranslation(org, repo, filePath, content, lang, fileKey, branch);
+        if (!await submitTranslation(org, repo, filePath, content, lang, fileKey, branch)) return;
         editor.dataset.originalText = editor.value;
         document.getElementById('editor-status').innerHTML = '<span class="badge badge-green">submitted!</span>';
       } catch (e) {
