@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0a40](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a40) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a39...0.1.0a40)
+
+**Merged pull requests:**
+
+- refactor: call numtag and chronologia directly [\#739](https://github.com/OpenVoiceOS/ovos-localize/pull/739) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a39](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a39) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a38...0.1.0a39)
@@ -301,8 +309,6 @@
 - fix: submit translations against the branch the repo actually uses [\#391](https://github.com/OpenVoiceOS/ovos-localize/pull/391) ([JarbasAl](https://github.com/JarbasAl))
 - fix: replace removed ast.Str with ast.Constant [\#390](https://github.com/OpenVoiceOS/ovos-localize/pull/390) ([JarbasAl](https://github.com/JarbasAl))
 - feat: add andlo/ovos-common-reading-pipeline-plugin to skills.txt [\#232](https://github.com/OpenVoiceOS/ovos-localize/pull/232) ([github-actions[bot]](https://github.com/apps/github-actions))
-- test\(validation\): property-based tests for template expansion \(B4.1\) [\#219](https://github.com/OpenVoiceOS/ovos-localize/pull/219) ([JarbasAl](https://github.com/JarbasAl))
-- chore\(ci\): PyPI release workflows \(alpha/stable via gh-automations\) [\#218](https://github.com/OpenVoiceOS/ovos-localize/pull/218) ([JarbasAl](https://github.com/JarbasAl))
 
 
 
