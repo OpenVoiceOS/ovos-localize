@@ -2,6 +2,13 @@
 {"lang": "sv-SE", "skill": "ovos-hivemind-pipeline-plugin", "dialog": "asking.dialog", "text": "låt mig fråga {name}"}
 {"lang": "sv-SE", "skill": "ovos-hivemind-pipeline-plugin", "dialog": "hivemind_error.dialog", "text": "jag kunde inte få ett svar från {name}"}
 {"lang": "sv-SE", "skill": "ovos-hivemind-pipeline-plugin", "dialog": "hivemind_error.dialog", "text": "tyvärr gick något fel med {name}-förfrågan."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "break_back.dialog", "text": "bra. vi fortsätter."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "break_start.dialog", "text": "okej. vi tar en paus. säg \"redo\" när du vill fortsätta."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "är du kvar? säg det bara när du är redo."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "är du fortfarande med? jag lyssnar."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "ta god tid på dig – det är ingen brådska."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "tänk efter i lugn och ro. jag lyssnar."}
+{"lang": "sv-SE", "skill": "ovos-patient-listening", "dialog": "waiting.dialog", "text": "jag väntar här. säg bara mitt namn när du vill fortsätta."}
 {"lang": "sv-SE", "skill": "ovos-skill-about-emkay", "dialog": "browser_cookbook.dialog", "text": "det är som att få en kokbok levererad. när den väl står i ditt kök lagar du maten själv, och bokhandeln vet inte vad du lagar."}
 {"lang": "sv-SE", "skill": "ovos-skill-about-emkay", "dialog": "browser_myth.dialog", "text": "många tror att en webbläsare är själva internet, uppe i molnet, i stora datacenter. men en webbläsare är bara ett program, här på din enhet."}
 {"lang": "sv-SE", "skill": "ovos-skill-about-emkay", "dialog": "browser_offline.dialog", "text": "så när jag väl är här behöver jag inte internet för att höra dig, tänka eller svara. bara saker som vädret och nyheterna måste hämtas."}
@@ -225,6 +232,68 @@
 {"lang": "sv-SE", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "vissa tjänster startar fortfarande."}
 {"lang": "sv-SE", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "systemet är inte helt driftklart än, ge mig lite mer tid."}
 {"lang": "sv-SE", "skill": "ovos-skill-boot-finished", "dialog": "ready.dialog", "text": "jag är redo!"}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "add_missing_q.dialog", "text": "ska jag sätta de {missing} klossarna som saknas på din klosslista?"}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "added.dialog", "text": "jag har satt {colour} {name} på din klosslista, {count} stycken. det blir {total} klossar totalt."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "added_missing.dialog", "text": "klart – {count} klossar på din klosslista, {total} totalt."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "build_hint.dialog", "text": "när du vill bygga det, säg: hjälp mig bygga set {num}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "clear_list_sure.dialog", "text": "ska jag tömma din klosslista med {total} klossar?"}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "colours.dialog", "text": "{name} finns i {count} färger. de vanligaste är {top}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "describe.dialog", "text": "säg sorten och storleken – till exempel en röd två gånger fyra kloss, eller en grå ett gånger två platta med clips."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "element.dialog", "text": "element {element} är {name} i {colour} – delnummer {num}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "element_unknown.dialog", "text": "jag hittar inte element {element}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "found.dialog", "text": "det låter som {name} i {colour}. elementnumret är {element} – det är numret du söker efter i pick a brick."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "found_any_colour.dialog", "text": "det låter som {name}, delnummer {num}. den är oftast {colour}, med elementnummer {element}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "found_no_element.dialog", "text": "det låter som {name}, delnummer {num}. den har inget elementnummer, så den säljs kanske inte för sig."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "idea.dialog", "text": "du har {percent} procent av klossarna till {name}. du saknar {missing} klossar."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "idea_colours.dialog", "text": "några av dem i andra färger – det går bra när man bygger."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "idea_complete.dialog", "text": "du har alla klossar till {name}!"}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "ideas.dialog", "text": "här är {count} set som du nästan kan bygga."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "ideas_none.dialog", "text": "jag hittade inget set som du nästan kan bygga med dina klossar."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "list.dialog", "text": "din klosslista har {total} klossar: {lines}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "list_cleared.dialog", "text": "nu är din klosslista tom."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "list_empty.dialog", "text": "din klosslista är tom."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "my_set_added.dialog", "text": "okej – du har set {num}, {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "my_set_not_mine.dialog", "text": "set {num} är inte ett av dina set."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "my_set_removed.dialog", "text": "jag har tagit bort set {num} från dina set."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "my_sets.dialog", "text": "du har {count} set: {names}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "my_sets_none.dialog", "text": "berätta först vilka set du har – säg: jag har set, och sedan numret."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "not_chosen.dialog", "text": "jag uppfattade inte vilken. fråga mig igen när du vet."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "not_found.dialog", "text": "jag hittade ingen sådan del. säg sorten och storleken – till exempel en röd två gånger fyra kloss."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "not_in_colour.dialog", "text": "{name} finns inte i {colour}. men den finns i {others}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "nothing_to_add.dialog", "text": "hitta en kloss först – sen kan jag sätta den på din klosslista."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "offline.dialog", "text": "jag når inte lego-katalogen just nu."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "order_slip.dialog", "text": "din beställningslapp med {total} klossar är klar."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "part.dialog", "text": "det är {name}, delnummer {num}. den finns i {colours} färger och är med i {sets} set."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "part_unknown.dialog", "text": "jag hittar inte del {num}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "removed.dialog", "text": "jag har tagit bort {line} från din klosslista."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "set.dialog", "text": "set {num} är {name} från {year}, med {parts} delar."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "set_unknown.dialog", "text": "jag hittar inte set {num}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "sets_with.dialog", "text": "{name} är med i {count} set – flest i {examples}."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "sets_with_none.dialog", "text": "{name} är inte med i något set jag känner till."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "tap_to_print.dialog", "text": "tryck på knappen på skärmen för att skriva ut den."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "thinking.dialog", "text": "jag tittar igenom dina klossar – det tar en liten stund."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "which_one.dialog", "text": "vilken är det? säg dess nummer – eller vad som är speciellt med den."}
+{"lang": "sv-SE", "skill": "ovos-skill-bricks", "dialog": "which_set.dialog", "text": "vilket vill du bygga?"}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "booklet.dialog", "text": "vidare till häfte {booklet} av {booklets}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "build_what.dialog", "text": "vad vill du bygga? säg: hjälp mig bygga, och vad det är."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "building.dialog", "text": "du bygger {count}: {names}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch.dialog", "text": "jag kunde inte hämta instruktionerna för {name} just nu."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch_here.dialog", "text": "jag kan inte hämta instruktionerna för {name} här i webbläsaren. på emkay home eller ett annat openvoiceos går det."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "fetching.dialog", "text": "jag hämtar instruktionerna för {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "finished.dialog", "text": "bra jobbat – {name} är klar!"}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "first_page.dialog", "text": "det här är första sidan."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "found.dialog", "text": "här är {name}: {pages} sidor. säg nästa för att vända sidan."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "no_instructions.dialog", "text": "jag hittade inga instruktioner för {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "no_sources.dialog", "text": "jag har inga instruktioner att leta i än – installera en källa, till exempel lego- eller ikea-pluginet."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "no_such_page.dialog", "text": "den sidan finns inte – häftet har {pages} sidor."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "not_chosen.dialog", "text": "jag uppfattade inte vilken. fråga mig igen när du vet."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "not_found.dialog", "text": "jag hittade inga instruktioner för {thing}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "nothing_building.dialog", "text": "du bygger inget just nu. säg: hjälp mig bygga, och vad det är."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "page.dialog", "text": "sida {page} av {pages}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "paused.dialog", "text": "bra idé, ta en paus. vi fortsätter från sida {page} i {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "resume.dialog", "text": "vi fortsätter med {name} från sida {page}."}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "warning.dialog", "text": "först en varning från instruktionerna:"}
+{"lang": "sv-SE", "skill": "ovos-skill-build-buddy", "dialog": "which_one.dialog", "text": "vilken är det? säg dess nummer."}
 {"lang": "sv-SE", "skill": "ovos-skill-calculator", "dialog": "division_by_zero.dialog", "text": "jag kan inte dela med noll"}
 {"lang": "sv-SE", "skill": "ovos-skill-calculator", "dialog": "negative_square_root.dialog", "text": "jag kan inte ta kvadratroten ur ett negativt tal på det sättet, det skulle kräva imaginära tal"}
 {"lang": "sv-SE", "skill": "ovos-skill-calculator", "dialog": "numbers_not_understood.dialog", "text": "jag uppfattade inte de talen"}
@@ -138928,6 +138997,36 @@
 {"lang": "sv-SE", "skill": "ovos-skill-icanhazdadjokes", "dialog": "general_jokes.dialog", "text": "varför lägger höns ägg? att kasta fungerar inte. de skulle bryta."}
 {"lang": "sv-SE", "skill": "ovos-skill-icanhazdadjokes", "dialog": "general_jokes.dialog", "text": "varför öppnar inte kistan? för det finns en pimp inuti."}
 {"lang": "sv-SE", "skill": "ovos-skill-icanhazdadjokes", "dialog": "no_joke.dialog", "text": "jag kunde inte hitta något skämt om {query}"}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "a_guess.dialog", "text": "det är min bästa gissning. jag kan vara mer exakt om du kalibrerar mig med en ljudmätare."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "calibrate_how.dialog", "text": "håll en ljudmätare bredvid mig medan rummet låter likadant i en halv minut. säg sedan till exempel: kalibrera bullermätaren till 55 decibel."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "calibrated.dialog", "text": "tack. nu vet jag hur {db} decibel låter."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "did_loud.dialog", "text": "det blev för högljutt {times} gånger, och det var lugnt {percent} procent av tiden."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "did_loud_once.dialog", "text": "ganska bra. det blev för högljutt en gång, och det var lugnt {percent} procent av tiden."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "did_well.dialog", "text": "riktigt bra. det har inte varit för högljutt en enda gång."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "evening_off.dialog", "text": "jag håller inte koll på ljudnivån på kvällen längre."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "evening_on.dialog", "text": "jag håller koll på ljudnivån på kvällen från klockan {time}."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "for_minutes.dialog", "text": "jag gör det i {minutes}."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "loud_1.dialog", "text": "ungefär {db} decibel. här är det riktigt tyst."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "loud_2.dialog", "text": "ungefär {db} decibel. det är lika tyst som på ett bibliotek."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "loud_3.dialog", "text": "ungefär {db} decibel. det är som vanligt prat."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "loud_4.dialog", "text": "ungefär {db} decibel. det är som på ett livligt kafé."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "loud_5.dialog", "text": "ungefär {db} decibel. det är lika högt som en dammsugare. det vill öronen gärna ha en paus från."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "not_installed.dialog", "text": "jag lyssnar inte på hur högt det låter i rummet på den här enheten."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "not_watched.dialog", "text": "jag har inte hållit koll på ljudnivån. säg: håll koll på ljudnivån."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "not_watching.dialog", "text": "jag håller inte koll på ljudnivån just nu."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "nothing_heard.dialog", "text": "jag har inte lyssnat tillräckligt länge än. fråga mig igen om en stund."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "jag tror att vi borde dämpa oss lite."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "det börjar bli lite högljutt. ska vi använda innerröst?"}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "kan vi skruva ner oss själva lite?"}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "det är svårt att höra något här inne. lite tystare, tack."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "schh, vi arbetar tyst."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "låt oss vara helt tysta igen."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "start_calm.dialog", "text": "jag håller koll på ljudnivån. innerröst, allihop."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "start_group.dialog", "text": "grupparbete. vi får prata, bara inte för högt."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "start_silent.dialog", "text": "tyst arbete. låt oss se hur tysta vi kan vara."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "stopped.dialog", "text": "jag håller inte koll på ljudnivån längre."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "time_up.dialog", "text": "nu är tiden slut. bra jobbat, allihop."}
+{"lang": "sv-SE", "skill": "ovos-skill-inside-voice", "dialog": "time_up_quiet.dialog", "text": "nu är tiden slut, och det blev inte för högljutt en enda gång. jag är imponerad!"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "code_not_understood.dialog", "text": "förlåt, jag uppfattade inte koden"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercom-koden är inställd"}
 {"lang": "sv-SE", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "meddelande från {sender}"}
@@ -139473,6 +139572,35 @@
 {"lang": "sv-SE", "skill": "ovos-skill-nato-alphabet", "dialog": "nothing_spellable.dialog", "text": "jag kunde inte hitta några bokstäver eller siffror i {word} att stava"}
 {"lang": "sv-SE", "skill": "ovos-skill-nato-alphabet", "dialog": "nothing_to_spell.dialog", "text": "jag uppfattade inte vad jag skulle stava"}
 {"lang": "sv-SE", "skill": "ovos-skill-nato-alphabet", "dialog": "spelled_word.dialog", "text": "{spelled}"}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} har kommit hem."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} är hemma."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "find_what.dialog", "text": "vilken enhet ska jag leta efter?"}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "found.dialog", "text": "ja, jag kan se {name} på {ip}."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "home_list.dialog", "text": "{names} är hemma."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_back.dialog", "text": "internet är tillbaka."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_provider.dialog", "text": "internet är borta, men routern svarar. då ligger problemet nog hos din internetleverantör."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_router.dialog", "text": "internet är borta, och jag får inte heller kontakt med routern. kolla att routern är på, eller prova att starta om den."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_provider.dialog", "text": "internet är borta. routern svarar, så det är nog hos leverantören."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_router.dialog", "text": "internet är borta. jag får inte heller kontakt med routern."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_not_checked.dialog", "text": "jag håller inte koll på internet. det kan slås på i kontrollpanelen."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "internet fungerar."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "internet är i ordning."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "internet_unknown.dialog", "text": "det kan jag inte säga än. fråga mig igen om ett ögonblick."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "is_home_no.dialog", "text": "nej, {name} är inte hemma."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "is_home_unknown.dialog", "text": "det vet jag inte än. jag letar fortfarande efter {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "is_home_yes.dialog", "text": "ja, {name} är hemma."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "left.dialog", "text": "{name} har gått."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "new_device.dialog", "text": "en ny enhet har kommit på nätverket: {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "no_scanner.dialog", "text": "jag kan inte se nätverket härifrån. det kräver nätverksskanner-pluginet på en enhet som finns på ditt nätverk, till exempel emkay home."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "nobody_followed.dialog", "text": "jag följer ingen än. välj de enheter jag ska följa i kontrollpanelen och ge dem ett namn."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "nobody_home.dialog", "text": "ingen av dem jag följer är hemma."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "not_followed.dialog", "text": "jag följer ingen som heter {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "not_found.dialog", "text": "jag kan inte se något som passar {device}. den är kanske avstängd, eller så berättar den bara inte sitt namn för nätverket."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "scan_nothing.dialog", "text": "ingenting svarade på nätverket."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "scan_result.dialog", "text": "jag hittade {count} enheter, bland annat {examples}."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "jag skannar nätverket, ett ögonblick."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "jag tittar på nätverket, ett ögonblick."}
+{"lang": "sv-SE", "skill": "ovos-skill-network-scanner", "dialog": "still_looking.dialog", "text": "jag tittar fortfarande. fråga mig igen om en minut."}
 {"lang": "sv-SE", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "jag kunde inte hitta det numret, här är ett slumpmässigt istället"}
 {"lang": "sv-SE", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "jag uppfattade inte vilket nummer du menade, så här är en slumpmässig kuriosa"}
 {"lang": "sv-SE", "skill": "ovos-skill-parrot", "dialog": "did_hear.dialog", "text": "jajemen."}
@@ -139545,6 +139673,43 @@
 {"lang": "sv-SE", "skill": "ovos-skill-pokepedia", "dialog": "very_weak.dialog", "text": "mycket svagt anfall"}
 {"lang": "sv-SE", "skill": "ovos-skill-pokepedia", "dialog": "water.dialog", "text": "vatten"}
 {"lang": "sv-SE", "skill": "ovos-skill-pokepedia", "dialog": "weak.dialog", "text": "svagt anfall"}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "and.dialog", "text": "och"}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "breaks.dialog", "text": "{count} saker installerade här är byggda på {skill}: {skills}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "breaks_nothing.dialog", "text": "inget som är installerat här är byggt på {skill}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "channel_all.dialog", "text": "alla {count} openvoiceos-paket här är från kanalen {channel}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "channel_mostly.dialog", "text": "du är mest på {channel}: {count} paket är från den kanalen."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "channel_others.dialog", "text": "{count} är {channel}: {packages}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "data_age.dialog", "text": "det jag vet om openvoiceos är {days} dagar gammalt."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "dont_know_skill.dialog", "text": "jag känner inte till någon skill som heter {skill} i atlasen."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "found.dialog", "text": "för {topic} hittade jag {count}. de bästa är {skills}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "found_none.dialog", "text": "jag hittade ingen skill för {topic}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "goes_to_fallback.dialog", "text": "ingen skill har en mening som {sentence}, så den hamnar hos fallback-skillsen – och om ingen av dem svarar säger jag att jag inte förstod."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "goes_to_ocp.dialog", "text": "{sentence} går till ocp, openvoiceos spelare, som frågar mediaskillsen efter något att spela."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "goes_to_query.dialog", "text": "ingen skill har en mening som {sentence}, så det är en fråga för common query, som frågar de skills som svarar på frågor."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "goes_to_skill.dialog", "text": "{sentence} skulle troligen gå till {skill}, genom {stage} – dess meningar liknar {percent} procent."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "goes_to_skill.dialog", "text": "när du säger {sentence} ger {stage} den till {skill}, som har en mening som liknar {percent} procent."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "goes_to_stop.dialog", "text": "{sentence} är ett stopp: allt som pratar eller spelar slutar."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "in_channels.dialog", "text": "openvoiceos installerar den på {channels}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "in_no_channel.dialog", "text": "ingen av openvoiceos kanaler installerar den."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "it_is_a_simulation.dialog", "text": "det är ovos atlas simulering, utifrån varje skills egna meningar – det som är installerat här kan avgöra något annat."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "newer_than_all.dialog", "text": "nyare än alla kanaler"}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "news.dialog", "text": "i natt var det {count} ändringar i {repos} repos."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "news_new.dialog", "text": "{count} nya i atlasen, till exempel {skills}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "news_released.dialog", "text": "nya versioner av {skills}."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "no_network.dialog", "text": "jag når inte atlasen just nu, och jag har inte sparat något från den än."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "no_ovos_packages.dialog", "text": "jag hittar inga av kanalernas openvoiceos-paket här."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "nothing_kept_local_only.dialog", "text": "endast lokalt är påslaget, och jag har inte sparat något från atlasen än – fråga igen när nätverket får användas."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "nothing_new.dialog", "text": "inget ändrades i openvoiceos i natt."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "old_names.dialog", "text": "den använder fortfarande {count} gamla meddelandenamn som är på väg ut."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "older_than_all.dialog", "text": "äldre än alla kanaler"}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "pypi_behind.dialog", "text": "pypi har en nyare version än dess kod säger."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "pypi_missing.dialog", "text": "den finns inte på pypi, så den kan inte installeras med pip."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "pypi_ok.dialog", "text": "dess kod är släppt."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "pypi_unknown.dialog", "text": "jag vet inte om den är släppt."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "pypi_unreleased.dialog", "text": "den har ny kod som inte är släppt än."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "skill_status.dialog", "text": "{skill} är i version {version}, med {to_fix} saker att rätta."}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "which_sentence.dialog", "text": "vilken mening?"}
+{"lang": "sv-SE", "skill": "ovos-skill-prospector", "dialog": "which_sentence.dialog", "text": "vad skulle du säga?"}
 {"lang": "sv-SE", "skill": "ovos-skill-randomness", "dialog": "choice_result.dialog", "text": "svårt val, men vi kör med {choice}!"}
 {"lang": "sv-SE", "skill": "ovos-skill-randomness", "dialog": "choice_result.dialog", "text": "definitivt {choice}."}
 {"lang": "sv-SE", "skill": "ovos-skill-randomness", "dialog": "coin_result.dialog", "text": "den landade på {result}"}
@@ -139566,6 +139731,32 @@
 {"lang": "sv-SE", "skill": "ovos-skill-randomness", "dialog": "over_dice_limit.dialog", "text": "du har en gräns på {number} tärningar inställd i dina inställningar. jag kastar {number} tärningar istället."}
 {"lang": "sv-SE", "skill": "ovos-skill-randomness", "dialog": "second_choice.dialog", "text": "vad är ditt andra alternativ?"}
 {"lang": "sv-SE", "skill": "ovos-skill-randomness", "dialog": "second_choice.dialog", "text": "okej, vad är det andra valet?"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "heading_choices.dialog", "text": "du kan laga"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "heading_ingredients.dialog", "text": "du behöver"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "heading_step.dialog", "text": "steg {number} av {total}"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "how_to_go_on.dialog", "text": "säg nästa steg när du är redo."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "last_step.dialog", "text": "det var sista steget i {title}. smaklig måltid!"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "need.dialog", "text": "till {title} behöver du: {ingredients}."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "no_recipe.dialog", "text": "jag har inget recept på {dish}"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "not_cooking.dialog", "text": "vi följer inget recept just nu. fråga mig om ett recept."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "nothing_with.dialog", "text": "jag har inget recept med {ingredients}."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_danish.dialog", "text": "jag har bara receptet på {title} på danska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_dutch.dialog", "text": "jag har bara receptet på {title} på nederländska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_english.dialog", "text": "jag har bara receptet på {title} på engelska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_french.dialog", "text": "jag har bara receptet på {title} på franska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_german.dialog", "text": "jag har bara receptet på {title} på tyska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_italian.dialog", "text": "jag har bara receptet på {title} på italienska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_portuguese.dialog", "text": "jag har bara receptet på {title} på portugisiska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "only_spanish.dialog", "text": "jag har bara receptet på {title} på spanska. det står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "step.dialog", "text": "steg {number}: {step}"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "step_on_screen.dialog", "text": "steg {number} av {total} står på skärmen."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "steps.dialog", "text": "så här gör du."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "that_was_the_last.dialog", "text": "det var sista steget. smaklig måltid!"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "together_hint.dialog", "text": "eller säg vi lagar den tillsammans."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "unknown_ingredients.dialog", "text": "jag känner inte till {ingredients} som ingredienser."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "where.dialog", "text": "du är på steg {number} av {total} i {title}."}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "which_one.dialog", "text": "vilket vill du ha?"}
+{"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "dialog": "you_can_make.dialog", "text": "med {ingredients} kan du laga"}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "dialog": "calendar_trouble.dialog", "text": "något gick fel med kalendern. försök igen om en stund."}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "dialog": "day_schedule.dialog", "text": "{person} {day}: {events}."}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "dialog": "done_at.dialog", "text": "{person} slutar {day} klockan {time}."}
@@ -139719,6 +139910,10 @@
 {"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "already_have_try.dialog", "text": "det har du redan: {name}. prova att säga: {example}"}
 {"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "already_installed.dialog", "text": "{name} är redan installerad."}
 {"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "and.dialog", "text": "och"}
+{"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "ask_later.dialog", "text": "jag kunde inte be om {name} just nu. försök igen om en stund."}
+{"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "ask_refused.dialog", "text": "huset sa nej till {name}."}
+{"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "ask_unfit.dialog", "text": "{name} passar inte här."}
+{"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "asked.dialog", "text": "jag har bett om {name}. någon som är inloggad på husets sida måste säga ja."}
 {"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "badge_installed.dialog", "text": "installerad"}
 {"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "badge_works.dialog", "text": "fungerar här"}
 {"lang": "sv-SE", "skill": "ovos-skill-store", "dialog": "confirm_install.dialog", "text": "ska jag installera {name}?"}

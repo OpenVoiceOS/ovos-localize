@@ -114,6 +114,13 @@
 {"lang": "da-DK", "skill": "ovos-ocp-pipeline-plugin", "dialog": "no.media.skills.dialog", "text": "jeg kan ikke afspille medier, før nogle mediefærdigheder er installeret"}
 {"lang": "da-DK", "skill": "ovos-ocp-pipeline-plugin", "dialog": "no.media.skills.dialog", "text": "jeg skal installere nogle mediefærdigheder, før jeg kan afspille medier"}
 {"lang": "da-DK", "skill": "ovos-ocp-pipeline-plugin", "dialog": "play.what.dialog", "text": "hvad skal jeg spille næste gang?"}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "break_back.dialog", "text": "godt. vi fortsætter."}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "break_start.dialog", "text": "okay. vi holder pause. sig \"klar\", når du vil fortsætte."}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "er du der stadig? sig det bare, når du er klar."}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "er du stadig med? jeg lytter."}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "tag dig bare god tid – der er ingen hast."}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "tænk dig bare godt om. jeg lytter."}
+{"lang": "da-DK", "skill": "ovos-patient-listening", "dialog": "waiting.dialog", "text": "jeg venter her. sig bare mit navn, når du vil videre."}
 {"lang": "da-DK", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} aktiveret"}
 {"lang": "da-DK", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} er blevet aktiveret."}
 {"lang": "da-DK", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} er blevet initialiseret."}
@@ -418,6 +425,68 @@
 {"lang": "da-DK", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "nogle tjenester starter stadig op."}
 {"lang": "da-DK", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "systemet er ikke fuldt operationelt endnu, giv mig venligst lidt mere tid."}
 {"lang": "da-DK", "skill": "ovos-skill-boot-finished", "dialog": "ready.dialog", "text": "jeg er klar!"}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "add_missing_q.dialog", "text": "skal jeg sætte de {missing} manglende klodser på din klodsliste?"}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "added.dialog", "text": "jeg har sat {colour} {name} på din klodsliste, {count} styk. det er {total} klodser i alt."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "added_missing.dialog", "text": "så er {count} klodser på din klodsliste, {total} i alt."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "build_hint.dialog", "text": "når du vil bygge det, så sig: hjælp mig med at bygge sæt {num}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "clear_list_sure.dialog", "text": "skal jeg tømme din klodsliste med {total} klodser?"}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "colours.dialog", "text": "{name} findes i {count} farver. de mest almindelige er {top}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "describe.dialog", "text": "sig slags og størrelse – fx en rød to gange fire klods, eller en grå en gange to plade med klips."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "element.dialog", "text": "element {element} er {name} i {colour} – del nummer {num}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "element_unknown.dialog", "text": "jeg kan ikke finde element {element}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "found.dialog", "text": "det lyder som {name} i {colour}. elementnummeret er {element} – det er det nummer, du skal søge efter i pick a brick."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "found_any_colour.dialog", "text": "det lyder som {name}, del nummer {num}. den er oftest {colour}, med elementnummer {element}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "found_no_element.dialog", "text": "det lyder som {name}, del nummer {num}. den har intet elementnummer, så den sælges måske ikke for sig selv."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "idea.dialog", "text": "du har {percent} procent af klodserne til {name}. du mangler {missing} klodser."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "idea_colours.dialog", "text": "nogle af dem i andre farver – det går fint, når man bygger."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "idea_complete.dialog", "text": "du har alle klodserne til {name}!"}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "ideas.dialog", "text": "her er {count} sæt, du næsten kan bygge."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "ideas_none.dialog", "text": "jeg kunne ikke finde et sæt, du næsten kan bygge med dine klodser."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "list.dialog", "text": "din klodsliste har {total} klodser: {lines}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "list_cleared.dialog", "text": "nu er din klodsliste tom."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "list_empty.dialog", "text": "din klodsliste er tom."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "my_set_added.dialog", "text": "fint – du har sæt {num}, {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "my_set_not_mine.dialog", "text": "sæt {num} er ikke et af dine sæt."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "my_set_removed.dialog", "text": "jeg har fjernet sæt {num} fra dine sæt."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "my_sets.dialog", "text": "du har {count} sæt: {names}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "my_sets_none.dialog", "text": "fortæl mig først, hvilke sæt du har – sig: jeg har sæt, og så nummeret."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "not_chosen.dialog", "text": "jeg fangede ikke, hvilken det var. spørg mig igen, når du ved det."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "not_found.dialog", "text": "jeg kunne ikke finde sådan en del. prøv at sige slags og størrelse – fx en rød to gange fire klods."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "not_in_colour.dialog", "text": "{name} findes ikke i {colour}. men den findes i {others}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "nothing_to_add.dialog", "text": "find en klods først – så kan jeg sætte den på din klodsliste."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "offline.dialog", "text": "jeg kan ikke nå lego-kataloget lige nu."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "order_slip.dialog", "text": "din bestillingsseddel med {total} klodser er klar."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "part.dialog", "text": "det er {name}, del nummer {num}. den findes i {colours} farver og er med i {sets} sæt."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "part_unknown.dialog", "text": "jeg kan ikke finde del {num}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "removed.dialog", "text": "jeg har taget {line} af din klodsliste."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "set.dialog", "text": "sæt {num} er {name} fra {year}, med {parts} dele."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "set_unknown.dialog", "text": "jeg kan ikke finde sæt {num}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "sets_with.dialog", "text": "{name} er med i {count} sæt – flest i {examples}."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "sets_with_none.dialog", "text": "{name} er ikke med i noget sæt, jeg kender."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "tap_to_print.dialog", "text": "tryk på knappen på skærmen for at udskrive den."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "thinking.dialog", "text": "jeg kigger lige dine klodser igennem – det tager et øjeblik."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "which_one.dialog", "text": "hvilken er det? sig dens nummer – eller hvad der er særligt ved den."}
+{"lang": "da-DK", "skill": "ovos-skill-bricks", "dialog": "which_set.dialog", "text": "hvilket vil du bygge?"}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "booklet.dialog", "text": "videre til hæfte {booklet} af {booklets}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "build_what.dialog", "text": "hvad vil du bygge? sig: hjælp mig med at bygge, og hvad det er."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "building.dialog", "text": "du er i gang med {count}: {names}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch.dialog", "text": "jeg kunne ikke hente vejledningen til {name} lige nu."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch_here.dialog", "text": "jeg kan ikke hente vejledningen til {name} her i browseren. det kan jeg på emkay home eller en anden openvoiceos."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "fetching.dialog", "text": "jeg henter vejledningen til {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "finished.dialog", "text": "godt gået – {name} er færdig!"}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "first_page.dialog", "text": "det er den første side."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "found.dialog", "text": "her er {name}: {pages} sider. sig næste for at vende siden."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "no_instructions.dialog", "text": "jeg kunne ikke finde en vejledning til {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "no_sources.dialog", "text": "jeg har ingen vejledninger at kigge i endnu – installér en kilde, fx lego- eller ikea-pluginet."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "no_such_page.dialog", "text": "den side findes ikke – hæftet har {pages} sider."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "not_chosen.dialog", "text": "jeg fangede ikke, hvilken det var. spørg mig igen, når du ved det."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "not_found.dialog", "text": "jeg kunne ikke finde en vejledning til {thing}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "nothing_building.dialog", "text": "du er ikke i gang med at bygge noget. sig: hjælp mig med at bygge, og hvad det er."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "page.dialog", "text": "side {page} af {pages}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "paused.dialog", "text": "god idé, hold en pause. vi fortsætter fra side {page} i {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "resume.dialog", "text": "vi fortsætter med {name} fra side {page}."}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "warning.dialog", "text": "først en advarsel fra vejledningen:"}
+{"lang": "da-DK", "skill": "ovos-skill-build-buddy", "dialog": "which_one.dialog", "text": "hvilken er det? sig dens nummer."}
 {"lang": "da-DK", "skill": "ovos-skill-calculator", "dialog": "division_by_zero.dialog", "text": "jeg kan ikke dividere med nul"}
 {"lang": "da-DK", "skill": "ovos-skill-calculator", "dialog": "negative_square_root.dialog", "text": "jeg kan ikke tage kvadratroden af et negativt tal på den måde, det ville kræve imaginære tal"}
 {"lang": "da-DK", "skill": "ovos-skill-calculator", "dialog": "numbers_not_understood.dialog", "text": "jeg fangede ikke de tal"}
@@ -139306,6 +139375,36 @@
 {"lang": "da-DK", "skill": "ovos-skill-icanhazdadjokes", "dialog": "general_jokes.dialog", "text": "to lyn mødes. hey, high five!"}
 {"lang": "da-DK", "skill": "ovos-skill-icanhazdadjokes", "dialog": "general_jokes.dialog", "text": "uanset hvor tæt man er, var goethe en digter."}
 {"lang": "da-DK", "skill": "ovos-skill-icanhazdadjokes", "dialog": "no_joke.dialog", "text": "jeg kunne ikke finde nogen joke om {query}"}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "a_guess.dialog", "text": "det er mit bedste gæt. jeg kan være mere præcis, hvis du kalibrerer mig med en lydmåler."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "calibrate_how.dialog", "text": "hold en lydmåler ved siden af mig, mens rummet lyder ens i et halvt minut. sig så for eksempel: kalibrer støjmåleren til 55 decibel."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "calibrated.dialog", "text": "tak. nu ved jeg, hvordan {db} decibel lyder."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "did_loud.dialog", "text": "det blev for højt {times} gange, og der var roligt {percent} procent af tiden."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "did_loud_once.dialog", "text": "ret godt. det blev for højt én gang, og der var roligt {percent} procent af tiden."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "did_well.dialog", "text": "rigtig godt. der har ikke været for meget larm en eneste gang."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "evening_off.dialog", "text": "jeg holder ikke øje med støjen om aftenen mere."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "evening_on.dialog", "text": "jeg holder øje med støjen om aftenen fra klokken {time}."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "for_minutes.dialog", "text": "jeg gør det i {minutes}."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "loud_1.dialog", "text": "cirka {db} decibel. her er rigtig stille."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "loud_2.dialog", "text": "cirka {db} decibel. det er så stille som på et bibliotek."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "loud_3.dialog", "text": "cirka {db} decibel. det er som almindelig snak."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "loud_4.dialog", "text": "cirka {db} decibel. det er som på en travl café."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "loud_5.dialog", "text": "cirka {db} decibel. det er så højt som en støvsuger. det vil ører gerne have en pause fra."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "not_installed.dialog", "text": "jeg lytter ikke efter, hvor højt der er i rummet på den her enhed."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "not_watched.dialog", "text": "jeg har ikke holdt øje med støjen. sig: hold øje med støjen."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "not_watching.dialog", "text": "jeg holder ikke øje med støjen lige nu."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "nothing_heard.dialog", "text": "jeg har ikke lyttet længe nok endnu. spørg mig igen om lidt."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "jeg tror, vi skal dæmpe os lidt."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "det er ved at blive lidt højt. skal vi bruge indestemme?"}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "kan vi skrue lidt ned for os selv?"}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "det er svært at høre noget herinde. lidt stillere, tak."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "shh, vi arbejder stille."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "lad os være helt stille igen."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "start_calm.dialog", "text": "jeg holder øje med støjen. indestemme, alle sammen."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "start_group.dialog", "text": "gruppearbejde. vi må gerne snakke, bare ikke for højt."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "start_silent.dialog", "text": "stillearbejde. lad os se, hvor stille vi kan være."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "stopped.dialog", "text": "jeg holder ikke øje med støjen mere."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "time_up.dialog", "text": "så er tiden gået. godt klaret, alle sammen."}
+{"lang": "da-DK", "skill": "ovos-skill-inside-voice", "dialog": "time_up_quiet.dialog", "text": "så er tiden gået, og der var ikke for meget larm en eneste gang. jeg er imponeret!"}
 {"lang": "da-DK", "skill": "ovos-skill-intercom", "dialog": "code_not_understood.dialog", "text": "undskyld, jeg forstod ikke koden"}
 {"lang": "da-DK", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercom-kode er sat"}
 {"lang": "da-DK", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "besked fra {sender}"}
@@ -139837,6 +139936,35 @@
 {"lang": "da-DK", "skill": "ovos-skill-nato-alphabet", "dialog": "nothing_spellable.dialog", "text": "jeg kunne ikke finde nogen bogstaver eller tal i {word} at stave"}
 {"lang": "da-DK", "skill": "ovos-skill-nato-alphabet", "dialog": "nothing_to_spell.dialog", "text": "jeg fangede ikke hvad jeg skulle stave"}
 {"lang": "da-DK", "skill": "ovos-skill-nato-alphabet", "dialog": "spelled_word.dialog", "text": "{spelled}"}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} er kommet hjem."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} er hjemme."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "find_what.dialog", "text": "hvilken enhed skal jeg lede efter?"}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "found.dialog", "text": "ja, jeg kan se {name} på {ip}."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "home_list.dialog", "text": "{names} er hjemme."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_back.dialog", "text": "internettet er tilbage."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_provider.dialog", "text": "internettet er væk, men routeren svarer. så er problemet nok ude hos din internetudbyder."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_router.dialog", "text": "internettet er væk, og jeg kan heller ikke få fat i routeren. se efter, om routeren er tændt, eller prøv at genstarte den."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_provider.dialog", "text": "internettet er væk. routeren svarer, så det er nok hos udbyderen."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_router.dialog", "text": "internettet er væk. jeg kan heller ikke få fat i routeren."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_not_checked.dialog", "text": "jeg holder ikke øje med internettet. det kan slås til i kontrolpanelet."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "internettet virker."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "internettet er i orden."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "internet_unknown.dialog", "text": "det kan jeg ikke sige endnu. spørg mig igen om et øjeblik."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "is_home_no.dialog", "text": "nej, {name} er ikke hjemme."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "is_home_unknown.dialog", "text": "det ved jeg ikke endnu. jeg kigger stadig efter {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "is_home_yes.dialog", "text": "ja, {name} er hjemme."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "left.dialog", "text": "{name} er gået."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "new_device.dialog", "text": "der er kommet en ny enhed på netværket: {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "no_scanner.dialog", "text": "jeg kan ikke se netværket herfra. det kræver netværksscanner-pluginet på en enhed, der er på dit netværk, for eksempel emkay home."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "nobody_followed.dialog", "text": "jeg følger ikke nogen endnu. vælg de enheder, jeg skal følge, i kontrolpanelet, og giv dem et navn."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "nobody_home.dialog", "text": "der er ingen af dem, jeg følger, der er hjemme."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "not_followed.dialog", "text": "jeg følger ikke nogen, der hedder {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "not_found.dialog", "text": "jeg kan ikke se noget, der passer på {device}. den er måske slukket, eller også fortæller den bare ikke netværket sit navn."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "scan_nothing.dialog", "text": "der var ikke noget, der svarede på netværket."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "scan_result.dialog", "text": "jeg fandt {count} enheder, blandt andet {examples}."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "jeg scanner netværket, et øjeblik."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "jeg kigger lige på netværket, et øjeblik."}
+{"lang": "da-DK", "skill": "ovos-skill-network-scanner", "dialog": "still_looking.dialog", "text": "jeg kigger stadig. spørg mig igen om et minut."}
 {"lang": "da-DK", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "jeg kunne ikke finde det tal, her er et tilfældigt i stedet"}
 {"lang": "da-DK", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "jeg fangede ikke hvilket tal du mente, så her er en tilfældig kendsgerning"}
 {"lang": "da-DK", "skill": "ovos-skill-parrot", "dialog": "did_hear.dialog", "text": "ja."}
@@ -139911,6 +140039,43 @@
 {"lang": "da-DK", "skill": "ovos-skill-pokepedia", "dialog": "very_weak.dialog", "text": "meget svagt angreb"}
 {"lang": "da-DK", "skill": "ovos-skill-pokepedia", "dialog": "water.dialog", "text": "vand"}
 {"lang": "da-DK", "skill": "ovos-skill-pokepedia", "dialog": "weak.dialog", "text": "svagt angreb"}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "and.dialog", "text": "og"}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "breaks.dialog", "text": "{count} ting installeret her er bygget på {skill}: {skills}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "breaks_nothing.dialog", "text": "intet installeret her er bygget på {skill}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "channel_all.dialog", "text": "alle {count} openvoiceos-pakker her er fra kanalen {channel}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "channel_mostly.dialog", "text": "du er mest på {channel}: {count} pakker er fra den kanal."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "channel_others.dialog", "text": "{count} er {channel}: {packages}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "data_age.dialog", "text": "det jeg ved om openvoiceos, er {days} dage gammelt."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "dont_know_skill.dialog", "text": "jeg kender ikke en skill der hedder {skill} i atlasset."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "found.dialog", "text": "til {topic} fandt jeg {count}. de bedste er {skills}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "found_none.dialog", "text": "jeg fandt ingen skill til {topic}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "goes_to_fallback.dialog", "text": "ingen skill har en sætning som {sentence}, så den ender hos fallback-skillsene – og svarer ingen af dem, siger jeg at jeg ikke forstod."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "goes_to_ocp.dialog", "text": "{sentence} går til ocp, openvoiceos' afspiller, som spørger medie-skillsene om noget at spille."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "goes_to_query.dialog", "text": "ingen skill har en sætning som {sentence}, så det er et spørgsmål til common query, som spørger de skills der svarer på spørgsmål."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "goes_to_skill.dialog", "text": "{sentence} ville nok gå til {skill}, gennem {stage} – dens sætninger ligner {percent} procent."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "goes_to_skill.dialog", "text": "når du siger {sentence}, giver {stage} den til {skill}, som har en sætning der ligner {percent} procent."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "goes_to_stop.dialog", "text": "{sentence} er et stop: alt der taler eller spiller, stopper."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "in_channels.dialog", "text": "openvoiceos installerer den på {channels}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "in_no_channel.dialog", "text": "ingen af openvoiceos' kanaler installerer den."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "it_is_a_simulation.dialog", "text": "det er ovos atlas' simulering, ud fra hver skills egne sætninger – det der er installeret her, kan bestemme noget andet."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "newer_than_all.dialog", "text": "nyere end alle kanalerne"}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "news.dialog", "text": "i nat var der {count} ændringer i {repos} repos."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "news_new.dialog", "text": "{count} nye i atlasset, fx {skills}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "news_released.dialog", "text": "nye versioner af {skills}."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "no_network.dialog", "text": "jeg kan ikke nå atlasset lige nu, og jeg har ikke gemt noget fra det endnu."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "no_ovos_packages.dialog", "text": "jeg kan ikke finde nogen af kanalernes openvoiceos-pakker her."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "nothing_kept_local_only.dialog", "text": "kun lokalt er slået til, og jeg har ikke gemt noget fra atlasset endnu – spørg igen, når netværket må bruges."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "nothing_new.dialog", "text": "intet blev ændret i openvoiceos i nat."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "old_names.dialog", "text": "den bruger stadig {count} gamle beskednavne, som er på vej ud."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "older_than_all.dialog", "text": "ældre end alle kanalerne"}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "pypi_behind.dialog", "text": "pypi har en nyere version, end dens kode siger."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "pypi_missing.dialog", "text": "den er ikke på pypi, så den kan ikke installeres med pip."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "pypi_ok.dialog", "text": "dens kode er udgivet."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "pypi_unknown.dialog", "text": "jeg ved ikke, om den er udgivet."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "pypi_unreleased.dialog", "text": "den har ny kode, som ikke er udgivet endnu."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "skill_status.dialog", "text": "{skill} er i version {version}, med {to_fix} ting at rette."}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "which_sentence.dialog", "text": "hvilken sætning?"}
+{"lang": "da-DK", "skill": "ovos-skill-prospector", "dialog": "which_sentence.dialog", "text": "hvad ville du sige?"}
 {"lang": "da-DK", "skill": "ovos-skill-randomness", "dialog": "choice_result.dialog", "text": "svært valg, men lad os gå med {choice}!"}
 {"lang": "da-DK", "skill": "ovos-skill-randomness", "dialog": "choice_result.dialog", "text": "bestemt {choice}."}
 {"lang": "da-DK", "skill": "ovos-skill-randomness", "dialog": "coin_result.dialog", "text": "den landede på {result}"}
@@ -139932,6 +140097,32 @@
 {"lang": "da-DK", "skill": "ovos-skill-randomness", "dialog": "over_dice_limit.dialog", "text": "du har en grænse på {number} terninger indstillet i dine indstillinger. jeg kaster {number} terninger i stedet."}
 {"lang": "da-DK", "skill": "ovos-skill-randomness", "dialog": "second_choice.dialog", "text": "hvad er din anden mulighed?"}
 {"lang": "da-DK", "skill": "ovos-skill-randomness", "dialog": "second_choice.dialog", "text": "okay, hvad er det andet valg?"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "heading_choices.dialog", "text": "du kan lave"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "heading_ingredients.dialog", "text": "du skal bruge"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "heading_step.dialog", "text": "trin {number} af {total}"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "how_to_go_on.dialog", "text": "sig næste trin, når du er klar."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "last_step.dialog", "text": "det var sidste trin i {title}. velbekomme!"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "need.dialog", "text": "til {title} skal du bruge: {ingredients}."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "no_recipe.dialog", "text": "jeg har ikke en opskrift på {dish}"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "not_cooking.dialog", "text": "vi er ikke i gang med en opskrift lige nu. spørg mig om en opskrift."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "nothing_with.dialog", "text": "jeg har ingen opskrift med {ingredients}."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_danish.dialog", "text": "jeg har kun opskriften på {title} på dansk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_dutch.dialog", "text": "jeg har kun opskriften på {title} på hollandsk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_english.dialog", "text": "jeg har kun opskriften på {title} på engelsk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_french.dialog", "text": "jeg har kun opskriften på {title} på fransk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_german.dialog", "text": "jeg har kun opskriften på {title} på tysk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_italian.dialog", "text": "jeg har kun opskriften på {title} på italiensk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_portuguese.dialog", "text": "jeg har kun opskriften på {title} på portugisisk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "only_spanish.dialog", "text": "jeg har kun opskriften på {title} på spansk. den står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "step.dialog", "text": "trin {number}: {step}"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "step_on_screen.dialog", "text": "trin {number} af {total} står på skærmen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "steps.dialog", "text": "sådan gør du."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "that_was_the_last.dialog", "text": "det var sidste trin. velbekomme!"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "together_hint.dialog", "text": "eller sig lad os lave den sammen."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "unknown_ingredients.dialog", "text": "jeg kender ikke {ingredients} som ingredienser."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "where.dialog", "text": "du er ved trin {number} af {total} i {title}."}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "which_one.dialog", "text": "hvilken vil du have?"}
+{"lang": "da-DK", "skill": "ovos-skill-recipe-helper", "dialog": "you_can_make.dialog", "text": "med {ingredients} kan du lave"}
 {"lang": "da-DK", "skill": "ovos-skill-schedule", "dialog": "calendar_trouble.dialog", "text": "der gik noget galt med kalenderen. prøv igen om lidt."}
 {"lang": "da-DK", "skill": "ovos-skill-schedule", "dialog": "day_schedule.dialog", "text": "{person} {day}: {events}."}
 {"lang": "da-DK", "skill": "ovos-skill-schedule", "dialog": "done_at.dialog", "text": "{person} har fri {day} klokken {time}."}
@@ -140085,6 +140276,10 @@
 {"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "already_have_try.dialog", "text": "det har du allerede: {name}. prøv at sige: {example}"}
 {"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "already_installed.dialog", "text": "{name} er allerede installeret."}
 {"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "and.dialog", "text": "og"}
+{"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "ask_later.dialog", "text": "jeg kunne ikke spørge om {name} lige nu. prøv igen om lidt."}
+{"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "ask_refused.dialog", "text": "huset sagde nej til {name}."}
+{"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "ask_unfit.dialog", "text": "{name} passer ikke her."}
+{"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "asked.dialog", "text": "jeg har spurgt om {name}. en, der er logget ind på husets side, skal sige ja."}
 {"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "badge_installed.dialog", "text": "installeret"}
 {"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "badge_works.dialog", "text": "virker her"}
 {"lang": "da-DK", "skill": "ovos-skill-store", "dialog": "confirm_install.dialog", "text": "skal jeg installere {name}?"}

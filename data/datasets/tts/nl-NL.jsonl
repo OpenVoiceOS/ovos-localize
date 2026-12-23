@@ -32,6 +32,13 @@
 {"lang": "nl-NL", "skill": "ovos-ocp-pipeline-plugin", "dialog": "no.media.skills.dialog", "text": "zonder media skills kan ik helaas niets afspelen"}
 {"lang": "nl-NL", "skill": "ovos-ocp-pipeline-plugin", "dialog": "play.what.dialog", "text": "wat zal ik hierna afspelen?"}
 {"lang": "nl-NL", "skill": "ovos-ocp-pipeline-plugin", "dialog": "play.what.dialog", "text": "wat zal ik hierna spelen?"}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "break_back.dialog", "text": "fijn. we gaan verder."}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "break_start.dialog", "text": "oké. we nemen een pauze. zeg \"klaar\" als je verder wilt."}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "ben je er nog? zeg het maar als je zover bent."}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "ben je er nog bij? ik luister."}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "neem gerust de tijd – er is geen haast."}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "denk er rustig over na. ik luister."}
+{"lang": "nl-NL", "skill": "ovos-patient-listening", "dialog": "waiting.dialog", "text": "ik wacht hier. zeg gewoon mijn naam als je verder wilt."}
 {"lang": "nl-NL", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} geactiveerd"}
 {"lang": "nl-NL", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} ingeschakeld"}
 {"lang": "nl-NL", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} is geactiveerd."}
@@ -308,6 +315,68 @@
 {"lang": "nl-NL", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "nog niet alles is klaar."}
 {"lang": "nl-NL", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "sommige diensten zijn nog aan het opstarten."}
 {"lang": "nl-NL", "skill": "ovos-skill-boot-finished", "dialog": "ready.dialog", "text": "ik ben er klaar voor!"}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "add_missing_q.dialog", "text": "zal ik de {missing} ontbrekende stenen op je stenenlijst zetten?"}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "added.dialog", "text": "ik heb {name} in {colour} op je stenenlijst gezet, {count} stuks. dat zijn {total} stenen in totaal."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "added_missing.dialog", "text": "klaar – {count} stenen op je stenenlijst, {total} in totaal."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "build_hint.dialog", "text": "als je het wilt bouwen, zeg dan: help me set {num} te bouwen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "clear_list_sure.dialog", "text": "zal ik je stenenlijst met {total} stenen leegmaken?"}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "colours.dialog", "text": "{name} bestaat in {count} kleuren. de meest voorkomende zijn {top}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "describe.dialog", "text": "zeg de soort en de maat – bijvoorbeeld een rode twee bij vier steen, of een grijze een bij twee plaat met clip."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "element.dialog", "text": "element {element} is {name} in {colour} – onderdeelnummer {num}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "element_unknown.dialog", "text": "ik kan element {element} niet vinden."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "found.dialog", "text": "dat klinkt als {name} in {colour}. het elementnummer is {element} – dat is het nummer om in pick a brick te zoeken."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "found_any_colour.dialog", "text": "dat klinkt als {name}, onderdeelnummer {num}. meestal is hij {colour}, met elementnummer {element}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "found_no_element.dialog", "text": "dat klinkt als {name}, onderdeelnummer {num}. hij heeft geen elementnummer, dus wordt misschien niet los verkocht."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "idea.dialog", "text": "je hebt {percent} procent van de stenen voor {name}. je mist {missing} stenen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "idea_colours.dialog", "text": "sommige in andere kleuren – om te bouwen is dat prima."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "idea_complete.dialog", "text": "je hebt alle stenen voor {name}!"}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "ideas.dialog", "text": "hier zijn {count} sets die je bijna kunt bouwen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "ideas_none.dialog", "text": "ik vond geen set dat je met je stenen bijna kunt bouwen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "list.dialog", "text": "op je stenenlijst staan {total} stenen: {lines}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "list_cleared.dialog", "text": "je stenenlijst is nu leeg."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "list_empty.dialog", "text": "je stenenlijst is leeg."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "my_set_added.dialog", "text": "prima – je hebt set {num}, {name}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "my_set_not_mine.dialog", "text": "set {num} is niet een van je sets."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "my_set_removed.dialog", "text": "ik heb set {num} uit je sets gehaald."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "my_sets.dialog", "text": "je hebt {count} sets: {names}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "my_sets_none.dialog", "text": "vertel me eerst welke sets je hebt – zeg: ik heb set, en dan het nummer."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "not_chosen.dialog", "text": "ik heb niet verstaan welke. vraag het me nog eens als je het weet."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "not_found.dialog", "text": "ik vond zo'n onderdeel niet. zeg de soort en de maat – bijvoorbeeld een rode twee bij vier steen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "not_in_colour.dialog", "text": "{name} bestaat niet in {colour}. wel in {others}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "nothing_to_add.dialog", "text": "zoek eerst een steen – dan zet ik hem op je stenenlijst."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "offline.dialog", "text": "ik kan de lego-catalogus nu niet bereiken."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "order_slip.dialog", "text": "je bestelbriefje met {total} stenen is klaar."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "part.dialog", "text": "dat is {name}, onderdeelnummer {num}. hij bestaat in {colours} kleuren en zit in {sets} sets."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "part_unknown.dialog", "text": "ik kan onderdeel {num} niet vinden."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "removed.dialog", "text": "ik heb {line} van je stenenlijst gehaald."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "set.dialog", "text": "set {num} is {name} uit {year}, met {parts} onderdelen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "set_unknown.dialog", "text": "ik kan set {num} niet vinden."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "sets_with.dialog", "text": "{name} zit in {count} sets – de meeste in {examples}."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "sets_with_none.dialog", "text": "{name} zit in geen enkele set die ik ken."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "tap_to_print.dialog", "text": "tik op de knop op het scherm om het te printen."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "thinking.dialog", "text": "ik kijk even door je stenen – dat duurt een momentje."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "which_one.dialog", "text": "welke is het? zeg het nummer – of wat er bijzonder aan is."}
+{"lang": "nl-NL", "skill": "ovos-skill-bricks", "dialog": "which_set.dialog", "text": "welke wil je bouwen?"}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "booklet.dialog", "text": "door naar boekje {booklet} van {booklets}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "build_what.dialog", "text": "wat wil je bouwen? zeg: help me bouwen, en wat het is."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "building.dialog", "text": "je bent {count} aan het bouwen: {names}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch.dialog", "text": "ik kon de handleiding voor {name} nu niet ophalen."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch_here.dialog", "text": "hier in de browser kan ik de handleiding voor {name} niet ophalen. op emkay home of een andere openvoiceos lukt dat wel."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "fetching.dialog", "text": "ik haal de handleiding voor {name} op."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "finished.dialog", "text": "goed gedaan – {name} is klaar!"}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "first_page.dialog", "text": "dit is de eerste pagina."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "found.dialog", "text": "hier is {name}: {pages} pagina's. zeg volgende om om te slaan."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "no_instructions.dialog", "text": "ik vond geen handleiding voor {name}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "no_sources.dialog", "text": "ik heb nog geen handleidingen om in te zoeken – installeer een bron, zoals de lego- of ikea-plugin."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "no_such_page.dialog", "text": "die pagina bestaat niet – dit boekje heeft {pages} pagina's."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "not_chosen.dialog", "text": "ik heb niet verstaan welke. vraag het me nog eens als je het weet."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "not_found.dialog", "text": "ik vond geen handleiding voor {thing}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "nothing_building.dialog", "text": "je bent nu niets aan het bouwen. zeg: help me bouwen, en wat het is."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "page.dialog", "text": "pagina {page} van {pages}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "paused.dialog", "text": "goed idee, neem een pauze. we gaan verder vanaf pagina {page} van {name}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "resume.dialog", "text": "we gaan verder met {name} vanaf pagina {page}."}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "warning.dialog", "text": "eerst een waarschuwing uit de handleiding:"}
+{"lang": "nl-NL", "skill": "ovos-skill-build-buddy", "dialog": "which_one.dialog", "text": "welke is het? zeg het nummer."}
 {"lang": "nl-NL", "skill": "ovos-skill-calculator", "dialog": "division_by_zero.dialog", "text": "ik kan niet door nul delen"}
 {"lang": "nl-NL", "skill": "ovos-skill-calculator", "dialog": "negative_square_root.dialog", "text": "de wortel van een negatief getal kan ik zo niet trekken, daar zijn imaginaire getallen voor nodig"}
 {"lang": "nl-NL", "skill": "ovos-skill-calculator", "dialog": "numbers_not_understood.dialog", "text": "die getallen heb ik niet verstaan"}
@@ -139209,6 +139278,36 @@
 {"lang": "nl-NL", "skill": "ovos-skill-icanhazdadjokes", "dialog": "general_jokes.dialog", "text": "waarom leggen kippen eieren? gooien werkt niet. ze zouden breken."}
 {"lang": "nl-NL", "skill": "ovos-skill-icanhazdadjokes", "dialog": "general_jokes.dialog", "text": "waarom gaat de doodskist niet open? omdat er een pooier in zit."}
 {"lang": "nl-NL", "skill": "ovos-skill-icanhazdadjokes", "dialog": "no_joke.dialog", "text": "ik kon geen grap vinden over {query}"}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "a_guess.dialog", "text": "dat is mijn beste schatting. het kan preciezer als je me kalibreert met een decibelmeter."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "calibrate_how.dialog", "text": "houd een decibelmeter naast me terwijl de kamer een halve minuut hetzelfde klinkt. zeg dan bijvoorbeeld: kalibreer de geluidsmeter op 55 decibel."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "calibrated.dialog", "text": "dank je. nu weet ik hoe {db} decibel klinkt."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "did_loud.dialog", "text": "het was {times} keer te luid, en het was {percent} procent van de tijd rustig."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "did_loud_once.dialog", "text": "best goed. het was één keer te luid, en het was {percent} procent van de tijd rustig."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "did_well.dialog", "text": "heel goed. het is geen enkele keer te luid geweest."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "evening_off.dialog", "text": "ik let 's avonds niet meer op het lawaai."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "evening_on.dialog", "text": "ik let 's avonds vanaf {time} op het lawaai."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "for_minutes.dialog", "text": "dat doe ik {minutes}."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "loud_1.dialog", "text": "ongeveer {db} decibel. het is hier heel stil."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "loud_2.dialog", "text": "ongeveer {db} decibel. dat is zo stil als in een bibliotheek."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "loud_3.dialog", "text": "ongeveer {db} decibel. dat is als een gewoon gesprek."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "loud_4.dialog", "text": "ongeveer {db} decibel. dat is als in een druk café."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "loud_5.dialog", "text": "ongeveer {db} decibel. dat is zo hard als een stofzuiger. daar willen oren wel even pauze van."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "not_installed.dialog", "text": "op dit apparaat luister ik niet naar hoe hard het is in de kamer."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "not_watched.dialog", "text": "ik heb niet op het lawaai gelet. zeg: let op het lawaai."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "not_watching.dialog", "text": "ik let nu niet op het lawaai."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "nothing_heard.dialog", "text": "ik heb nog niet lang genoeg geluisterd. vraag het zo nog eens."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "ik denk dat we wat zachter moeten doen."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "het wordt een beetje luid. zullen we onze binnenstem gebruiken?"}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "kunnen we onszelf wat zachter zetten?"}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "je verstaat elkaar hier bijna niet. wat zachter, alsjeblieft."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "sst, we werken in stilte."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "laten we weer helemaal stil zijn."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "start_calm.dialog", "text": "ik let op het lawaai. binnenstem, allemaal."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "start_group.dialog", "text": "groepswerk. we mogen praten, alleen niet te hard."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "start_silent.dialog", "text": "stilwerken. eens kijken hoe stil we kunnen zijn."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "stopped.dialog", "text": "ik let niet meer op het lawaai."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "time_up.dialog", "text": "de tijd is om. goed gedaan, allemaal."}
+{"lang": "nl-NL", "skill": "ovos-skill-inside-voice", "dialog": "time_up_quiet.dialog", "text": "de tijd is om, en het was geen enkele keer te luid. ik ben onder de indruk!"}
 {"lang": "nl-NL", "skill": "ovos-skill-intercom", "dialog": "code_not_understood.dialog", "text": "sorry, die code heb ik niet verstaan"}
 {"lang": "nl-NL", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "intercomcode ingesteld"}
 {"lang": "nl-NL", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "bericht van {sender}"}
@@ -139689,6 +139788,35 @@
 {"lang": "nl-NL", "skill": "ovos-skill-naptime", "dialog": "going_to_sleep_short.dialog", "text": "oké"}
 {"lang": "nl-NL", "skill": "ovos-skill-naptime", "dialog": "going_to_sleep_short.dialog", "text": "gaat slapen"}
 {"lang": "nl-NL", "skill": "ovos-skill-naptime", "dialog": "i_am_awake.dialog", "text": "ik ben wakker"}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} is thuisgekomen."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} is thuis."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "find_what.dialog", "text": "naar welk apparaat moet ik zoeken?"}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "found.dialog", "text": "ja, ik zie {name} op {ip}."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "home_list.dialog", "text": "nu thuis: {names}."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_back.dialog", "text": "het internet is er weer."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_provider.dialog", "text": "het internet is weg, maar de router antwoordt. het probleem ligt dus waarschijnlijk bij je internetprovider."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_router.dialog", "text": "het internet is weg, en de router bereik ik ook niet. kijk of de router aan staat, of probeer hem opnieuw op te starten."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_provider.dialog", "text": "het internet is weg. de router antwoordt, dus het ligt waarschijnlijk bij de provider."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_router.dialog", "text": "het internet is weg. de router bereik ik ook niet."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_not_checked.dialog", "text": "ik houd het internet niet in de gaten. dat kan aangezet worden in het configuratiescherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "het internet werkt."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "het internet is in orde."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "internet_unknown.dialog", "text": "dat kan ik nog niet zeggen. vraag het me zo nog eens."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "is_home_no.dialog", "text": "nee, {name} is niet thuis."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "is_home_unknown.dialog", "text": "dat weet ik nog niet. ik zoek nog naar {name}."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "is_home_yes.dialog", "text": "ja, {name} is thuis."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "left.dialog", "text": "{name} is weggegaan."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "new_device.dialog", "text": "er is een nieuw apparaat op het netwerk: {name}."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "no_scanner.dialog", "text": "ik kan het netwerk van hieruit niet zien. daarvoor is de netwerkscanner-plugin nodig op een apparaat in je netwerk, bijvoorbeeld emkay home."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "nobody_followed.dialog", "text": "ik volg nog niemand. kies in het configuratiescherm de apparaten die ik moet volgen en geef ze een naam."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "nobody_home.dialog", "text": "niemand die ik volg is thuis."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "not_followed.dialog", "text": "ik volg niemand die {name} heet."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "not_found.dialog", "text": "ik zie niets dat bij {device} past. misschien staat het uit, of het vertelt het netwerk gewoon zijn naam niet."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "scan_nothing.dialog", "text": "er antwoordde niets op het netwerk."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "scan_result.dialog", "text": "ik heb {count} apparaten gevonden, waaronder {examples}."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "ik scan het netwerk, een ogenblik."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "ik kijk even naar het netwerk, een ogenblik."}
+{"lang": "nl-NL", "skill": "ovos-skill-network-scanner", "dialog": "still_looking.dialog", "text": "ik kijk nog. vraag het me over een minuut nog eens."}
 {"lang": "nl-NL", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "ik kon dat getal niet vinden, hier is een willekeurig getal"}
 {"lang": "nl-NL", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "ik heb niet begrepen welk getal je bedoelde, hier is een willekeurig weetje"}
 {"lang": "nl-NL", "skill": "ovos-skill-parrot", "dialog": "did_hear.dialog", "text": "ja."}
@@ -139762,6 +139890,67 @@
 {"lang": "nl-NL", "skill": "ovos-skill-pokepedia", "dialog": "very_weak.dialog", "text": "zeer zwakke aanval"}
 {"lang": "nl-NL", "skill": "ovos-skill-pokepedia", "dialog": "water.dialog", "text": "water"}
 {"lang": "nl-NL", "skill": "ovos-skill-pokepedia", "dialog": "weak.dialog", "text": "zwakke aanval"}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "and.dialog", "text": "en"}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "breaks.dialog", "text": "{count} dingen die hier geïnstalleerd zijn, bouwen op {skill}: {skills}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "breaks_nothing.dialog", "text": "niets wat hier geïnstalleerd is, bouwt op {skill}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "channel_all.dialog", "text": "alle {count} openvoiceos-pakketten hier komen uit het kanaal {channel}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "channel_mostly.dialog", "text": "je zit vooral op {channel}: {count} pakketten komen uit dat kanaal."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "channel_others.dialog", "text": "{count} zijn {channel}: {packages}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "data_age.dialog", "text": "wat ik over openvoiceos weet, is {days} dagen oud."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "dont_know_skill.dialog", "text": "ik ken geen skill die {skill} heet in de atlas."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "found.dialog", "text": "voor {topic} vond ik er {count}. de beste zijn {skills}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "found_none.dialog", "text": "ik vond geen skill voor {topic}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "goes_to_fallback.dialog", "text": "geen skill heeft een zin zoals {sentence}, dus die komt bij de fallback-skills terecht – en als niemand antwoordt, zeg ik dat ik het niet begreep."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "goes_to_ocp.dialog", "text": "{sentence} gaat naar ocp, de speler van openvoiceos, die de media-skills om iets om af te spelen vraagt."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "goes_to_query.dialog", "text": "geen skill heeft een zin zoals {sentence}, dus het is een vraag voor common query, die de skills vraagt die vragen beantwoorden."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "goes_to_skill.dialog", "text": "{sentence} gaat waarschijnlijk naar {skill}, via {stage} – de zinnen lijken voor {percent} procent op elkaar."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "goes_to_stop.dialog", "text": "{sentence} is een stop: alles wat praat of speelt, stopt."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "in_channels.dialog", "text": "openvoiceos installeert hem op {channels}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "in_no_channel.dialog", "text": "geen enkel kanaal van openvoiceos installeert hem."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "it_is_a_simulation.dialog", "text": "dat is de simulatie van ovos atlas, uit de eigen zinnen van elke skill – wat hier geïnstalleerd is, kan anders beslissen."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "newer_than_all.dialog", "text": "nieuwer dan alle kanalen"}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "news.dialog", "text": "vannacht waren er {count} wijzigingen in {repos} repo's."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "news_new.dialog", "text": "{count} nieuw in de atlas, zoals {skills}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "news_released.dialog", "text": "nieuwe versies van {skills}."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "no_network.dialog", "text": "ik bereik de atlas nu niet en ik heb er nog niets van bewaard."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "no_ovos_packages.dialog", "text": "ik vind hier geen van de openvoiceos-pakketten van de kanalen."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "nothing_kept_local_only.dialog", "text": "alleen lokaal staat aan en ik heb nog niets uit de atlas bewaard – vraag het opnieuw als het netwerk gebruikt mag worden."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "nothing_new.dialog", "text": "er is vannacht niets veranderd in openvoiceos."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "old_names.dialog", "text": "hij gebruikt nog {count} oude berichtnamen die gaan verdwijnen."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "older_than_all.dialog", "text": "ouder dan alle kanalen"}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "pypi_behind.dialog", "text": "pypi heeft een nieuwere versie dan de code zegt."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "pypi_missing.dialog", "text": "hij staat niet op pypi, dus hij kan niet met pip worden geïnstalleerd."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "pypi_ok.dialog", "text": "de code is uitgebracht."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "pypi_unknown.dialog", "text": "ik weet niet of hij is uitgebracht."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "pypi_unreleased.dialog", "text": "er is nieuwe code die nog niet is uitgebracht."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "skill_status.dialog", "text": "{skill} is op versie {version}, met {to_fix} dingen om te verhelpen."}
+{"lang": "nl-NL", "skill": "ovos-skill-prospector", "dialog": "which_sentence.dialog", "text": "welke zin?"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "heading_choices.dialog", "text": "je kunt maken"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "heading_ingredients.dialog", "text": "je hebt nodig"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "heading_step.dialog", "text": "stap {number} van {total}"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "how_to_go_on.dialog", "text": "zeg volgende stap als je klaar bent."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "last_step.dialog", "text": "dat was de laatste stap van {title}. eet smakelijk!"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "need.dialog", "text": "voor {title} heb je nodig: {ingredients}."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "no_recipe.dialog", "text": "ik heb geen recept voor {dish}"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "not_cooking.dialog", "text": "we volgen nu geen recept. vraag me om een recept."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "nothing_with.dialog", "text": "ik heb geen recept met {ingredients}."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_danish.dialog", "text": "ik heb het recept voor {title} alleen in het deens. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_dutch.dialog", "text": "ik heb het recept voor {title} alleen in het nederlands. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_english.dialog", "text": "ik heb het recept voor {title} alleen in het engels. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_french.dialog", "text": "ik heb het recept voor {title} alleen in het frans. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_german.dialog", "text": "ik heb het recept voor {title} alleen in het duits. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_italian.dialog", "text": "ik heb het recept voor {title} alleen in het italiaans. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_portuguese.dialog", "text": "ik heb het recept voor {title} alleen in het portugees. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "only_spanish.dialog", "text": "ik heb het recept voor {title} alleen in het spaans. het staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "step.dialog", "text": "stap {number}: {step}"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "step_on_screen.dialog", "text": "stap {number} van {total} staat op het scherm."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "steps.dialog", "text": "zo doe je het."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "that_was_the_last.dialog", "text": "dat was de laatste stap. eet smakelijk!"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "together_hint.dialog", "text": "of zeg laten we het samen koken."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "unknown_ingredients.dialog", "text": "ik ken {ingredients} niet als ingrediënten."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "where.dialog", "text": "je bent bij stap {number} van {total} van {title}."}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "which_one.dialog", "text": "welke wil je?"}
+{"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "dialog": "you_can_make.dialog", "text": "met {ingredients} kun je maken"}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "dialog": "calendar_trouble.dialog", "text": "er ging iets mis met de agenda. probeer het zo nog eens."}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "dialog": "day_schedule.dialog", "text": "{person} {day}: {events}."}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "dialog": "done_at.dialog", "text": "{person} is {day} om {time} klaar."}
@@ -139915,6 +140104,10 @@
 {"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "already_have_try.dialog", "text": "die heb je al: {name}. zeg bijvoorbeeld: {example}"}
 {"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "already_installed.dialog", "text": "{name} is al geïnstalleerd."}
 {"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "and.dialog", "text": "en"}
+{"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "ask_later.dialog", "text": "ik kon nu niet om {name} vragen. probeer het zo nog eens."}
+{"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "ask_refused.dialog", "text": "het huis zei nee tegen {name}."}
+{"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "ask_unfit.dialog", "text": "{name} past hier niet."}
+{"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "asked.dialog", "text": "ik heb om {name} gevraagd. iemand die is ingelogd op de pagina van het huis moet ja zeggen."}
 {"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "badge_installed.dialog", "text": "geïnstalleerd"}
 {"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "badge_works.dialog", "text": "werkt hier"}
 {"lang": "nl-NL", "skill": "ovos-skill-store", "dialog": "confirm_install.dialog", "text": "zal ik {name} installeren?"}

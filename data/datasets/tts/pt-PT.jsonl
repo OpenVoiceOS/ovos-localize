@@ -33,6 +33,13 @@
 {"lang": "pt-PT", "skill": "ovos-ocp-pipeline-plugin", "dialog": "no.media.skills.dialog", "text": "preciso instalar algumas habilidades de mídia antes de poder reproduzir algo"}
 {"lang": "pt-PT", "skill": "ovos-ocp-pipeline-plugin", "dialog": "play.what.dialog", "text": "o que devo reproduzir a seguir?"}
 {"lang": "pt-PT", "skill": "ovos-ocp-pipeline-plugin", "dialog": "play.what.dialog", "text": "o que devo tocar a seguir?"}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "break_back.dialog", "text": "bem. continuamos."}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "break_start.dialog", "text": "está bem. fazemos uma pausa. diz \"pronto\" quando quiseres continuar."}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "ainda estás aí? diz quando estiveres pronto."}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "still_there.dialog", "text": "ainda estás comigo? estou a ouvir."}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "leva o teu tempo, não há pressa."}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "take_your_time.dialog", "text": "pensa com calma. estou a ouvir."}
+{"lang": "pt-PT", "skill": "ovos-patient-listening", "dialog": "waiting.dialog", "text": "fico à espera. diz o meu nome quando quiseres continuar."}
 {"lang": "pt-PT", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} agora está ativado."}
 {"lang": "pt-PT", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} agora está ativo"}
 {"lang": "pt-PT", "skill": "ovos-persona", "dialog": "activated_persona.dialog", "text": "{persona} agora está habilitado"}
@@ -341,6 +348,68 @@
 {"lang": "pt-PT", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "alguns serviços ainda estão a iniciar."}
 {"lang": "pt-PT", "skill": "ovos-skill-boot-finished", "dialog": "deny_ready.dialog", "text": "o sistema ainda não está totalmente operacional, por favor dê-me mais algum tempo."}
 {"lang": "pt-PT", "skill": "ovos-skill-boot-finished", "dialog": "ready.dialog", "text": "estou pronto!"}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "add_missing_q.dialog", "text": "ponho as {missing} peças que faltam na tua lista de peças?"}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "added.dialog", "text": "pus {name} em {colour} na tua lista de peças, {count} unidades. são {total} peças no total."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "added_missing.dialog", "text": "feito – {count} peças na tua lista de peças, {total} no total."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "build_hint.dialog", "text": "quando quiseres construí-lo, diz: ajuda-me a construir o set {num}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "clear_list_sure.dialog", "text": "esvazio a tua lista de peças com {total} peças?"}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "colours.dialog", "text": "{name} existe em {count} cores. as mais comuns são {top}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "describe.dialog", "text": "diz-me o tipo e o tamanho – por exemplo um tijolo vermelho de dois por quatro, ou uma placa cinzenta de um por dois com clip."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "element.dialog", "text": "o elemento {element} é {name} em {colour} – peça número {num}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "element_unknown.dialog", "text": "não encontro o elemento {element}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "found.dialog", "text": "parece {name} em {colour}. o número de elemento é {element} – é o número a procurar no pick a brick."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "found_any_colour.dialog", "text": "parece {name}, peça número {num}. quase sempre é {colour}, com número de elemento {element}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "found_no_element.dialog", "text": "parece {name}, peça número {num}. não tem número de elemento, por isso talvez não se venda sozinha."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "idea.dialog", "text": "tens {percent} por cento das peças para {name}. faltam-te {missing} peças."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "idea_colours.dialog", "text": "algumas noutras cores – para construir não faz mal."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "idea_complete.dialog", "text": "tens todas as peças para {name}!"}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "ideas.dialog", "text": "aqui estão {count} sets que consegues quase construir."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "ideas_none.dialog", "text": "não encontrei um set que consigas quase construir com as tuas peças."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "list.dialog", "text": "a tua lista de peças tem {total} peças: {lines}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "list_cleared.dialog", "text": "a tua lista de peças está vazia agora."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "list_empty.dialog", "text": "a tua lista de peças está vazia."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "my_set_added.dialog", "text": "está bem – tens o set {num}, {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "my_set_not_mine.dialog", "text": "o set {num} não é um dos teus sets."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "my_set_removed.dialog", "text": "tirei o set {num} dos teus sets."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "my_sets.dialog", "text": "tens {count} sets: {names}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "my_sets_none.dialog", "text": "primeiro diz-me que sets tens – diz: tenho o set, e o número."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "not_chosen.dialog", "text": "não percebi qual. pergunta-me outra vez quando souberes."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "not_found.dialog", "text": "não encontrei uma peça assim. diz-me o tipo e o tamanho – por exemplo um tijolo vermelho de dois por quatro."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "not_in_colour.dialog", "text": "{name} não existe em {colour}. mas existe em {others}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "nothing_to_add.dialog", "text": "primeiro encontra uma peça – depois ponho-a na tua lista de peças."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "offline.dialog", "text": "agora não consigo chegar ao catálogo lego."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "order_slip.dialog", "text": "a tua folha de encomenda com {total} peças está pronta."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "part.dialog", "text": "é {name}, peça número {num}. existe em {colours} cores e está em {sets} sets."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "part_unknown.dialog", "text": "não encontro a peça {num}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "removed.dialog", "text": "tirei {line} da tua lista de peças."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "set.dialog", "text": "o set {num} é {name}, de {year}, com {parts} peças."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "set_unknown.dialog", "text": "não encontro o set {num}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "sets_with.dialog", "text": "{name} está em {count} sets – sobretudo em {examples}."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "sets_with_none.dialog", "text": "{name} não está em nenhum set que eu conheça."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "tap_to_print.dialog", "text": "toca no botão do ecrã para a imprimir."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "thinking.dialog", "text": "vou ver as tuas peças – demora um momento."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "which_one.dialog", "text": "qual é? diz o número – ou o que tem de especial."}
+{"lang": "pt-PT", "skill": "ovos-skill-bricks", "dialog": "which_set.dialog", "text": "qual queres construir?"}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "booklet.dialog", "text": "passamos ao caderno {booklet} de {booklets}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "build_what.dialog", "text": "o que queres construir? diz: ajuda-me a construir, e o que é."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "building.dialog", "text": "estás a construir {count}: {names}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch.dialog", "text": "não consegui ir buscar as instruções de {name} agora."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "cant_fetch_here.dialog", "text": "aqui no navegador não consigo ir buscar as instruções de {name}. no emkay home ou noutro openvoiceos consigo."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "fetching.dialog", "text": "vou buscar as instruções de {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "finished.dialog", "text": "muito bem – {name} está terminado!"}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "first_page.dialog", "text": "esta é a primeira página."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "found.dialog", "text": "aqui está {name}: {pages} páginas. diz seguinte para virar a página."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "no_instructions.dialog", "text": "não encontrei instruções para {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "no_sources.dialog", "text": "ainda não tenho instruções onde procurar – instala uma fonte, como o plugin lego ou ikea."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "no_such_page.dialog", "text": "essa página não existe – este caderno tem {pages} páginas."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "not_chosen.dialog", "text": "não percebi qual. pergunta-me outra vez quando souberes."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "not_found.dialog", "text": "não encontrei instruções para {thing}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "nothing_building.dialog", "text": "não estás a construir nada agora. diz: ajuda-me a construir, e o que é."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "page.dialog", "text": "página {page} de {pages}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "paused.dialog", "text": "boa ideia, faz uma pausa. continuamos na página {page} de {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "resume.dialog", "text": "continuamos com {name} a partir da página {page}."}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "warning.dialog", "text": "primeiro, um aviso das instruções:"}
+{"lang": "pt-PT", "skill": "ovos-skill-build-buddy", "dialog": "which_one.dialog", "text": "qual é? diz o número."}
 {"lang": "pt-PT", "skill": "ovos-skill-calculator", "dialog": "division_by_zero.dialog", "text": "não consigo dividir por zero"}
 {"lang": "pt-PT", "skill": "ovos-skill-calculator", "dialog": "negative_square_root.dialog", "text": "não consigo tirar assim a raiz quadrada de um número negativo, seriam precisos números imaginários"}
 {"lang": "pt-PT", "skill": "ovos-skill-calculator", "dialog": "numbers_not_understood.dialog", "text": "não percebi esses números"}
@@ -142071,6 +142140,36 @@
 {"lang": "pt-PT", "skill": "ovos-skill-icanhazdadjokes", "dialog": "puns.dialog", "text": "qual é o mosquito que pica palhaços? é o picadeiro."}
 {"lang": "pt-PT", "skill": "ovos-skill-icanhazdadjokes", "dialog": "puns.dialog", "text": "que doce está quase morrendo? bala de coma"}
 {"lang": "pt-PT", "skill": "ovos-skill-icanhazdadjokes", "dialog": "puns.dialog", "text": "qual o personagem que não faz questão de estar certo o tempo todo? erromeu, do erromeu e julieta."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "a_guess.dialog", "text": "é a minha melhor estimativa. posso ser mais exato se me calibrares com um sonómetro."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "calibrate_how.dialog", "text": "põe um sonómetro ao meu lado enquanto a sala soa igual durante meio minuto. depois diz, por exemplo: calibra o medidor de ruído para 55 decibéis."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "calibrated.dialog", "text": "obrigado. agora sei como soam {db} decibéis."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "did_loud.dialog", "text": "houve demasiado barulho {times} vezes, e esteve calmo {percent} por cento do tempo."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "did_loud_once.dialog", "text": "bastante bem. houve demasiado barulho uma vez, e esteve calmo {percent} por cento do tempo."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "did_well.dialog", "text": "muito bem. não houve demasiado barulho uma única vez."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "evening_off.dialog", "text": "já não vigio o barulho à noite."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "evening_on.dialog", "text": "vou vigiar o barulho à noite a partir desta hora: {time}."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "for_minutes.dialog", "text": "faço-o durante {minutes}."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "loud_1.dialog", "text": "cerca de {db} decibéis. aqui está mesmo silencioso."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "loud_2.dialog", "text": "cerca de {db} decibéis. é tão silencioso como uma biblioteca."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "loud_3.dialog", "text": "cerca de {db} decibéis. é como uma conversa normal."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "loud_4.dialog", "text": "cerca de {db} decibéis. é como um café cheio."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "loud_5.dialog", "text": "cerca de {db} decibéis. é tão alto como um aspirador. os ouvidos gostam de descansar disso."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "not_installed.dialog", "text": "neste dispositivo não escuto quanto barulho há na sala."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "not_watched.dialog", "text": "não estive a vigiar o barulho. diz: vigia o barulho."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "not_watching.dialog", "text": "neste momento não estou a vigiar o barulho."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "nothing_heard.dialog", "text": "ainda não escutei tempo suficiente. pergunta-me outra vez daqui a pouco."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "acho que devíamos baixar um pouco a voz."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "está a ficar um pouco barulhento. usamos a voz baixinha?"}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "podemos baixar um pouco o nosso volume?"}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "please.dialog", "text": "aqui é difícil ouvir. um pouco mais baixo, por favor."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "chiu, estamos a trabalhar em silêncio."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "please_silent.dialog", "text": "vamos voltar ao silêncio total."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "start_calm.dialog", "text": "estou a vigiar o barulho. voz baixinha, por favor."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "start_group.dialog", "text": "trabalho de grupo. podemos falar, mas não muito alto."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "start_silent.dialog", "text": "trabalho em silêncio. vamos ver quão silenciosos conseguimos ser."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "stopped.dialog", "text": "já não estou a vigiar o barulho."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "time_up.dialog", "text": "acabou o tempo. muito bem, todos."}
+{"lang": "pt-PT", "skill": "ovos-skill-inside-voice", "dialog": "time_up_quiet.dialog", "text": "acabou o tempo, e não houve demasiado barulho uma única vez. que maravilha!"}
 {"lang": "pt-PT", "skill": "ovos-skill-intercom", "dialog": "code_not_understood.dialog", "text": "desculpa, não percebi esse código"}
 {"lang": "pt-PT", "skill": "ovos-skill-intercom", "dialog": "code_set.dialog", "text": "código do intercomunicador definido"}
 {"lang": "pt-PT", "skill": "ovos-skill-intercom", "dialog": "message_from.dialog", "text": "mensagem de {sender}"}
@@ -142548,6 +142647,35 @@
 {"lang": "pt-PT", "skill": "ovos-skill-naptime", "dialog": "going_to_sleep_short.dialog", "text": "ok."}
 {"lang": "pt-PT", "skill": "ovos-skill-naptime", "dialog": "going_to_sleep_short.dialog", "text": "vou dormir."}
 {"lang": "pt-PT", "skill": "ovos-skill-naptime", "dialog": "i_am_awake.dialog", "text": "estou acordado"}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} chegou a casa."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "arrived.dialog", "text": "{name} está em casa."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "find_what.dialog", "text": "que dispositivo devo procurar?"}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "found.dialog", "text": "sim, vejo {name} em {ip}."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "home_list.dialog", "text": "em casa agora: {names}."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_back.dialog", "text": "a internet voltou."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_provider.dialog", "text": "a internet foi abaixo, mas o router responde. por isso o problema deve estar no teu fornecedor de internet."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_down_router.dialog", "text": "a internet foi abaixo, e também não consigo chegar ao router. vê se o router está ligado, ou experimenta reiniciá-lo."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_provider.dialog", "text": "a internet foi abaixo. o router responde, por isso deve ser o fornecedor."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_lost_router.dialog", "text": "a internet foi abaixo. também não consigo chegar ao router."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_not_checked.dialog", "text": "não estou a vigiar a internet. isso pode ser ligado no painel de controlo."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "a internet está a funcionar."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_ok.dialog", "text": "a internet está bem."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "internet_unknown.dialog", "text": "ainda não sei dizer. pergunta-me outra vez daqui a pouco."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "is_home_no.dialog", "text": "não, {name} não está em casa."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "is_home_unknown.dialog", "text": "ainda não sei. continuo à procura de {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "is_home_yes.dialog", "text": "sim, {name} está em casa."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "left.dialog", "text": "{name} saiu."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "new_device.dialog", "text": "entrou um dispositivo novo na rede: {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "no_scanner.dialog", "text": "daqui não consigo ver a rede. é preciso o plugin do analisador de rede num dispositivo da tua rede, por exemplo o emkay home."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "nobody_followed.dialog", "text": "ainda não sigo ninguém. escolhe no painel de controlo os dispositivos a seguir e dá-lhes um nome."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "nobody_home.dialog", "text": "ninguém que eu siga está em casa."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "not_followed.dialog", "text": "não sigo ninguém chamado {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "not_found.dialog", "text": "não vejo nada que corresponda a {device}. talvez esteja desligado, ou simplesmente não diga o seu nome à rede."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "scan_nothing.dialog", "text": "nada respondeu na rede."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "scan_result.dialog", "text": "encontrei {count} dispositivos, entre eles {examples}."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "estou a analisar a rede, um momento."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "scanning.dialog", "text": "vou dar uma olhadela à rede, um momento."}
+{"lang": "pt-PT", "skill": "ovos-skill-network-scanner", "dialog": "still_looking.dialog", "text": "ainda estou a ver. pergunta-me outra vez daqui a um minuto."}
 {"lang": "pt-PT", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "eu não consegui encontrar esse número, aqui está um aleatório em vez disso"}
 {"lang": "pt-PT", "skill": "ovos-skill-number-facts", "dialog": "no_number_found.dialog", "text": "eu não percebi qual número você quis dizer, então aqui está um fato aleatório"}
 {"lang": "pt-PT", "skill": "ovos-skill-parrot", "dialog": "did_hear.dialog", "text": "sim"}
@@ -142623,6 +142751,67 @@
 {"lang": "pt-PT", "skill": "ovos-skill-pokepedia", "dialog": "very_weak.dialog", "text": "ataque muito fraco"}
 {"lang": "pt-PT", "skill": "ovos-skill-pokepedia", "dialog": "water.dialog", "text": "água"}
 {"lang": "pt-PT", "skill": "ovos-skill-pokepedia", "dialog": "weak.dialog", "text": "ataque fraco"}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "and.dialog", "text": "e"}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "breaks.dialog", "text": "{count} coisas instaladas aqui dependem de {skill}: {skills}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "breaks_nothing.dialog", "text": "nada instalado aqui depende de {skill}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "channel_all.dialog", "text": "todos os {count} pacotes do openvoiceos aqui são do canal {channel}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "channel_mostly.dialog", "text": "estás sobretudo em {channel}: {count} pacotes são desse canal."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "channel_others.dialog", "text": "{count} são {channel}: {packages}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "data_age.dialog", "text": "o que sei sobre o openvoiceos tem {days} dias."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "dont_know_skill.dialog", "text": "não conheço nenhum skill chamado {skill} no atlas."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "found.dialog", "text": "para {topic} encontrei {count}. os melhores são {skills}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "found_none.dialog", "text": "não encontrei nenhum skill para {topic}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "goes_to_fallback.dialog", "text": "nenhum skill tem uma frase como {sentence}, por isso acaba nos skills de recurso – e se nenhum responder, digo que não percebi."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "goes_to_ocp.dialog", "text": "{sentence} vai para o ocp, o leitor do openvoiceos, que pede aos skills de multimédia algo para tocar."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "goes_to_query.dialog", "text": "nenhum skill tem uma frase como {sentence}, por isso é uma pergunta para o common query, que pergunta aos skills que respondem a perguntas."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "goes_to_skill.dialog", "text": "{sentence} iria provavelmente para {skill}, através de {stage} – as suas frases são {percent} por cento parecidas."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "goes_to_stop.dialog", "text": "{sentence} é uma paragem: tudo o que está a falar ou a tocar para."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "in_channels.dialog", "text": "o openvoiceos instala-o em {channels}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "in_no_channel.dialog", "text": "nenhum canal do openvoiceos o instala."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "it_is_a_simulation.dialog", "text": "é a simulação do ovos atlas, a partir das frases de cada skill – o que está instalado aqui pode decidir outra coisa."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "newer_than_all.dialog", "text": "mais recente do que todos os canais"}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "news.dialog", "text": "esta noite houve {count} alterações em {repos} repositórios."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "news_new.dialog", "text": "{count} novos no atlas, como {skills}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "news_released.dialog", "text": "novas versões de {skills}."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "no_network.dialog", "text": "agora não consigo chegar ao atlas e ainda não guardei nada dele."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "no_ovos_packages.dialog", "text": "não encontro aqui nenhum dos pacotes do openvoiceos dos canais."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "nothing_kept_local_only.dialog", "text": "só local está ligado e ainda não guardei nada do atlas – pergunta outra vez quando a rede puder ser usada."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "nothing_new.dialog", "text": "esta noite nada mudou no openvoiceos."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "old_names.dialog", "text": "ainda usa {count} nomes de mensagens antigos que vão desaparecer."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "older_than_all.dialog", "text": "mais antigo do que todos os canais"}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "pypi_behind.dialog", "text": "o pypi tem uma versão mais recente do que o seu código diz."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "pypi_missing.dialog", "text": "não está no pypi, por isso não pode ser instalado com pip."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "pypi_ok.dialog", "text": "o seu código está publicado."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "pypi_unknown.dialog", "text": "não sei se está publicado."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "pypi_unreleased.dialog", "text": "tem código novo que ainda não está publicado."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "skill_status.dialog", "text": "{skill} está na versão {version}, com {to_fix} coisas para corrigir."}
+{"lang": "pt-PT", "skill": "ovos-skill-prospector", "dialog": "which_sentence.dialog", "text": "que frase?"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "heading_choices.dialog", "text": "podias fazer"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "heading_ingredients.dialog", "text": "precisas de"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "heading_step.dialog", "text": "passo {number} de {total}"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "how_to_go_on.dialog", "text": "diz próximo passo quando estiveres pronto."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "last_step.dialog", "text": "esse foi o último passo de {title}. bom apetite!"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "need.dialog", "text": "para {title} precisas de: {ingredients}."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "no_recipe.dialog", "text": "não tenho uma receita de {dish}"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "not_cooking.dialog", "text": "neste momento não estamos a seguir uma receita. pede-me uma receita."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "nothing_with.dialog", "text": "não tenho nenhuma receita com {ingredients}."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_danish.dialog", "text": "só tenho a receita de {title} em dinamarquês. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_dutch.dialog", "text": "só tenho a receita de {title} em neerlandês. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_english.dialog", "text": "só tenho a receita de {title} em inglês. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_french.dialog", "text": "só tenho a receita de {title} em francês. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_german.dialog", "text": "só tenho a receita de {title} em alemão. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_italian.dialog", "text": "só tenho a receita de {title} em italiano. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_portuguese.dialog", "text": "só tenho a receita de {title} em português. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "only_spanish.dialog", "text": "só tenho a receita de {title} em espanhol. está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "step.dialog", "text": "passo {number}: {step}"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "step_on_screen.dialog", "text": "o passo {number} de {total} está no ecrã."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "steps.dialog", "text": "é assim que se faz."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "that_was_the_last.dialog", "text": "esse foi o último passo. bom apetite!"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "together_hint.dialog", "text": "ou diz vamos cozinhar juntos."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "unknown_ingredients.dialog", "text": "não conheço {ingredients} como ingredientes."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "where.dialog", "text": "estás no passo {number} de {total} de {title}."}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "which_one.dialog", "text": "qual queres?"}
+{"lang": "pt-PT", "skill": "ovos-skill-recipe-helper", "dialog": "you_can_make.dialog", "text": "com {ingredients} podias fazer"}
 {"lang": "pt-PT", "skill": "ovos-skill-schedule", "dialog": "calendar_trouble.dialog", "text": "algo correu mal com o calendário. tenta outra vez daqui a pouco."}
 {"lang": "pt-PT", "skill": "ovos-skill-schedule", "dialog": "day_schedule.dialog", "text": "{person} {day}: {events}."}
 {"lang": "pt-PT", "skill": "ovos-skill-schedule", "dialog": "done_at.dialog", "text": "{person} acaba {day} às {time}."}
@@ -142775,6 +142964,10 @@
 {"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "already_have_try.dialog", "text": "já tens: {name}. experimenta dizer: {example}"}
 {"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "already_installed.dialog", "text": "{name} já está instalada."}
 {"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "and.dialog", "text": "e"}
+{"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "ask_later.dialog", "text": "não consegui pedir {name} agora. tenta outra vez daqui a pouco."}
+{"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "ask_refused.dialog", "text": "a casa disse que não a {name}."}
+{"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "ask_unfit.dialog", "text": "{name} não é compatível aqui."}
+{"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "asked.dialog", "text": "pedi {name}. alguém com sessão iniciada na página da casa tem de dizer que sim."}
 {"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "badge_installed.dialog", "text": "instalada"}
 {"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "badge_works.dialog", "text": "funciona aqui"}
 {"lang": "pt-PT", "skill": "ovos-skill-store", "dialog": "confirm_install.dialog", "text": "instalo {name}?"}
