@@ -362,8 +362,10 @@ class TestExport:
         export(skills_dir, tmp_path / "out")
 
         rows = _read_jsonl(tmp_path / "out" / "ovos-intents" / "en-US" / "train.jsonl")
+        # the number surface is numtag's: it writes en-US 42 as "forty-two",
+        # where the ovos-number-parser 1.0.0a1 that dev resolves wrote "forty two"
         assert sorted(r["utterance"] for r in rows) == sorted(
-            f"start a timer for {n} minutes" for n in ("3", "three", "15", "fifteen", "42", "forty two"))
+            f"start a timer for {n} minutes" for n in ("3", "three", "15", "fifteen", "42", "forty-two"))
 
     def test_label_uses_the_entry_point_skill_id_not_the_repository(self) -> None:
         assert labels.label("skill-easter-eggs.openvoiceos", "joke.intent") == "skill-easter-eggs.openvoiceos:joke"
