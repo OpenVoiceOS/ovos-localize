@@ -2650,3 +2650,73 @@
 {"lang": "fr-FR", "skill": "simple_NER", "intent": "currency.intent", "template": "{amount} yuan", "slots": ["amount"], "entity_values": {"amount": []}}
 {"lang": "fr-FR", "skill": "simple_NER", "intent": "currency.intent", "template": "{amount} bitcoins", "slots": ["amount"], "entity_values": {"amount": []}}
 {"lang": "fr-FR", "skill": "simple_NER", "intent": "currency.intent", "template": "{amount} bitcoin", "slots": ["amount"], "entity_values": {"amount": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "assist.intent", "template": "dis à home assistant {command}", "slots": ["command"], "entity_values": {"command": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "assist.intent", "template": "dis à home assistant de {command}", "slots": ["command"], "entity_values": {"command": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "assist.intent", "template": "demande à home assistant de {command}", "slots": ["command"], "entity_values": {"command": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "assist.intent", "template": "transmets à home assistant {command}", "slots": ["command"], "entity_values": {"command": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "réduis la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "baisse la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "diminue la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "tamise {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.get.brightness.intent", "template": "quelle est la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.get.brightness.intent", "template": "donne-moi la luminosité actuelle de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.get.brightness.intent", "template": "à combien est réglée la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.get.color.intent", "template": "quelle est la couleur de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.get.color.intent", "template": "donne-moi la couleur actuelle de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.get.color.intent", "template": "de quelle couleur est {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.increase.brightness.intent", "template": "augmente la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.increase.brightness.intent", "template": "monte la luminosité de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.increase.brightness.intent", "template": "augmente l'éclairage de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.set.brightness.intent", "template": "règle la luminosité de {entity} à {brightness} pour cent", "slots": ["entity", "brightness"], "entity_values": {"entity": [], "brightness": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.set.brightness.intent", "template": "mets la luminosité de {entity} à {brightness} pour cent", "slots": ["entity", "brightness"], "entity_values": {"entity": [], "brightness": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.set.brightness.intent", "template": "fixe la luminosité de {entity} à {brightness} pour cent", "slots": ["entity", "brightness"], "entity_values": {"entity": [], "brightness": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "change la couleur de {entity} en {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "mets {entity} en {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "règle la couleur de {entity} sur {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "quel est l'état de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "donne-moi la valeur de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "donne-moi l'état de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "quelle est la valeur de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "quelle est la température de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "quelle est la teinte de {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est allumé", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est allumée", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est éteint", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est éteinte", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est ouvert", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est ouverte", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est fermé", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est fermée", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est connecté", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est connectée", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est déconnecté", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est déconnectée", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est en mouvement", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est occupé", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est occupée", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est en charge", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est disponible", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est sécurisé", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} n'est pas sécurisé", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est chaud", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est chaude", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est froid", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} est froide", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} a détecté de l'humidité", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} a détecté du gaz", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} a détecté un problème", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} a détecté des vibrations", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "est-ce que {entity} a détecté du bruit", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "arrête l'appareil {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "mets {entity} à l'arrêt", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "peux-tu arrêter l'appareil {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "je veux arrêter l'appareil {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "éteins {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "peux-tu éteindre {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "je veux éteindre {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "j'aimerais éteindre {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "allume {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "mets en marche {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "peux-tu allumer {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "je veux allumer {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "fr-FR", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "j'aimerais allumer {entity}", "slots": ["entity"], "entity_values": {"entity": []}}

@@ -6177,3 +6177,47 @@
 {"lang": "en-US", "skill": "simple_NER", "intent": "currency.intent", "template": "{amount} yuan", "slots": ["amount"], "entity_values": {"amount": []}}
 {"lang": "en-US", "skill": "simple_NER", "intent": "currency.intent", "template": "{amount} bitcoin", "slots": ["amount"], "entity_values": {"amount": []}}
 {"lang": "en-US", "skill": "simple_NER", "intent": "currency.intent", "template": "{amount} btc", "slots": ["amount"], "entity_values": {"amount": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "assist.intent", "template": "tell home assistant to {command}", "slots": ["command"], "entity_values": {"command": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "assist.intent", "template": "tell home assistant {command}", "slots": ["command"], "entity_values": {"command": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "decrease the brightness of (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "make (the|my|) {entity} dimmer", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "dim (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "dim down the {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.decrease.brightness.intent", "template": "dim the brightness of (the|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.get.brightness.intent", "template": "(get|query) the current brightness of (the|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.get.brightness.intent", "template": "what is the brightness of (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.get.brightness.intent", "template": "what's the current brightness of my {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.get.color.intent", "template": "(get|query) the current color of (the|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.get.color.intent", "template": "what is the color of (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.get.color.intent", "template": "what's the current color of my {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.increase.brightness.intent", "template": "increase the brightness of (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.increase.brightness.intent", "template": "make (the|my|) {entity} brighter", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.increase.brightness.intent", "template": "bump up the brightness of (the|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.brightness.intent", "template": "set the brightness of (the|my|) {entity} to {brightness} percent", "slots": ["entity", "brightness"], "entity_values": {"entity": [], "brightness": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.brightness.intent", "template": "(set|change) the brightness of (the|) {entity} to {brightness}", "slots": ["entity", "brightness"], "entity_values": {"entity": [], "brightness": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.brightness.intent", "template": "set (the|my|) {entity} brightness to {brightness} (percent|)", "slots": ["entity", "brightness"], "entity_values": {"entity": [], "brightness": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "(adjust|change|make) the {entity} color {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "change (the|my|) {entity} color to {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "(adjust|change) the light {entity} to {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "lights.set.color.intent", "template": "make my {entity} turn {color}", "slots": ["entity", "color"], "entity_values": {"entity": [], "color": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "what is the (temperature|value|state|status) of (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "(give me|tell me|get) the (temperature|state|status) of (the|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "what's the (temperature|status) of the {entity} please", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "is (the|my|) {entity} (on|off|high|low|cold|warm|hot|connected|disconnected|open|closed|dark|in motion|occupied|plugged in|secure|unsecure|charging|available)", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "sensor.intent", "template": "has (the|my|) {entity} detected (moisture|energy|a problem|vibration|gas|sound)", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "stop (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "can you stop (the|) {entity} please", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "I'd like to stop the {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "stop.entity.intent", "template": "I would like the {entity} stopped", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "turn off (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "turn (the|my|) {entity} off", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "(can|would) you turn off the {entity} please", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "(can|would) you turn the {entity} off please", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "I'd like to turn off (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.off.intent", "template": "I would like the {entity} off", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "turn on (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "turn (the|my|) {entity} on", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "(can|would) you turn on the {entity} please", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "(can|would) you turn the {entity} on please", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "I'd like to turn on (the|my|) {entity}", "slots": ["entity"], "entity_values": {"entity": []}}
+{"lang": "en-US", "skill": "skill-homeassistant", "intent": "turn.on.intent", "template": "I would like the {entity} on", "slots": ["entity"], "entity_values": {"entity": []}}
