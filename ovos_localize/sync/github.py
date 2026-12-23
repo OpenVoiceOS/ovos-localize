@@ -222,6 +222,11 @@ def scan_locale_directory(
     return files, bad_codes
 
 
+# Folders whose locale/ belongs to an example, a test or documentation, not
+# to the repository's own skill or plugin.
+_NON_SOURCE_DIRS = frozenset({"example", "examples", "test", "tests", "docs"})
+
+
 class RepoScanner:
     """Scans an OVOS skill repository for locale files and code context.
 
@@ -374,7 +379,10 @@ class RepoScanner:
         """Find the locale directory in a repository.
 
         Searches for ``locale/`` or ``res/`` directories containing language
-        subdirectories.
+        subdirectories. One under an examples, test or docs folder is used
+        only when the repository has no other: a library that ships an
+        example skill with its own ``locale/`` would otherwise have either
+        one picked, depending on the order the filesystem lists them in.
 
         Args:
             repo_path: Path to the repository root.
@@ -382,8 +390,13 @@ class RepoScanner:
         Returns:
             Path to locale/ or res/ directory, or None.
         """
+        def _non_source(path: Path) -> bool:
+            parents = path.relative_to(repo_path).parts[:-1]
+            return any(part.lower() in _NON_SOURCE_DIRS for part in parents)
+
         for dir_name in ("locale", "res"):
-            candidates = list(repo_path.glob(f"**/{dir_name}"))
+            # sorted() is stable, so within each group the order is as before.
+            candidates = sorted(repo_path.glob(f"**/{dir_name}"), key=_non_source)
             for candidate in candidates:
                 if candidate.is_dir():
                     for child in candidate.iterdir():
