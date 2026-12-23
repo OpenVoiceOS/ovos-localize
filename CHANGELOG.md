@@ -1,8 +1,25 @@
 # Changelog
 
+## [0.1.0a45](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a45) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a44...0.1.0a45)
+
+**Merged pull requests:**
+
+- fix\(locale\): use linguatag in place of langcodes, and read a bare tag as its default region [\#731](https://github.com/OpenVoiceOS/ovos-localize/pull/731) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- feat\(i18n\): enable br-FR \(Breton\) [\#658](https://github.com/OpenVoiceOS/ovos-localize/pull/658) ([github-actions[bot]](https://github.com/apps/github-actions))
+
+## [0.1.0a44](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a44) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a43...0.1.0a44)
+
 ## [0.1.0a43](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a43) (2026-12-23)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a41...0.1.0a43)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a42...0.1.0a43)
+
+## [0.1.0a42](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a42) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a41...0.1.0a42)
 
 **Merged pull requests:**
 
@@ -283,8 +300,6 @@
 - feat: add andlo/ovos-skill-horoscope-readings to skills.txt [\#244](https://github.com/OpenVoiceOS/ovos-localize/pull/244) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-365tomorrows-stories to skills.txt [\#242](https://github.com/OpenVoiceOS/ovos-localize/pull/242) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-arxiv-papers to skills.txt [\#240](https://github.com/OpenVoiceOS/ovos-localize/pull/240) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add andlo/ovos-skill-ovosblog to skills.txt [\#238](https://github.com/OpenVoiceOS/ovos-localize/pull/238) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add andlo/ovos-skill-andersen-tales to skills.txt [\#236](https://github.com/OpenVoiceOS/ovos-localize/pull/236) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.1.0a6](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a6) (2026-08-26)
 
