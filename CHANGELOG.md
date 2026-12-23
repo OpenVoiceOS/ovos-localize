@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.0a39](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a39) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a38...0.1.0a39)
+
+**Merged pull requests:**
+
+- ci: publish the alpha when a fork pull request is merged [\#740](https://github.com/OpenVoiceOS/ovos-localize/pull/740) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- feat\(skills\): track 30 more emkay-voice skills and plugins, prefer a repo's own locale/ [\#737](https://github.com/OpenVoiceOS/ovos-localize/pull/737) ([andlo](https://github.com/andlo))
+- fix: drop archived ovos-skill-news and missing ovos-machine-translations from skills.txt [\#736](https://github.com/OpenVoiceOS/ovos-localize/pull/736) ([andlo](https://github.com/andlo))
+- feat: track every org the app is installed on, and add emkay-voice [\#734](https://github.com/OpenVoiceOS/ovos-localize/pull/734) ([andlo](https://github.com/andlo))
+
 ## [0.1.0a38](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a38) (2026-12-05)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a37...0.1.0a38)
@@ -254,7 +265,6 @@
 - feat: add andlo/ovos-skill-andersen-tales to skills.txt [\#236](https://github.com/OpenVoiceOS/ovos-localize/pull/236) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-grimm-tales to skills.txt [\#234](https://github.com/OpenVoiceOS/ovos-localize/pull/234) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-fairytales to skills.txt [\#230](https://github.com/OpenVoiceOS/ovos-localize/pull/230) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat\(seo\): landing metadata, per-route titles, robots + sitemap [\#216](https://github.com/OpenVoiceOS/ovos-localize/pull/216) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.1.0a6](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a6) (2026-08-26)
 
@@ -267,7 +277,6 @@
 **Merged pull requests:**
 
 - fix: rename locale directories recursively [\#431](https://github.com/OpenVoiceOS/ovos-localize/pull/431) ([JarbasAl](https://github.com/JarbasAl))
-- feat\(i18n\): right-to-left \(RTL\) language support in the editor [\#214](https://github.com/OpenVoiceOS/ovos-localize/pull/214) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.1.0a4](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a4) (2026-08-26)
 
@@ -280,7 +289,6 @@
 **Merged pull requests:**
 
 - test\(e2e\): Playwright SPA smoke-test harness \(B3.0\) [\#220](https://github.com/OpenVoiceOS/ovos-localize/pull/220) ([JarbasAl](https://github.com/JarbasAl))
-- chore\(lint\): ruff config + mechanical autofixes [\#217](https://github.com/OpenVoiceOS/ovos-localize/pull/217) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.1.0a2](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a2) (2026-08-26)
 
@@ -295,7 +303,6 @@
 - feat: add andlo/ovos-common-reading-pipeline-plugin to skills.txt [\#232](https://github.com/OpenVoiceOS/ovos-localize/pull/232) ([github-actions[bot]](https://github.com/apps/github-actions))
 - test\(validation\): property-based tests for template expansion \(B4.1\) [\#219](https://github.com/OpenVoiceOS/ovos-localize/pull/219) ([JarbasAl](https://github.com/JarbasAl))
 - chore\(ci\): PyPI release workflows \(alpha/stable via gh-automations\) [\#218](https://github.com/OpenVoiceOS/ovos-localize/pull/218) ([JarbasAl](https://github.com/JarbasAl))
-- feat\(a11y\): accessibility baseline — skip link, landmarks, route-change focus [\#215](https://github.com/OpenVoiceOS/ovos-localize/pull/215) ([JarbasAl](https://github.com/JarbasAl))
 
 
 
