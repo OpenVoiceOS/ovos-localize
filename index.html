@@ -480,21 +480,6 @@
       return langs.find(l => l === 'en-US') || langs.find(l => l.split('-')[0].toLowerCase() === 'en');
     }
 
-    // The language a skill is translated from: the one with the most files,
-    // en-US on a tie. Same rule as _detect_source_lang in
-    // scripts/generate_data.py, which the coverage numbers use.
-    function skillSourceLang(skill) {
-      const counts = {};
-      for (const fd of Object.values(skill.files)) {
-        for (const l of Object.keys(fd.langs || {})) counts[l] = (counts[l] || 0) + 1;
-      }
-      let best = null;
-      for (const [l, n] of Object.entries(counts)) {
-        if (best === null || n > counts[best] || (n === counts[best] && l === 'en-US')) best = l;
-      }
-      return best || 'en-US';
-    }
-
     async function fetchSkill(skillId) {
       const skill = await fetchJSON(`data/skills/${skillId}.json`);
       if (skill.chunks && skill.chunks.length > 0) {
@@ -771,6 +756,13 @@
         .replace(/(self\.(speak_dialog|get_response|ask_yesno))/g, '<span style="color:#fbbf24;font-weight:600">$1</span>')
         .replace(/(@intent_handler)/g, '<span style="color:#c084fc;font-weight:600">$1</span>')
         .replace(/(def\s+\w+)/g, '<span style="color:#7dd3fc">$1</span>');
+    }
+    // The source panel labels list entries "key[n]: value"; a pasted label is not part of the value.
+    function stripListLabel(key, line) {
+      const prefix = key + '[';
+      if (!line.startsWith(prefix)) return line;
+      const m = line.slice(prefix.length).match(/^\d+\]:\s*/);
+      return m ? line.slice(prefix.length + m[0].length) : line;
     }
     function escapeHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
     function filePathFromEditUrl(u) { const m = u.match(/\/edit\/[^/]+\/(.+)$/); return m ? m[1] : ''; }
@@ -2313,7 +2305,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                   <span class="slot text-base">{${escapeHtml(entity.name)}}</span>
                   <span class="badge badge-red">no .entity file</span>
                 </div>
-                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/en-US">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a></div>
+                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/${englishLang(Object.keys(entity.langs)) || 'en-US'}">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a></div>
               </div>
               <div class="text-xs text-ovos-muted">
                 Used in: ${entity.used_in_intents.map(i => `<span class="mono">${escapeHtml(i)}</span>`).join(', ')}
@@ -2339,7 +2331,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                   <span class="slot text-base">{${escapeHtml(entity.name)}}</span>
                   <span class="badge badge-green">.entity</span>
                 </div>
-                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/en-US">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a>
+                <div class="text-xs text-ovos-muted">from <a href="#/skill/${entity.skill}/${englishLang(Object.keys(entity.langs)) || 'en-US'}">${entity.skill.replace('ovos-skill-','').replace('ovos-','')}</a>
                   ${entity.used_in_intents.length ? ` &middot; used in: ${entity.used_in_intents.map(i => `<span class="mono">${escapeHtml(i)}</span>`).join(', ')}` : ''}
                 </div>
               </div>
@@ -2369,6 +2361,17 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
     // =========================================================================
     // SKILL DETAIL
     // =========================================================================
+    // Mirrors _pick_source_lang in scripts/generate_data.py, for data built
+    // before the skill files carried source_lang.
+    function pickSourceLang(skill) {
+      const counts = {};
+      for (const fd of Object.values(skill.files)) {
+        for (const l of Object.keys(fd.langs)) counts[l] = (counts[l] || 0) + 1;
+      }
+      const byCount = Object.keys(counts).sort().sort((a, b) => counts[b] - counts[a]);
+      return englishLang(byCount) || byCount[0] || 'en-US';
+    }
+
     async function renderSkillDetail(el, skillId, activeLang) {
       const skill = await fetchSkill(skillId);
       const allSkillLangs = skill.languages;
@@ -2376,16 +2379,19 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       const tabLangs = userLangs.length > 0 ? allSkillLangs.filter(l => userLangs.includes(l)) : allSkillLangs;
       if (!tabLangs.includes(activeLang) && allSkillLangs.includes(activeLang)) tabLangs.push(activeLang);
 
-      const sourceLang = skillSourceLang(skill);
-      const sourceFileCount = Object.values(skill.files).filter(fd => fd.langs[sourceLang]).length;
+      // A file the source language does not ship has nothing to translate
+      // from: it counts for no language and is never offered as missing.
+      const srcLang = skill.source_lang || pickSourceLang(skill);
+      const sourceFiles = Object.values(skill.files).filter(fd => fd.langs[srcLang]);
+      const enFileCount = sourceFiles.length;
 
       // Stats for active language
-      const translated = Object.values(skill.files).filter(fd => fd.langs[activeLang]).length;
-      const missing = sourceFileCount - translated;
-      const pct = sourceFileCount ? (translated / sourceFileCount * 100) : 0;
-      const totalErrors = Object.values(skill.files).reduce((s, fd) =>
+      const translated = sourceFiles.filter(fd => fd.langs[activeLang]).length;
+      const missing = enFileCount - translated;
+      const pct = enFileCount ? (translated / enFileCount * 100) : 0;
+      const totalErrors = sourceFiles.reduce((s, fd) =>
         s + (fd.langs[activeLang]?.validation?.filter(v => v.severity === 'error').length || 0), 0);
-      const totalWarnings = Object.values(skill.files).reduce((s, fd) =>
+      const totalWarnings = sourceFiles.reduce((s, fd) =>
         s + (fd.langs[activeLang]?.validation?.filter(v => v.severity === 'warning').length || 0), 0);
 
       el.innerHTML = `
@@ -2410,7 +2416,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
           <!-- Language tabs -->
           <div class="flex flex-wrap gap-1 mb-6 border-b border-ovos-card pb-3">
             ${tabLangs.map(l => {
-              const lPct = sourceFileCount ? (Object.values(skill.files).filter(fd => fd.langs[l]).length / sourceFileCount * 100) : 0;
+              const lPct = enFileCount ? (sourceFiles.filter(fd => fd.langs[l]).length / enFileCount * 100) : 0;
               const isActive = l === activeLang;
               return `<a href="#/skill/${skillId}/${l}" class="px-3 py-1.5 rounded-lg text-sm hover:no-underline ${isActive ? 'bg-ovos-accent text-white font-bold' : 'bg-ovos-card text-ovos-muted hover:bg-ovos-hover'}">${l} <span class="text-xs opacity-70">${lPct.toFixed(0)}%</span></a>`;
             }).join('')}
@@ -2420,7 +2426,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
           <!-- Coverage summary for this language -->
           <div class="grid grid-cols-4 gap-3 mb-6">
             <div class="p-3 bg-ovos-card rounded-xl text-center">
-              <div class="text-lg font-bold">${translated}/${sourceFileCount}</div>
+              <div class="text-lg font-bold">${translated}/${enFileCount}</div>
               <div class="text-xs text-ovos-muted">files translated</div>
             </div>
             <div class="p-3 bg-ovos-card rounded-xl text-center">
@@ -2439,19 +2445,20 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
 
           <!-- File list for this language -->
           <div class="space-y-2">
-            ${Object.entries(skill.files).map(([fileKey, fileData]) => {
+            ${Object.entries(skill.files).filter(([, fileData]) => fileData.langs[srcLang] || fileData.langs[activeLang] || activeLang === srcLang).map(([fileKey, fileData]) => {
               const ld = fileData.langs[activeLang];
-              const sourceLd = fileData.langs[sourceLang];
+              const enLd = fileData.langs[srcLang];
               const exists = !!ld;
               const errs = ld?.validation?.filter(v => v.severity === 'error').length || 0;
               const warns = ld?.validation?.filter(v => v.severity === 'warning').length || 0;
               const lineCount = ld?.line_count || 0;
-              const sourceLineCount = sourceLd?.line_count || 0;
+              const enLineCount = enLd?.line_count || 0;
               const typeHelp = FILE_TYPE_HELP[fileData.type] || '';
 
               // Status badge
               let statusBadge;
-              if (!exists) statusBadge = '<span class="badge badge-red">missing — click to add</span>';
+              if (!enLd) statusBadge = `<span class="badge badge-gray">not in ${srcLang}</span>`;
+              else if (!exists) statusBadge = '<span class="badge badge-red">missing — click to add</span>';
               else if (errs > 0) statusBadge = `<span class="badge badge-red">${errs} error${errs>1?'s':''}</span>`;
               else if (warns > 0) statusBadge = `<span class="badge badge-amber">${warns} warning${warns>1?'s':''}</span>`;
               else statusBadge = '<span class="badge badge-green">ok</span>';
@@ -2481,7 +2488,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                   </div>
                   <div class="text-right flex-shrink-0 text-xs text-ovos-muted">
                     ${exists ? `${lineCount} lines` : ''}
-                    ${sourceLineCount ? `<br><span class="text-ovos-muted">${sourceLang}: ${sourceLineCount}</span>` : ''}
+                    ${enLineCount ? `<br><span class="text-ovos-muted">${srcLang}: ${enLineCount}</span>` : ''}
                   </div>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#737373" stroke-width="2" class="flex-shrink-0"><path d="m9 18 6-6-6-6"/></svg>
                 </div>
@@ -2544,14 +2551,31 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         : isCreateMode
           ? `Create a new ${fileKey} file. Add example values, one per line.`
           : (FILE_TYPE_HELP[fileData.type] || 'Translate this file to your language.');
-      const isJsonFile = !isCreateMode && (fileData.type === 'skill.json' || fileData.type === 'settingsmeta' || fileData.type === 'resource_json');
+      // T-4500: the file's own data decides this, not a list of type names.
+      // A .json resource is indexed under whatever type the generator gives
+      // it, and word_connectors.json is typed `word_connectors`, after its
+      // own name. It missed this list, so the translator got a free-line box
+      // for a flat JSON object and typed one value per line — that payload is
+      // ovos-workshop#659, two bare lines over a file whose keys are `and`
+      // and `or`. Every JSON-backed file in the index carries the two marks
+      // that matter, and no line-based file carries either: its file_path
+      // ends with .json, and every entry carries the key it fills. The names
+      // stay as a fallback for a file with no lang data to read.
+      const JSON_FILE_TYPES = ['skill.json', 'settingsmeta', 'resource_json'];
+      const looksLikeJsonResource = (fd) => Object.values(fd.langs || {}).some(ld =>
+        (ld.file_path || '').endsWith('.json')
+        || ((ld.entries || []).length > 0 && (ld.entries || []).every(e => e.key != null)));
+      const isJsonFile = !isCreateMode
+        && (JSON_FILE_TYPES.includes(fileData.type) || looksLikeJsonResource(fileData));
       const hasExpansion = isCreateMode ? false : ['intent', 'voc', 'dialog'].includes(fileData.type);
       const isHumanFirstLang = isHumanFirst(lang);
 
       // Source language
       const availableSrcLangs = isCreateMode ? [] : Object.keys(fileData.langs).filter(l => l !== lang);
       const storedSrc = localStorage.getItem('ovos_src_lang');
+      const skillSrc = skill.source_lang || pickSourceLang(skill);
       const defaultSrc = (storedSrc && availableSrcLangs.includes(storedSrc)) ? storedSrc
+        : availableSrcLangs.includes(skillSrc) ? skillSrc
         : englishLang(availableSrcLangs) || availableSrcLangs[0] || lang;
       const srcLang = defaultSrc;
       const srcData = isCreateMode ? null : fileData?.langs?.[srcLang];
@@ -2774,7 +2798,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                       }
                       if (isList) {
                         // List field: textarea
-                        const tgtText = tgtItems.length ? tgtItems.map(e=>e.text).join('\n') : '';
+                        const tgtText = tgtItems.length ? tgtItems.map(e=>stripListLabel(key, e.text)).join('\n') : '';
                         const srcText = srcItems.map(e=>e.text).join('\n');
                         return '<div class="p-2 bg-ovos-bg rounded-lg"><label for="' + fieldId + '" class="text-xs font-bold text-ovos-accent">' + escapeHtml(key) + ' <span class="text-ovos-muted font-normal">(one per line)</span></label><div class="text-xs text-ovos-muted mt-0.5 mb-1">English: ' + escapeHtml(srcText.substring(0,80)) + (srcText.length > 80 ? '...' : '') + '</div><textarea dir="' + fieldDir + '" class="json-field w-full bg-ovos-input text-ovos-text p-2 rounded border border-ovos-card text-sm mono resize-none" rows="' + Math.max(3, srcItems.length) + '" id="' + fieldId + '" data-key="' + escapeHtml(key) + '" data-list="1" spellcheck="true">' + escapeHtml(tgtText) + '</textarea></div>';
                       } else {
@@ -2876,7 +2900,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
             const key = field.dataset.key;
             if (!key) return;
             if (field.dataset.list) {
-              obj[key] = field.value.split('\n').filter(l => l.trim());
+              obj[key] = field.value.split('\n').filter(l => l.trim()).map(l => stripListLabel(key, l));
             } else {
               obj[key] = field.value;
             }
@@ -3003,7 +3027,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         const key = field.dataset.key;
         if (!key) return;
         if (field.dataset.list) {
-          obj[key] = field.value.split('\n').filter(l => l.trim());
+          obj[key] = field.value.split('\n').filter(l => l.trim()).map(l => stripListLabel(key, l));
         } else {
           obj[key] = field.value;
         }

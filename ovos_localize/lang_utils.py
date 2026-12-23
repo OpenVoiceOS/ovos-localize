@@ -1,4 +1,4 @@
-"""Language code normalization using the ``langcodes`` library.
+"""Language code normalization using the ``linguatag`` library.
 
 Normalizes inconsistent casing and merges equivalent tags using BCP-47
 tag distance. Provides display names for the SPA frontend.
@@ -6,7 +6,7 @@ tag distance. Provides display names for the SPA frontend.
 
 from collections.abc import Iterable
 
-import langcodes
+from linguatag import autonym, language_name, standardize_lang
 from ovos_spec_tools.language import lang_distance, with_default_region
 
 # Bare locale directory names that the platform tracks under a region. Each
@@ -39,7 +39,7 @@ def normalize_lang_code(code: str) -> str:
 
     Uses an explicit mapping for common OVOS aliases, then expands a bare
     code in ``REGIONED_BARE_CODES`` to its default region, then falls back
-    to ``langcodes`` for BCP-47 standardization.
+    to ``linguatag`` for BCP-47 standardization.
 
     Args:
         code: Raw language code from a locale directory name.
@@ -62,11 +62,7 @@ def normalize_lang_code(code: str) -> str:
     if code.lower() in REGIONED_BARE_CODES:
         return with_default_region(code.lower())
 
-    try:
-        tag = langcodes.Language.get(code)
-        return tag.to_tag()
-    except langcodes.tag_parser.LanguageTagError:
-        return code.lower()
+    return standardize_lang(code)
 
 
 def merge_equivalent_langs(
@@ -171,10 +167,7 @@ def lang_display_name(code: str) -> str:
     Returns:
         Display name string, e.g. ``"German (Germany)"`` for ``de-DE``.
     """
-    try:
-        return langcodes.Language.get(code).display_name()
-    except langcodes.tag_parser.LanguageTagError:
-        return code
+    return language_name(code) or code
 
 
 def lang_display_name_native(code: str) -> str:
@@ -184,20 +177,22 @@ def lang_display_name_native(code: str) -> str:
         code: BCP-47 language tag.
 
     Returns:
-        Native name string, e.g. ``"Deutsch"`` for ``de-DE``.
+        The native name with the rest of the tag, e.g. ``"Deutsch (DE)"`` for
+        ``de-DE``, so that ``pt-PT`` and ``pt-BR`` do not read the same. The
+        English name when no native name is known.
     """
-    try:
-        lang = langcodes.Language.get(code)
-        return lang.display_name(language=lang)
-    except (langcodes.tag_parser.LanguageTagError, Exception):
-        return code
+    name = autonym(code)
+    if name is None:
+        return lang_display_name(code)
+    subtags = code.partition("-")[2]
+    return f"{name} ({subtags})" if subtags else name
 
 
 def canonical_lang_spelling(tag: str) -> str:
     """Return a language tag in its canonical BCP-47 spelling.
 
     Casing only: no alias is expanded, so ``pt`` stays ``pt`` rather than
-    becoming ``pt-BR``. A script subtag is written in title case
+    becoming ``pt-PT``. A script subtag is written in title case
     (``zh-HANT`` becomes ``zh-Hant``), a region in upper case (``kab-dz``
     becomes ``kab-DZ``), and a variant stays lower case
     (``ca-ES-VALENCIA`` becomes ``ca-ES-valencia``).
@@ -206,12 +201,10 @@ def canonical_lang_spelling(tag: str) -> str:
         tag: A language tag or locale directory name.
 
     Returns:
-        The canonical spelling, or the input when it cannot be parsed.
+        The canonical spelling, or the input in lower case when it cannot be
+        parsed.
     """
-    try:
-        return langcodes.Language.get(tag.strip()).to_tag()
-    except (langcodes.tag_parser.LanguageTagError, LookupError, ValueError):
-        return tag.strip()
+    return standardize_lang(tag.strip())
 
 
 def english_source_lang(langs: Iterable[str]) -> str | None:

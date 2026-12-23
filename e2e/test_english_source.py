@@ -48,6 +48,9 @@ FILES = {
         "ast": _lang("chronologia/locale/ast/season_autumn.voc", ["seronda"]),
         "en-GB": _lang("chronologia/locale/en/season_autumn.voc", ["autumn", "fall"]),
     }),
+    # Leftovers of files that English no longer has: de-DE has more files than en-GB.
+    "old_a.voc": _file({"de-DE": _lang("chronologia/locale/de/old_a.voc", ["alt"])}),
+    "old_b.voc": _file({"de-DE": _lang("chronologia/locale/de/old_b.voc", ["alt"])}),
 }
 
 MANIFEST = {
@@ -86,7 +89,7 @@ def test_editor_reads_against_english_in_any_region(chronologia_page, base_url):
 def test_skill_page_counts_against_the_source_language(chronologia_page, base_url):
     # Independent of the page: count the fixture's files by hand.
     source_files = sum("en-GB" in f["langs"] for f in FILES.values())
-    translated = sum("de-DE" in f["langs"] for f in FILES.values())
+    translated = sum("de-DE" in f["langs"] and "en-GB" in f["langs"] for f in FILES.values())
     assert (source_files, translated) == (3, 2)
 
     chronologia_page.goto(f"{base_url}/#/skill/{SKILL}/de-DE")

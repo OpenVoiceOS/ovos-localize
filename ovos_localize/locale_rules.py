@@ -10,7 +10,7 @@ So the rule lives here, in Python, and the page reads the answer. This
 module turns the project's language list into a table, one entry per tag:
 
 ``canonical``
-    The spelling of the tag, from ``langcodes``. ``zh-HANT`` is written
+    The spelling of the tag, from ``linguatag``. ``zh-HANT`` is written
     ``zh-Hant``, ``kab-dz`` is written ``kab-DZ``, and a variant subtag
     stays lower case: ``ca-ES-valencia``.
 ``primary``

@@ -58,7 +58,7 @@ class TestNormalizeLangCode:
     def test_invalid_code(self) -> None:
         """Invalid codes returned lowercased."""
         result = normalize_lang_code("zzz-QQQ")
-        # langcodes may normalize or pass through
+        # linguatag may normalize or pass through
         assert isinstance(result, str)
 
     def test_explicit_mapping(self) -> None:
@@ -150,6 +150,16 @@ class TestLangDisplayName:
         name = lang_display_name_native("de-DE")
         assert "Deutsch" in name
 
+    def test_native_names_of_two_regions_differ(self) -> None:
+        """Pages show the native name alone, so it must tell pt-PT from pt-BR."""
+        names = [lang_display_name_native(c) for c in ("pt-PT", "pt-BR", "en-GB", "en-US")]
+        assert len(set(names)) == 4
+        assert "português" in names[1] and "BR" in names[1]
+
+    def test_native_name_falls_back_to_the_english_name(self) -> None:
+        """Not to the bare code: Mirandese is enabled and has no native name on record."""
+        assert lang_display_name_native("mwl") == "Mirandese"
+
     def test_unknown_code(self) -> None:
         """Unknown code returns the code itself."""
         name = lang_display_name("zzz")
@@ -214,15 +224,18 @@ class TestCanonicalCodeWins:
         merged = merge_equivalent_langs(["en", "en-US"])
         assert merged["en"] == "en"
 
-    def test_mirandese_region_is_not_equivalent(self) -> None:
-        """``mwl`` and ``mwl-PT`` are distance 4, so they never merge -- the
-        enabled-code preference must not force unrelated tags together."""
+    def test_mirandese_region_merges_into_the_enabled_bare_code(self) -> None:
+        """Mirandese is the language of Miranda do Douro, so ``mwl`` means ``mwl-PT``."""
         merged = merge_equivalent_langs(["mwl", "mwl-PT"], canonical_codes=["mwl"])
-        assert merged["mwl"] == "mwl"
-        assert merged["mwl-PT"] == "mwl-PT"
+        assert merged == {"mwl": "mwl", "mwl-PT": "mwl"}
+
+    def test_an_enabled_bare_code_does_not_take_another_region(self) -> None:
+        """The enabled-code preference must not force unrelated tags together."""
+        merged = merge_equivalent_langs(["pt", "pt-BR"], canonical_codes=["pt"])
+        assert merged == {"pt": "pt", "pt-BR": "pt-BR"}
     def test_kabyle_display_name(self) -> None:
-        """langcodes resolves kab without an explicit override — verify the
-        installed langcodes/language_data actually has Kabyle coverage
+        """linguatag resolves kab without an explicit override — verify the
+        installed linguatag actually has Kabyle coverage
         rather than trusting it blindly."""
         name = lang_display_name("kab")
         assert name != "kab"

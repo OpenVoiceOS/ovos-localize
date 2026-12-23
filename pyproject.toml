@@ -20,9 +20,8 @@ classifiers = [
     "Topic :: Software Development :: Localization",
 ]
 dependencies = [
-    "langcodes>=3.3",
-    "language_data>=1.1",
-    "ovos-spec-tools>=1.17.0a1",
+    "linguatag>=7.7.0a1",
+    "ovos-spec-tools>=1.19.1a1",
     "PyYAML",
 ]
 
@@ -41,7 +40,8 @@ server = [
     "itsdangerous>=2.1",
 ]
 corpus = [
-    "ovos-number-parser>=0.20.0a1",
+    "numtag>=4.27.0a1",
+    "chronologia>=0.62.19a1",
     "ovos-date-parser>=0.31.0a1",
     "ovos-color-parser>=0.12.1a1",
     "ovos-lang-parser>=0.8.0a1",
@@ -52,7 +52,8 @@ dev = [
     "pytest-cov>=4.0",
     "hypothesis>=6.0",
     "huggingface_hub>=0.30",
-    "ovos-number-parser>=0.20.0a1",
+    "numtag>=4.27.0a1",
+    "chronologia>=0.62.19a1",
     "ovos-date-parser>=0.31.0a1",
     "ovos-color-parser>=0.12.1a1",
     "ovos-lang-parser>=0.8.0a1",

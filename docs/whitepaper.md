@@ -337,7 +337,7 @@ Python AST analysis covers the common patterns in OVOS skills: `@intent_handler`
 
 ## References
 
-- **langcodes** — BCP-47 language code parsing and normalization: https://github.com/rspeer/langcodes
+- **linguatag** — BCP-47 language code parsing, normalization, distance and names: https://github.com/TigreGotico/linguatag
 - **Padatious** — Probabilistic intent parser (`.intent` file format): https://github.com/MycroftAI/padatious
 - **Adapt** — Rule-based intent parser (`.voc` file format): https://github.com/MycroftAI/adapt
 - **GitHub Apps documentation** — https://docs.github.com/en/apps
