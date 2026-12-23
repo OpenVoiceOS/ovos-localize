@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0a41](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a41) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a40...0.1.0a41)
+
+**Merged pull requests:**
+
+- fix: keep en-US as the source and stop offering leftover translations [\#721](https://github.com/OpenVoiceOS/ovos-localize/pull/721) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a40](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a40) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a39...0.1.0a40)
@@ -293,10 +301,6 @@
 ## [0.1.0a3](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a3) (2026-08-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a2...0.1.0a3)
-
-**Merged pull requests:**
-
-- test\(e2e\): Playwright SPA smoke-test harness \(B3.0\) [\#220](https://github.com/OpenVoiceOS/ovos-localize/pull/220) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.1.0a2](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a2) (2026-08-26)
 
