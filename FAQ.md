@@ -69,27 +69,28 @@ Three ways: (1) daily cron at 02:00 UTC, (2) on push to `dev` when `skills.txt`/
 ### How do I add a new skill to the tracked list?
 Click the "Submit a skill" button in the UI. Enter the GitHub repository URL. This opens a GitHub issue with a machine-readable `ADD_SKILL_META` block. The `add_skill` workflow parses the URL, appends it to `skills.txt`, and opens a PR. The UI checks for duplicate submissions before allowing a new one.
 
-### What are the requirements for my skill to be tracked?
+### Which orgs can skills be added from?
 
-The skill's GitHub repository must be in an org where the
-[OVOS Localize GitHub App](https://github.com/apps/ovos-localize) is
-installed. The App is what delivers a translation: submitting one ends with
-a request for an installation token scoped to the target repository; where
-the App is not installed, GitHub returns 404 and no pull request can be
-opened. A repository outside an app-installed org would collect translations
-that strand in issues, which is worse than refusing it.
+Those listed in [config/app_orgs.txt](config/app_orgs.txt). The OVOS Localize
+GitHub App is what actually delivers a translation: submitting one ends with a
+request for an installation token scoped to the target repository, and where
+the app is not installed GitHub answers 404 and no pull request can be opened.
+A repository outside those orgs would collect translations that strand in
+issues, which is worse than refusing it.
 
-Orgs where the App is installed: **OpenVoiceOS**, **TigreGotico**,
-**JarbasHiveMind**, **OscillateLabsLLC**. See the top of `skills.txt` for the
-full list.
+OVOS does not ask other maintainers to install the app. An org gets on the
+list when its own owners have installed it and ask to be tracked.
 
 ### I maintain skills elsewhere. How do I use this?
 
-Fork it and point your fork at your own repositories. OVOS Localize is a
-static site and a set of GitHub Actions — there is no server, no database and
-nothing to host. Replace `skills.txt` with your own list, install the app (or
-use a token) on your own account, and enable Actions on the fork. Everything
-else works unchanged.
+Install the OVOS Localize app on your org (choosing the repositories that have
+locale files), then open an issue or a pull request adding the org to
+`config/app_orgs.txt`; once it is merged, "Submit a skill" accepts your
+repositories. Or fork this repository and point your fork at your own
+repositories: OVOS Localize is a static site and a set of GitHub Actions, with
+no server, no database and nothing to host. Replace `skills.txt` with your own
+list, install the app (or use a token) on your own account, and enable Actions
+on the fork. Everything else works unchanged.
 
 ### Why were eu-EU, eu, and es-LM dataset files removed?
 After BCP-47 normalization was added (`lang_utils.EXPLICIT_MAPPING`), `eu-EU` and `eu` both normalize to `eu-ES`, and `es-LM` normalizes to `es-419`. The old files contained data tagged with deprecated codes; they were replaced by `eu-ES.jsonl` and `es-419.jsonl`.

@@ -59,6 +59,20 @@ python -m http.server 8000
 | `data/validation.json` | Aggregated validation results |
 | `data/skills/{id}.json` | Per-skill detail (entries, context cards, handler source, edit URLs) |
 | `data/dataset.tsv` | Unified intent/dialog/voc dataset for ML training |
+| `data/datasets/` | JSONL training corpora, one file per language and task (see [docs/index.md](docs/index.md#open-data-ml-datasets)) |
+
+The intents corpus for training and evaluating intent models is published daily
+to the `localize-daily` branch of
+[`OpenVoiceOS/ovos-intents`](https://huggingface.co/datasets/OpenVoiceOS/ovos-intents/tree/localize-daily):
+the skills' `.intent` lines expanded and slot-filled as the train split, their
+end-to-end golden utterances as the test split, labelled `<skill_id>:<intent_name>`.
+The dataset's `main` branch is built by ovos-m2v-pipeline and is not written from here.
+The export also writes a flat CSV of the same intents from the same read of
+`data/skills/`, and it fails when the two disagree on the set of intents. A third dataset,
+[`OpenVoiceOS/ovos-localize-intents-translated`](https://huggingface.co/datasets/OpenVoiceOS/ovos-localize-intents-translated),
+fills the intents a language has no human translation for with machine
+translation from `scripts/fill_intents_translated.py`. It is training data,
+not an official translation.
 
 ## CI integration
 
@@ -69,18 +83,6 @@ jobs:
   validate:
     uses: OpenVoiceOS/gh-automations/.github/workflows/validate-translations.yml@dev
 ```
-
-## Community skills
-
-To have a community skill tracked by OVOS Localize, the
-**[ovos-localize GitHub App](https://github.com/apps/ovos-localize)** must be
-installed on the skill's GitHub organization. The App requests an installation
-token to open pull requests. Where the App is not installed, translation
-submissions cannot be delivered.
-
-Once the App is installed, open a [new issue](https://github.com/OpenVoiceOS/ovos-localize/issues/new?template=add_skill.yml)
-with the skill's repo URL, or ask a maintainer to add it to `skills.txt` directly.
-Orgs where the App is installed are listed at the top of `skills.txt`.
 
 ## Documentation
 

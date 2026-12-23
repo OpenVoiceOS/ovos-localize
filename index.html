@@ -461,6 +461,18 @@
       return d;
     }
 
+    /** The locale-path rules, written by scripts/gen_locale_rules.py. */
+    async function fetchLocaleRules() {
+      try {
+        return await fetchJSON('data/locale_rules.json');
+      } catch {
+        // A table that did not load is not a table saying "no such tag".
+        // It returns null so the page can say which of the two happened;
+        // either way it places no file.
+        return null;
+      }
+    }
+
     async function fetchSkill(skillId) {
       const skill = await fetchJSON(`data/skills/${skillId}.json`);
       if (skill.chunks && skill.chunks.length > 0) {
@@ -738,34 +750,117 @@
         .replace(/(@intent_handler)/g, '<span style="color:#c084fc;font-weight:600">$1</span>')
         .replace(/(def\s+\w+)/g, '<span style="color:#7dd3fc">$1</span>');
     }
+    // The source panel labels list entries "key[n]: value"; a pasted label is not part of the value.
+    function stripListLabel(key, line) {
+      const prefix = key + '[';
+      if (!line.startsWith(prefix)) return line;
+      const m = line.slice(prefix.length).match(/^\d+\]:\s*/);
+      return m ? line.slice(prefix.length + m[0].length) : line;
+    }
     function escapeHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
     function filePathFromEditUrl(u) { const m = u.match(/\/edit\/[^/]+\/(.+)$/); return m ? m[1] : ''; }
 
-    // Locale directory names are not spelled the same way across the fleet:
-    // most tracked repositories use the mixed-case tag (locale/de-DE/), a few
-    // use lowercase (locale/de-de/), and a handful use both. A new locale must
-    // follow the repository it is written into, not one global rule, so read
-    // the case from the skill's own sibling locale directories.
-    function siblingLocaleDirs(skill) {
-      const dirs = new Set();
-      for (const fd of Object.values(skill?.files || {})) {
-        for (const ld of Object.values(fd?.langs || {})) {
-          const m = String(ld?.file_path || '').match(/(?:^|\/)(?:locale|res)\/([^/]+)\//);
-          // Only a tag that carries a region subtag says anything about case:
-          // "pt" is lowercase whichever convention the repository follows.
-          if (m && /^[a-z]{2,3}-[a-z]{2,4}$/i.test(m[1])) dirs.add(m[1]);
+    /**
+     * Place a resource file for a target language, from the path of the
+     * reference file the translator reads.
+     *
+     * The rule is not written here. ovos_localize/locale_rules.py builds it
+     * and scripts/gen_locale_rules.py writes the answer to
+     * data/locale_rules.json, which this reads, because the submission
+     * guard runs that same Python. Two implementations of one rule drift:
+     * this page once upper-cased every subtag after the first, which is
+     * right for a region and wrong for a script (zh-Hant) or a variant
+     * (ca-ES-valencia), and the guard then refused the path the page had
+     * composed.
+     *
+     * A rules entry carries the canonical spelling of the tag, its primary
+     * subtag, whether it may be written into a region-less directory, and
+     * the tags it would collide with there.
+     *
+     * @param {string} refPath    Path of the reference file.
+     * @param {string} targetLang Language tag being translated into.
+     * @param {string} [fileKey]  Resource name, when the reference is another file.
+     * @param {object} [rules]    The table from data/locale_rules.json.
+     * @returns {{path: string, reason: string, collidesWith: string[]}}
+     *   The target path, or an empty path and the reason it is refused:
+     *   no-locale-root, unknown-tag or region-collision.
+     */
+    function localePathForLangDetailed(refPath, targetLang, fileKey, rules) {
+      const noRoot = { path: '', reason: 'no-locale-root', collidesWith: [] };
+      const table = (rules || {}).tags;
+      // No table is not the same answer as "this tag is not in the table".
+      // Reporting a fetch failure as unknown-tag tells the translator their
+      // language is unsupported when the platform simply did not load.
+      if (!table || !Object.keys(table).length) {
+        return { path: '', reason: 'table-not-loaded', collidesWith: [] };
+      }
+      if (!refPath || !targetLang) return noRoot;
+      const parts = String(refPath).split('/');
+      // The innermost locale root, matching locale_root_index in
+      // ovos_localize/locale_rules.py. A tree nests the two roots
+      // (ocp/res/locale/en-us/Music.voc), and taking the first would read
+      // 'locale' as the language.
+      const isRoot = (seg) => seg === 'locale' || seg === 'res';
+      let idx = -1;
+      for (let i = parts.length - 1; i >= 0; i--) {
+        if (isRoot(parts[i]) && parts.length >= i + 3 && parts[i + 1] && !isRoot(parts[i + 1])) {
+          idx = i;
+          break;
         }
       }
-      return [...dirs];
+      if (idx === -1) return noRoot;
+      const rule = table[String(targetLang).trim().toLowerCase()];
+      if (!rule) return { path: '', reason: 'unknown-tag', collidesWith: [] };
+      const refSeg = parts[idx + 1];
+      let seg;
+      if (refSeg.includes('-')) {
+        seg = rule.canonical;
+      } else {
+        if (!rule.bare_ok) {
+          return { path: '', reason: 'region-collision', collidesWith: rule.rivals || [] };
+        }
+        seg = rule.primary;
+      }
+      if (refSeg === refSeg.toLowerCase()) seg = seg.toLowerCase();
+      const path = fileKey
+        ? parts.slice(0, idx + 1).concat([seg, fileKey]).join('/')
+        : parts.slice(0, idx + 1).concat([seg], parts.slice(idx + 2)).join('/');
+      return { path, reason: 'ok', collidesWith: rule.rivals || [] };
     }
 
-    // The locale directory name to write ``lang`` as in this skill: lowercase
-    // only where every sibling locale is lowercase, otherwise the normalized
-    // mixed-case tag. With no sibling to read, lowercase is the fallback.
-    function localeDirFor(skill, lang) {
-      const dirs = siblingLocaleDirs(skill);
-      if (!dirs.length) return lang.toLowerCase();
-      return dirs.every(d => d === d.toLowerCase()) ? lang.toLowerCase() : lang;
+    /**
+     * What to tell the translator when no file can be placed.
+     *
+     * Each reason is a different thing to do next, so each says something
+     * different. A table that did not load is a platform fault and must
+     * never read as "your language is not supported".
+     *
+     * @param {string} reason One of the reasons localePathForLangDetailed returns.
+     * @param {string} lang The target language tag.
+     * @param {string[]} collidesWith The tags that would share the file.
+     * @returns {string} A sentence for the disabled Submit button.
+     */
+    function pathRefusalMessage(reason, lang, collidesWith) {
+      const tags = (collidesWith || []).join(', ');
+      if (reason === 'region-collision') {
+        return `This repository writes ${String(lang).split('-')[0]} without a region, so `
+          + `${lang} and ${tags} would share one file. Use "GitHub" to add a ${lang} directory.`;
+      }
+      if (reason === 'unknown-tag') {
+        return `${lang} is not a language this platform writes yet. `
+          + 'Open a "Request a language" issue first.';
+      }
+      if (reason === 'table-not-loaded') {
+        return 'The language table did not load, so this page cannot tell where the file goes. '
+          + 'Reload the page; if it keeps happening, this is a fault on our side.';
+      }
+      return 'This repository has no locale tree that the page can place a new file in — '
+        + 'use "GitHub" to add the file';
+    }
+
+    /** The path alone. '' when the file cannot be placed. */
+    function localePathForLang(refPath, targetLang, fileKey, rules) {
+      return localePathForLangDetailed(refPath, targetLang, fileKey, rules).path;
     }
 
     function progressBar(pct, size = 'sm') {
@@ -2259,6 +2354,17 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
     // =========================================================================
     // SKILL DETAIL
     // =========================================================================
+    // Mirrors _pick_source_lang in scripts/generate_data.py, for data built
+    // before the skill files carried source_lang.
+    function pickSourceLang(skill) {
+      const counts = {};
+      for (const fd of Object.values(skill.files)) {
+        for (const l of Object.keys(fd.langs)) counts[l] = (counts[l] || 0) + 1;
+      }
+      if (!Object.keys(counts).length || counts['en-US']) return 'en-US';
+      return Object.keys(counts).sort().reduce((a, b) => counts[b] > counts[a] ? b : a);
+    }
+
     async function renderSkillDetail(el, skillId, activeLang) {
       const skill = await fetchSkill(skillId);
       const allSkillLangs = skill.languages;
@@ -2266,15 +2372,19 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
       const tabLangs = userLangs.length > 0 ? allSkillLangs.filter(l => userLangs.includes(l)) : allSkillLangs;
       if (!tabLangs.includes(activeLang) && allSkillLangs.includes(activeLang)) tabLangs.push(activeLang);
 
-      const enFileCount = Object.values(skill.files).filter(fd => fd.langs['en-US']).length;
+      // A file the source language does not ship has nothing to translate
+      // from: it counts for no language and is never offered as missing.
+      const srcLang = skill.source_lang || pickSourceLang(skill);
+      const sourceFiles = Object.values(skill.files).filter(fd => fd.langs[srcLang]);
+      const enFileCount = sourceFiles.length;
 
       // Stats for active language
-      const translated = Object.values(skill.files).filter(fd => fd.langs[activeLang]).length;
+      const translated = sourceFiles.filter(fd => fd.langs[activeLang]).length;
       const missing = enFileCount - translated;
       const pct = enFileCount ? (translated / enFileCount * 100) : 0;
-      const totalErrors = Object.values(skill.files).reduce((s, fd) =>
+      const totalErrors = sourceFiles.reduce((s, fd) =>
         s + (fd.langs[activeLang]?.validation?.filter(v => v.severity === 'error').length || 0), 0);
-      const totalWarnings = Object.values(skill.files).reduce((s, fd) =>
+      const totalWarnings = sourceFiles.reduce((s, fd) =>
         s + (fd.langs[activeLang]?.validation?.filter(v => v.severity === 'warning').length || 0), 0);
 
       el.innerHTML = `
@@ -2299,7 +2409,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
           <!-- Language tabs -->
           <div class="flex flex-wrap gap-1 mb-6 border-b border-ovos-card pb-3">
             ${tabLangs.map(l => {
-              const lPct = enFileCount ? (Object.values(skill.files).filter(fd => fd.langs[l]).length / enFileCount * 100) : 0;
+              const lPct = enFileCount ? (sourceFiles.filter(fd => fd.langs[l]).length / enFileCount * 100) : 0;
               const isActive = l === activeLang;
               return `<a href="#/skill/${skillId}/${l}" class="px-3 py-1.5 rounded-lg text-sm hover:no-underline ${isActive ? 'bg-ovos-accent text-white font-bold' : 'bg-ovos-card text-ovos-muted hover:bg-ovos-hover'}">${l} <span class="text-xs opacity-70">${lPct.toFixed(0)}%</span></a>`;
             }).join('')}
@@ -2328,9 +2438,9 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
 
           <!-- File list for this language -->
           <div class="space-y-2">
-            ${Object.entries(skill.files).map(([fileKey, fileData]) => {
+            ${Object.entries(skill.files).filter(([, fileData]) => fileData.langs[srcLang] || fileData.langs[activeLang] || activeLang === srcLang).map(([fileKey, fileData]) => {
               const ld = fileData.langs[activeLang];
-              const enLd = fileData.langs['en-US'];
+              const enLd = fileData.langs[srcLang];
               const exists = !!ld;
               const errs = ld?.validation?.filter(v => v.severity === 'error').length || 0;
               const warns = ld?.validation?.filter(v => v.severity === 'warning').length || 0;
@@ -2340,7 +2450,8 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
 
               // Status badge
               let statusBadge;
-              if (!exists) statusBadge = '<span class="badge badge-red">missing — click to add</span>';
+              if (!enLd) statusBadge = `<span class="badge badge-gray">not in ${srcLang}</span>`;
+              else if (!exists) statusBadge = '<span class="badge badge-red">missing — click to add</span>';
               else if (errs > 0) statusBadge = `<span class="badge badge-red">${errs} error${errs>1?'s':''}</span>`;
               else if (warns > 0) statusBadge = `<span class="badge badge-amber">${warns} warning${warns>1?'s':''}</span>`;
               else statusBadge = '<span class="badge badge-green">ok</span>';
@@ -2370,7 +2481,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                   </div>
                   <div class="text-right flex-shrink-0 text-xs text-ovos-muted">
                     ${exists ? `${lineCount} lines` : ''}
-                    ${enLineCount ? `<br><span class="text-ovos-muted">en: ${enLineCount}</span>` : ''}
+                    ${enLineCount ? `<br><span class="text-ovos-muted">${srcLang}: ${enLineCount}</span>` : ''}
                   </div>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#737373" stroke-width="2" class="flex-shrink-0"><path d="m9 18 6-6-6-6"/></svg>
                 </div>
@@ -2431,35 +2542,61 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         : isCreateMode
           ? `Create a new ${fileKey} file. Add example values, one per line.`
           : (FILE_TYPE_HELP[fileData.type] || 'Translate this file to your language.');
-      const isJsonFile = !isCreateMode && (fileData.type === 'skill.json' || fileData.type === 'settingsmeta' || fileData.type === 'resource_json');
+      // T-4500: the file's own data decides this, not a list of type names.
+      // A .json resource is indexed under whatever type the generator gives
+      // it, and word_connectors.json is typed `word_connectors`, after its
+      // own name. It missed this list, so the translator got a free-line box
+      // for a flat JSON object and typed one value per line — that payload is
+      // ovos-workshop#659, two bare lines over a file whose keys are `and`
+      // and `or`. Every JSON-backed file in the index carries the two marks
+      // that matter, and no line-based file carries either: its file_path
+      // ends with .json, and every entry carries the key it fills. The names
+      // stay as a fallback for a file with no lang data to read.
+      const JSON_FILE_TYPES = ['skill.json', 'settingsmeta', 'resource_json'];
+      const looksLikeJsonResource = (fd) => Object.values(fd.langs || {}).some(ld =>
+        (ld.file_path || '').endsWith('.json')
+        || ((ld.entries || []).length > 0 && (ld.entries || []).every(e => e.key != null)));
+      const isJsonFile = !isCreateMode
+        && (JSON_FILE_TYPES.includes(fileData.type) || looksLikeJsonResource(fileData));
       const hasExpansion = isCreateMode ? false : ['intent', 'voc', 'dialog'].includes(fileData.type);
       const isHumanFirstLang = isHumanFirst(lang);
 
       // Source language
       const availableSrcLangs = isCreateMode ? [] : Object.keys(fileData.langs).filter(l => l !== lang);
       const storedSrc = localStorage.getItem('ovos_src_lang');
+      const skillSrc = skill.source_lang || pickSourceLang(skill);
       const defaultSrc = (storedSrc && availableSrcLangs.includes(storedSrc)) ? storedSrc
-        : availableSrcLangs.includes('en-US') ? 'en-US'
+        : availableSrcLangs.includes(skillSrc) ? skillSrc
         : availableSrcLangs[0] || lang;
       const srcLang = defaultSrc;
       const srcData = isCreateMode ? null : fileData?.langs?.[srcLang];
 
-      // Compute file path for new files — guess from locale convention
+      // Compute file path for new files — from the reference file's own
+      // locale segment, whatever language the reference is written in.
+      const localeRules = await fetchLocaleRules();
       let newFilePath = filePath;
+      let pathCollidesWith = [];
+      let pathRefusal = '';
       if (!filePath && srcData?.file_path) {
-        newFilePath = srcData.file_path.replace(new RegExp(`/${srcLang.toLowerCase()}/|/${srcLang}/`, 'i'), `/${localeDirFor(skill, lang)}/`);
+        const placed = localePathForLangDetailed(srcData.file_path, lang, null, localeRules);
+        newFilePath = placed.path;
+        pathCollidesWith = placed.collidesWith;
+        pathRefusal = placed.reason;
       }
       if (!newFilePath && isCreateMode) {
-        // For brand-new files, guess path from other files in this skill
+        // For brand-new files, take the locale tree from another file in this skill
         const anyFile = Object.values(skill.files)[0];
         const anyPath = anyFile?.langs?.['en-US']?.file_path || anyFile?.langs?.[Object.keys(anyFile?.langs || {})[0]]?.file_path || '';
         if (anyPath) {
-          // e.g. "locale/en-us/vocab/Test.voc" → "locale/{lang}/{fileKey}"
-          const localeMatch = anyPath.match(/^(.*\/locale\/)[^/]+\//);
-          if (localeMatch) newFilePath = localeMatch[1] + localeDirFor(skill, lang) + '/' + fileKey;
+          const placed = localePathForLangDetailed(anyPath, lang, fileKey, localeRules);
+          newFilePath = placed.path;
+          if (placed.collidesWith.length) pathCollidesWith = placed.collidesWith;
+          pathRefusal = placed.reason;
         }
-        if (!newFilePath) newFilePath = `locale/${localeDirFor(skill, lang)}/${fileKey}`;
       }
+      // No reference path means the locale tree of this repo is unknown. The
+      // submit button stays off and the translator is sent to GitHub, because
+      // a guessed path writes over another language's file.
 
       el.innerHTML = `
         <div class="mb-4">
@@ -2521,7 +2658,10 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
               GitHub
             </a>` : ''}
             <button id="submit-pr-btn" onclick="handleSubmitPR()" class="text-xs px-4 py-1.5 rounded-lg bg-ovos-accent text-ovos-bg font-bold hover:opacity-80 disabled:opacity-40 flex items-center gap-1.5"
-              title="Submit translation via GitHub Issue — a bot creates the PR">
+              ${(newFilePath || filePath) ? '' : 'disabled'}
+              title="${(newFilePath || filePath)
+                ? 'Submit translation via GitHub Issue — a bot creates the PR'
+                : escapeHtml(pathRefusalMessage(pathRefusal, lang, pathCollidesWith))}">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M6 9v12"/></svg>
               Submit
             </button>
@@ -2648,7 +2788,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
                       }
                       if (isList) {
                         // List field: textarea
-                        const tgtText = tgtItems.length ? tgtItems.map(e=>e.text).join('\n') : '';
+                        const tgtText = tgtItems.length ? tgtItems.map(e=>stripListLabel(key, e.text)).join('\n') : '';
                         const srcText = srcItems.map(e=>e.text).join('\n');
                         return '<div class="p-2 bg-ovos-bg rounded-lg"><label for="' + fieldId + '" class="text-xs font-bold text-ovos-accent">' + escapeHtml(key) + ' <span class="text-ovos-muted font-normal">(one per line)</span></label><div class="text-xs text-ovos-muted mt-0.5 mb-1">English: ' + escapeHtml(srcText.substring(0,80)) + (srcText.length > 80 ? '...' : '') + '</div><textarea dir="' + fieldDir + '" class="json-field w-full bg-ovos-input text-ovos-text p-2 rounded border border-ovos-card text-sm mono resize-none" rows="' + Math.max(3, srcItems.length) + '" id="' + fieldId + '" data-key="' + escapeHtml(key) + '" data-list="1" spellcheck="true">' + escapeHtml(tgtText) + '</textarea></div>';
                       } else {
@@ -2750,7 +2890,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
             const key = field.dataset.key;
             if (!key) return;
             if (field.dataset.list) {
-              obj[key] = field.value.split('\n').filter(l => l.trim());
+              obj[key] = field.value.split('\n').filter(l => l.trim()).map(l => stripListLabel(key, l));
             } else {
               obj[key] = field.value;
             }
@@ -2876,7 +3016,7 @@ ds = load_dataset("json", data_files=f"{BASE}/slot_filling/en-US.jsonl")</pre>
         const key = field.dataset.key;
         if (!key) return;
         if (field.dataset.list) {
-          obj[key] = field.value.split('\n').filter(l => l.trim());
+          obj[key] = field.value.split('\n').filter(l => l.trim()).map(l => stripListLabel(key, l));
         } else {
           obj[key] = field.value;
         }

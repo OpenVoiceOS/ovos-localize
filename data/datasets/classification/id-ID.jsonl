@@ -32,6 +32,8 @@
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_future.voc", "text": "lagi"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_future.voc", "text": "dalam"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_half.voc", "text": "setengah"}
+{"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_holiday_cue.voc", "text": "pada"}
+{"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_holiday_cue.voc", "text": "saat"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_last.voc", "text": "lalu"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_next.voc", "text": "depan"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "marker_ordinal_prefix.voc", "text": "ke"}
@@ -119,45 +121,52 @@
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "weekday_6.voc", "text": "ahad"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "weekday_6.voc", "text": "hari ahad"}
 {"lang": "id-ID", "skill": "chronologia", "file_type": "voc", "intent": "weekday_6.voc", "text": "hari minggu"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "cuaca"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "prakiraan cuaca"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "ramalan cuaca"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "suhu"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "hujan"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "salju"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "angin"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "ingatkan saya"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "pengingat"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "alarm"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "timer"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "putar musik"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "putar"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "volume"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "MiscBlacklist.voc", "text": "telepon"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "cuaca"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "prakiraan cuaca"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "ramalan cuaca"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "suhu"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "hujan"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "salju"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "cerah"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "berawan"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "kelembaban"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "angin"}
-{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "Weather.voc", "text": "badai"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "cuaca"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "prakiraan cuaca"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "ramalan cuaca"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "suhu"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "hujan"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "salju"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "angin"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "ingatkan saya"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "pengingat"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "alarm"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "timer"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "putar musik"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "putar"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "volume"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "misc_blacklist.voc", "text": "telepon"}
 {"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "intent", "intent": "search_duck.intent", "text": "duckduckgo {query}"}
 {"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "intent", "intent": "search_duck.intent", "text": "cari di duckduckgo {query}"}
 {"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "intent", "intent": "search_duck.intent", "text": "tanya duckduckgo tentang {query}"}
 {"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "intent", "intent": "search_duck.intent", "text": "temukan {query} di duckduckgo"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "definisi"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "arti"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "sinonim"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "antonim"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "lawan kata"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "hiponim"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "hiperonim"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "apa itu"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "apa artinya"}
-{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "WordnetQuery.voc", "text": "apa yang dimaksud"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "cuaca"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "prakiraan cuaca"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "ramalan cuaca"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "suhu"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "hujan"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "salju"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "cerah"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "berawan"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "kelembaban"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "angin"}
+{"lang": "id-ID", "skill": "ovos-skill-ddg", "file_type": "voc", "intent": "weather.voc", "text": "badai"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "determiner.voc", "text": "ini"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "determiner.voc", "text": "itu"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "pronoun.voc", "text": "dia"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "pronoun.voc", "text": "ia"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "pronoun.voc", "text": "mereka"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "pronoun.voc", "text": "miliknya"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "pronoun.voc", "text": "nya"}
 {"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "intent", "intent": "search_wordnet.intent", "text": "cari di wordnet {word}"}
 {"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "intent", "intent": "search_wordnet.intent", "text": "tanya wordnet tentang {word}"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "definisi"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "arti"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "sinonim"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "antonim"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "lawan kata"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "hiponim"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "hiperonim"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "apa itu"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "apa artinya"}
+{"lang": "id-ID", "skill": "ovos-skill-wordnet", "file_type": "voc", "intent": "wordnet_query.voc", "text": "apa yang dimaksud"}

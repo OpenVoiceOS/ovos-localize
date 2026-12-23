@@ -8,14 +8,13 @@ dynamic = ["version"]
 description = "GitHub-native translation platform for OpenVoiceOS locale files with contextual cues from skill source code"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     {name = "OpenVoiceOS", email = "devs@openvoiceos.org"}
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Software Development :: Localization",
@@ -40,11 +39,27 @@ server = [
     "authlib>=1.2",
     "itsdangerous>=2.1",
 ]
+corpus = [
+    "ovos-spec-tools>=1.11.2a1",
+    "numtag>=4.27.0a1",
+    "chronologia>=0.62.19a1",
+    "ovos-date-parser>=0.31.0a1",
+    "ovos-color-parser>=0.12.1a1",
+    "ovos-lang-parser>=0.8.0a1",
+    "ovos-typed-slots-transformer>=0.0.1a4",
+]
 dev = [
     "pytest>=7.0",
     "pytest-cov>=4.0",
     "hypothesis>=6.0",
     "huggingface_hub>=0.30",
+    "ovos-spec-tools>=1.11.2a1",
+    "numtag>=4.27.0a1",
+    "chronologia>=0.62.19a1",
+    "ovos-date-parser>=0.31.0a1",
+    "ovos-color-parser>=0.12.1a1",
+    "ovos-lang-parser>=0.8.0a1",
+    "ovos-typed-slots-transformer>=0.0.1a4",
 ]
 e2e = [
     "pytest>=7.0",
@@ -54,6 +69,11 @@ e2e = [
 [project.scripts]
 ovos-localize-cli = "ovos_localize.cli.validate:main"
 ovos-localize-validate-submission = "ovos_localize.cli.validate_submission:main"
+ovos-localize-check-path-lang = "ovos_localize.cli.check_path_lang:main"
+ovos-localize-render-json = "ovos_localize.cli.render_json_submission:main"
+ovos-localize-resolve-target-path = "ovos_localize.cli.resolve_target_path:main"
+ovos-localize-export-intents = "ovos_localize.corpus.export:main"
+ovos-localize-sweep-branches = "ovos_localize.cli.sweep_submission_branches:main"
 
 [tool.setuptools.dynamic]
 version = {attr = "ovos_localize.version.__version__"}

@@ -94,11 +94,80 @@ from datasets import load_dataset
 dataset = load_dataset("json", data_files="https://openvoiceos.github.io/ovos-localize/data/datasets/classification/en-US.jsonl")
 ```
 
-`update_data.yml` also publishes `data/datasets/` to the
-[`OpenVoiceOS/ovos-localize-intents`](https://huggingface.co/datasets/OpenVoiceOS/ovos-localize-intents)
-dataset repo on every run, once the repository has an `HF_TOKEN` Actions
-secret configured with write access to that dataset. Without the secret the
-step is skipped and the Hub copy is left as it was last published.
+### The intents corpus
+
+`update_data.yml` publishes the corpus for training and evaluating intent
+models to the `localize-daily` branch of
+[`OpenVoiceOS/ovos-intents`](https://huggingface.co/datasets/OpenVoiceOS/ovos-intents/tree/localize-daily)
+on every run. The dataset's `main` branch and its tags hold the corpus that
+ovos-m2v-pipeline builds, with its own layout and labels, and this repository
+never writes them. The branch is created on the first run from the dataset's
+first commit, so it holds only this build. Each run adds or replaces files on
+the branch and never deletes one, because the dataset is add-only: a file the
+export stops writing stays on the branch until someone removes it by hand.
+
+The step needs an `HF_TOKEN` Actions secret with write access to
+`OpenVoiceOS/ovos-intents`. A missing secret, or any error from the Hub, fails
+the run.
+
+`ovos-localize-export-intents` reads `data/skills/` once and writes the corpus
+and a flat CSV, `ovos_localize_intents.csv`, with the
+`lang,domain,intent,sentence` columns and one row for each expanded template of
+a `.intent` file. The CSV is a check on the corpus and is not published. The
+corpus holds:
+
+- `{lang}/train.jsonl`: every `.intent` line of every skill, expanded. `<name>`
+  expands from `name.voc` and `{name}` fills from `name.entity` of the same
+  language, a typed slot fills from that language's parser, and a slot with no
+  values stays literal.
+- `{lang}/test.jsonl`: the skills' `test/end2end/golden_utterances*.jsonl` rows
+  at the same commits. A train row whose utterance matches a test utterance is
+  removed.
+- `manifest.json` and the card: counts, the commit of every skill, the
+  repositories left out and why, and the provenance of the rows.
+
+Labels are `<skill_id>:<intent_name>`, with the skill id the entry point
+registers. Only repositories that register an `ovos.plugin.skill` entry point
+are in the corpus. The export fails, and nothing is published, when the
+`(skill_id, intent_name)` pairs of the corpus differ from the pairs of the CSV
+rows, or when train and test overlap.
+
+### Machine-translated gap fill
+
+[`OpenVoiceOS/ovos-localize-intents-translated`](https://huggingface.co/datasets/OpenVoiceOS/ovos-localize-intents-translated)
+holds the `.intent` patterns a language has no human translation for,
+machine-translated from `en-US`. It has the same `lang,domain,intent,sentence`
+schema as the flat CSV that `ovos-localize-export-intents` writes.
+
+It never repeats an intent the human dataset already covers for that
+language.
+
+`scripts/fill_intents_translated.py` builds it:
+
+1. Read `data/skills/*.json`. An `.intent` file with `en-US` lines and no
+   lines for a target locale is a gap.
+2. Translate each `en-US` template line with `scripts/translate_linguonnx.py`
+   over [linguonnx](https://github.com/TigreGotico/linguonnx): every
+   `{slot}` is masked and restored by position, every `(a|b)` alternative and
+   `[optional]` word is translated on its own, and degenerate output is
+   dropped. A dropped line is never replaced by the English source.
+3. Expand the translated templates with the same bracket expansion the
+   classification corpus uses.
+4. Checkpoint per intent under `--state-dir`, so a killed run resumes.
+
+`--status` prints the gap counts per locale without loading a model.
+`--export --out DIR` writes the CSV and a `manifest.json` with the counts in
+and out per locale.
+
+```bash
+python scripts/fill_intents_translated.py --published ovos_localize_intents_translated.csv \
+    --state-dir ~/tmp/fill-state --lang de-DE
+python scripts/fill_intents_translated.py --published ovos_localize_intents_translated.csv \
+    --state-dir ~/tmp/fill-state --export --out ~/tmp/staged
+```
+
+The output is machine translation. It is not a substitute for a native
+speaker's review, and a correction goes through the normal submission flow.
 
 ## Data Refresh
 
