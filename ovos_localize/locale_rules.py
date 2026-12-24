@@ -205,7 +205,7 @@ def _locale_root_index(parts: list) -> int:
 
 
 def compose_locale_path(ref_path: str, target_lang: str, rules: dict,
-                        file_key: str | None = None) -> dict:
+                        file_key: str | None = None, own_path: str | None = None) -> dict:
     """Place a resource file for a target language, from a reference path.
 
     This is the rule the page runs. It is written here as well so that a test
@@ -216,6 +216,8 @@ def compose_locale_path(ref_path: str, target_lang: str, rules: dict,
         target_lang: The language being translated into.
         rules: The table from ``build_locale_rules``.
         file_key: Resource name, when the reference is another file.
+        own_path: Path of any file the repository has in the target language.
+            Its folder wins over the composed one, unless the guard refuses it.
 
     Returns:
         ``{"path": str, "reason": str, "rivals": list}``. The path is empty
@@ -232,13 +234,21 @@ def compose_locale_path(ref_path: str, target_lang: str, rules: dict,
     if rule is None:
         return {"path": "", "reason": UNKNOWN_TAG, "rivals": []}
     ref_seg = parts[idx + 1]
-    if "-" in ref_seg:
+    own = locale_dir_from_path(own_path or "")
+    accepted = [rule["canonical"], rule["canonical"].lower()]
+    if rule["bare_ok"]:
+        accepted.append(rule["primary"])
+    if own not in accepted:
+        own = None
+    if "-" in (own or ref_seg):
         seg = rule["canonical"]
     else:
         if not rule["bare_ok"]:
             return {"path": "", "reason": REGION_COLLISION, "rivals": rule["rivals"]}
         seg = rule["primary"]
-    if ref_seg == ref_seg.lower():
+    if own:
+        seg = own
+    elif ref_seg == ref_seg.lower():
         seg = seg.lower()
     if file_key:
         path = "/".join(parts[:idx + 1] + [seg, file_key])

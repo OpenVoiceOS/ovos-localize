@@ -80,7 +80,8 @@ def _page_place(cases: list) -> list:
     """Run the page's function over many cases in one node process.
 
     Args:
-        cases: ``[[ref_path, tag], ...]``.
+        cases: ``[[ref_path, tag], ...]``, each with an optional third item:
+            the path of a file the repository has in that language.
 
     Returns:
         One ``{path, reason, collidesWith}`` per case.
@@ -90,7 +91,7 @@ def _page_place(cases: list) -> list:
         + "\nconst input = JSON.parse(process.argv[1]);\n"
         + "const rules = JSON.parse(process.argv[2]);\n"
         + "process.stdout.write(JSON.stringify(input.map("
-        + "([ref, tag]) => localePathForLangDetailed(ref, tag, undefined, rules))));\n"
+        + "([ref, tag, own]) => localePathForLangDetailed(ref, tag, undefined, rules, own))));\n"
     )
     out = subprocess.run(
         ["node", "-e", script, json.dumps(cases), json.dumps(RULES)],
@@ -225,6 +226,27 @@ class TestPageAgreesWithGuard(unittest.TestCase):
         self.assertEqual("locale/kab/x.voc", placed["path"])
         self.assertEqual(OK, placed["reason"])
         self.assertEqual(OK, check_path_lang(placed["path"], "kab-DZ", RULES)[0])
+
+    def test_the_folder_the_repository_has_wins_over_the_composed_one(self):
+        own = {
+            ("res/en-US/x.json", "mwl-PT", "res/mwl-PT/colors.json"): "res/mwl-PT/x.json",
+            ("res/en-US/x.json", "an-ES", "res/an-ES/colors.json"): "res/an-ES/x.json",
+            ("res/en-US/x.json", "ast-ES", "res/ast-ES/colors.json"): "res/ast-ES/x.json",
+            ("locale/en-US/x.voc", "kab", "locale/kab/dialog/y.dialog"): "locale/kab/x.voc",
+            # A bare folder beside a regional reference, and the reverse.
+            ("locale/en-US/x.voc", "da-DK", "locale/da/y.voc"): "locale/da/x.voc",
+            ("locale/en/x.voc", "pt-BR", "locale/pt-BR/y.voc"): "locale/pt-BR/x.voc",
+            ("locale/en-US/x.voc", "da-DK", "locale/da-dk/y.voc"): "locale/da-dk/x.voc",
+            # Folders the guard refuses are not followed.
+            ("locale/en-US/x.voc", "fa-IR", "locale/fa-FA/y.voc"): "locale/fa-IR/x.voc",
+            ("locale/en-US/x.voc", "pt-BR", "locale/pt/y.voc"): "locale/pt-BR/x.voc",
+        }
+        for (case, path), placed in zip(own.items(), _page_place([list(c) for c in own])):
+            ref, tag, own_path = case
+            with self.subTest(case=case):
+                self.assertEqual(path, placed["path"])
+                self.assertEqual(path, compose_locale_path(ref, tag, RULES, own_path=own_path)["path"])
+                self.assertEqual(OK, check_path_lang(path, tag, RULES)[0])
 
     def test_no_reference_places_two_languages_on_one_file(self):
         """The property the whole change exists to establish.
