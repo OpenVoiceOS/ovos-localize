@@ -4,7 +4,7 @@
 covers: purpose, CLI install, quick start, documentation links, credits
 source: pyproject.toml, index.html, ovos_localize/cli/validate.py
 generated: false
-verify: python3 docs/check_examples.py
+verify: grep -q '^ovos-localize-cli --repo' README.md && grep -q '^ovos-localize-cli = ' pyproject.toml
 see: docs/index.md, AGENTS.md
 -->
 
@@ -27,7 +27,7 @@ The repository holds:
 uv pip install --prerelease=allow ovos-localize
 ```
 
-PyPI holds only prereleases of this package, so the command needs `--prerelease=allow`.
+PyPI holds only prereleases of this package and of its dependencies `linguatag` and `ovos-spec-tools`. The flag `--prerelease=allow` lets `uv` select them.
 
 ## Quick start
 

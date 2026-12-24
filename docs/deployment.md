@@ -42,17 +42,17 @@ The release workflow also uses `PYPI_TOKEN` and `MATRIX_TOKEN`.
 
 | Workflow | Runs | Work |
 |---|---|---|
-| `update_data.yml` | `0 2 * * *`, by hand, and on a push that changes `skills.txt`, `scripts/` or `ovos_localize/` | builds `data/` and publishes the corpus |
+| `update_data.yml` | `0 2 * * *`, by hand, and on a push to `dev` that changes `skills.txt`, `scripts/` or `ovos_localize/` | builds `data/` and publishes the corpus |
 | `poll_merged_fixes.yml` | `*/30 * * * *` and by hand | starts a data build after a translation or rename pull request merges in OpenVoiceOS |
 | `submit_translation.yml` | on a translation issue, and by hand | opens the pull request for a submission |
 | `add_skill.yml` | on an add-skill issue | adds a repository to `skills.txt` |
 | `enable_new_language.yml` | on a new-language issue and on its merge | adds a language and starts a data build |
 | `fix_lang_code.yml` | on a fix-lang-code issue | renames language directories without a region |
 | `sweep_submission_branches.yml` | `17 4 * * *` and by hand | deletes finished `translate/` branches |
-| `unit_tests.yml` | pushes and pull requests to `dev` | tests and lint |
-| `e2e.yml` | pull requests that change the site | browser tests |
-| `release_workflow.yml` | merged pull requests to `dev` | publishes a prerelease to PyPI |
-| `release-preview.yml` | pull requests | shows the release notes |
+| `unit_tests.yml` | pushes and pull requests to `dev` that change `ovos_localize/`, `scripts/`, `test/`, `config/`, `data/`, `pyproject.toml`, `.github/scripts/` or a workflow in its `paths`, and by hand | tests and lint |
+| `e2e.yml` | pull requests to `dev` that change `index.html`, `e2e/`, `pyproject.toml` or `e2e.yml`, and by hand | browser tests |
+| `release_workflow.yml` | merged pull requests to `dev`, and by hand | publishes a prerelease to PyPI |
+| `release-preview.yml` | pull requests to `dev`, and by hand | predicts the next version, and posts it in a comment on a pull request |
 | `publish_stable.yml` | pushes to `master` and by hand | publishes a stable release |
 
 The cron times are in UTC. The release workflow does not propose stable releases.

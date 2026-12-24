@@ -4,7 +4,7 @@
 covers: flow of data and translations, page list
 source: scripts/generate_data.py, index.html, .github/workflows/submit_translation.yml, .github/workflows/update_data.yml
 generated: false
-verify: python3 docs/check_examples.py
+verify: grep -q '^2\. Press \*\*Set languages\*\*' docs/index.md && grep -q 'Set languages' index.html
 see: translating.md, data.md, deployment.md
 -->
 

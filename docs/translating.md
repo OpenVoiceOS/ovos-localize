@@ -47,7 +47,7 @@ The issue holds your text. The `submit_translation.yml` workflow then does these
 
 When the target branch already holds the same text, the workflow closes the issue and opens no pull request.
 
-When the path check fails, the workflow adds the label `invalid-file-path` to the issue. For other failures it writes a comment on the issue that names the cause. Your text stays in the issue in both cases.
+When the path check fails, the workflow adds the label `invalid-file-path` to the issue. For other failures it writes a comment on the issue. The comment names the cause when the workflow knows it. Otherwise a maintainer must read the run log. Your text stays in the issue in both cases.
 
 The workflow accepts `.intent`, `.voc`, `.dialog`, `.entity`, `.rx`, `.value` and `.json` files. It does not accept `.blacklist` files.
 

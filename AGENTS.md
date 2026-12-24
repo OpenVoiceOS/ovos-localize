@@ -28,7 +28,7 @@ pytest test/
 ruff check . --exclude _gh_automations
 ```
 
-The lint job reports findings and does not fail. One test needs Node.js.
+The lint job reports `ruff` findings and does not fail on them. It fails on an `actionlint` finding in a workflow file. The tests that run JavaScript from `index.html` are skipped without Node.js.
 
 From `.github/workflows/e2e.yml`, for changes to `index.html`:
 

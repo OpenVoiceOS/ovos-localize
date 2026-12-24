@@ -12,13 +12,13 @@ A data build reads the skill repositories and writes files that the site and the
 
 ## Data build
 
-`scripts/generate_data.py` reads `skills.txt`, one `owner/name` per line. For each repository it clones the `dev` branch, or `main`, or `master`. It reads the `locale` and `res` directories that have language folders. Folders of examples, tests and documentation count only when the repository has no other. The build skips a repository without resource files.
+`scripts/generate_data.py` reads `skills.txt`, one `owner/name` per line. For each repository it clones the `dev` branch, or `main`, or `master`. It reads one directory per repository. That is the first `locale` directory that has language folders. When no `locale` directory has language folders, it is the first such `res` directory. A directory under an examples, test or docs folder counts only when no other directory of the same name qualifies. The build skips a repository without resource files.
 
 The build also reads the skill source code. It records the handler that uses each file and the dialogs that the handler speaks. It records the validation findings of each file.
 
-Bare language tags get a region, for example `pt` becomes `pt-PT`. Kabyle stays `kab`.
+The build changes some language tags. A bare tag in `REGIONED_BARE_CODES` gets a region, for example `pt` becomes `pt-PT`. `EXPLICIT_MAPPING` replaces some aliases, for example `jp` becomes `ja-JP`. Both sets are in `ovos_localize/lang_utils.py`. A bare tag in neither set, such as `kab`, gets no region.
 
-A repository that fails in one run keeps the files of its last good run.
+A repository that fails in one run keeps its files in `data/skills/` from the last good run. The other files that `generate_data.py` writes do not include it, so the Dashboard does not list it. The training datasets and the intent corpus come from `data/skills/`, so they can include it.
 
 ## Output files
 
@@ -63,7 +63,7 @@ The site serves the files. For example, one classification file is at `https://o
 
 The labels are `<skill_id>:<intent_name>`. The corpus holds only repositories that register a skill entry point. The train rows are the `.intent` lines, expanded and filled with values of the same language. The test rows are the golden utterances of the skills. A train row that matches a test utterance is removed.
 
-Each train row records its source: `native`, `machine_translation`, `llm` or `unknown`.
+Each row records its provenance. A train row is `native`, `machine_translation` or `unknown`. A test row is `llm` or `unknown`.
 
 The data workflow publishes the corpus to the `localize-daily` branch of [`OpenVoiceOS/ovos-intents`](https://huggingface.co/datasets/OpenVoiceOS/ovos-intents/tree/localize-daily). It only adds and replaces files. It does not write the `main` branch.
 

@@ -4,11 +4,11 @@
 covers: install, tests, lint, local site, local data build, scanner use
 source: pyproject.toml, .github/workflows/unit_tests.yml, .github/workflows/e2e.yml, launch.sh, ovos_localize/sync/github.py
 generated: false
-verify: python3 docs/check_examples.py
+verify: grep -q '^pytest test/' docs/local-development.md && grep -q 'test_path: "test/"' .github/workflows/unit_tests.yml
 see: deployment.md, ../AGENTS.md
 -->
 
-Work from a clone of the repository. You need git, and Node.js for one of the tests.
+Work from a clone of the repository. You need git, and Node.js for the tests that run JavaScript from `index.html`.
 
 ## Install
 
@@ -27,7 +27,7 @@ pytest test/
 ruff check . --exclude _gh_automations
 ```
 
-The `dev` extra does not include `ruff`. Install it with `uv pip install ruff`. The test that runs the JavaScript check of the editor is skipped without Node.js.
+The `dev` extra does not include `ruff`. Install it with `uv pip install ruff`. The tests that run JavaScript from `index.html` are skipped without Node.js. They are in `test_editor_json_form.py` and `test_locale_rules.py`.
 
 The browser tests need the `e2e` extra and a browser:
 

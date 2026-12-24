@@ -46,6 +46,14 @@ def compare(what, documented, actual):
         failures.append(f"{what}: in code but not documented: {item}")
 
 
+def flags(module):
+    """Long options that a CLI module declares."""
+    tree = ast.parse(read(f"ovos_localize/cli/{module}.py"))
+    return [a.value for n in ast.walk(tree)
+            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "add_argument"
+            for a in n.args if a.value.startswith("--")]
+
+
 def rules():
     """(rule name, severity) of every issue the validators can report."""
     tree = ast.parse(read("ovos_localize/validators/rules.py"))
@@ -75,6 +83,10 @@ def yielded_fields(module):
 
 scripts = tomllib.loads(read("pyproject.toml"))["project"]["scripts"]
 compare("commands", [code(r[0])[0] for r in table("docs/cli.md", "## Commands")], scripts)
+
+for heading, module in (("## Validate a repository", "validate"),
+                        ("## Sweep submission branches", "sweep_submission_branches")):
+    compare(f"flags of {module}", [code(r[0])[0] for r in table("docs/cli.md", heading)], flags(module))
 
 compare("validation rules",
         [(code(r[0])[0], r[1]) for r in table("docs/cli.md", "## Validation rules")],
