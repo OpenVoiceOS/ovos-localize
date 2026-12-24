@@ -1,8 +1,20 @@
 # Changelog
 
+## [0.1.0a47](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a47) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a46...0.1.0a47)
+
+**Merged pull requests:**
+
+- fix: read and write a language in the folder the repository has [\#748](https://github.com/OpenVoiceOS/ovos-localize/pull/748) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a46](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a46) (2026-12-23)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a44...0.1.0a46)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a45...0.1.0a46)
+
+## [0.1.0a45](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a45) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a44...0.1.0a45)
 
 **Merged pull requests:**
 
@@ -299,7 +311,6 @@
 - feat: add andlo/ovos-skill-voices-of-tomorrow to skills.txt [\#246](https://github.com/OpenVoiceOS/ovos-localize/pull/246) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-horoscope-readings to skills.txt [\#244](https://github.com/OpenVoiceOS/ovos-localize/pull/244) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-365tomorrows-stories to skills.txt [\#242](https://github.com/OpenVoiceOS/ovos-localize/pull/242) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add andlo/ovos-skill-arxiv-papers to skills.txt [\#240](https://github.com/OpenVoiceOS/ovos-localize/pull/240) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.1.0a6](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a6) (2026-08-26)
 
