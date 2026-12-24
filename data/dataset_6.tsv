@@ -1,4 +1,9 @@
 lang	skill	file	utterance
+en-US	ovos-skill-diagnostics	query_core_version.intent	what ovos version are you running
+en-US	ovos-skill-diagnostics	query_core_version.intent	what ovos version do you run
+en-US	ovos-skill-diagnostics	query_core_version.intent	what ovos version is this
+en-US	ovos-skill-diagnostics	query_core_version.intent	what version are you running
+en-US	ovos-skill-diagnostics	query_core_version.intent	what version do you run
 en-US	ovos-skill-diagnostics	query_core_version.intent	what version is this
 en-US	ovos-skill-diagnostics	query_core_version.intent	which core version are you running
 en-US	ovos-skill-diagnostics	query_core_version.intent	which core version do you run
@@ -138410,6 +138415,7 @@ it-IT	ovos-skill-volume	increase_volume.intent	alza un po' il volume
 it-IT	ovos-skill-volume	increase_volume.intent	più forte per favore
 it-IT	ovos-skill-volume	increase_volume.intent	alza l'audio
 it-IT	ovos-skill-volume	increase_volume.intent	aumenta il volume
+it-IT	ovos-skill-volume	increase_volume.intent	alza il volume
 it-IT	ovos-skill-volume	increase_volume.intent	alzalo un po'
 it-IT	ovos-skill-volume	increase_volume.intent	fai sentire di più
 it-IT	ovos-skill-volume	increase_volume.intent	alza un pochino
@@ -138740,6 +138746,7 @@ gl-ES	ovos-skill-volume	less_volume.intent	ponno máis frouxo
 gl-ES	ovos-skill-volume	less_volume.intent	báixao un pouco
 gl-ES	ovos-skill-volume	less_volume.intent	non tan alto
 it-IT	ovos-skill-volume	less_volume.intent	riduci il volume
+it-IT	ovos-skill-volume	less_volume.intent	abbassa il volume
 it-IT	ovos-skill-volume	less_volume.intent	volume più basso
 it-IT	ovos-skill-volume	less_volume.intent	volume più piano
 it-IT	ovos-skill-volume	less_volume.intent	meno volume
@@ -139045,8 +139052,6 @@ gl-ES	ovos-skill-volume	level.voc	baixo
 gl-ES	ovos-skill-volume	level.voc	medio
 gl-ES	ovos-skill-volume	level.voc	máximo
 gl-ES	ovos-skill-volume	level.voc	predefinido
-it-IT	ovos-skill-volume	level.voc	abbassa
-it-IT	ovos-skill-volume	level.voc	alza
 it-IT	ovos-skill-volume	level.voc	grida
 it-IT	ovos-skill-volume	level.voc	silenzio
 it-IT	ovos-skill-volume	level.voc	sussurra
@@ -139252,7 +139257,6 @@ fa-IR	ovos-skill-volume	level_high.voc	بلند
 fr-FR	ovos-skill-volume	level_high.voc	augmente
 fr-FR	ovos-skill-volume	level_high.voc	fort
 gl-ES	ovos-skill-volume	level_high.voc	alto
-it-IT	ovos-skill-volume	level_high.voc	alza
 it-IT	ovos-skill-volume	level_high.voc	grida
 it-IT	ovos-skill-volume	level_high.voc	urla
 it-IT	ovos-skill-volume	level_high.voc	alto
@@ -139297,7 +139301,6 @@ fa-IR	ovos-skill-volume	level_low.voc	کم
 fr-FR	ovos-skill-volume	level_low.voc	baisse
 fr-FR	ovos-skill-volume	level_low.voc	faible
 gl-ES	ovos-skill-volume	level_low.voc	baixo
-it-IT	ovos-skill-volume	level_low.voc	abbassa
 it-IT	ovos-skill-volume	level_low.voc	silenzio
 it-IT	ovos-skill-volume	level_low.voc	sussurra
 it-IT	ovos-skill-volume	level_low.voc	basso
@@ -351176,6 +351179,8 @@ nb-NO	chronologia	marker_clock_lead.voc	kl
 nl-NL	chronologia	marker_clock_lead.voc	om
 nn-NO	chronologia	marker_clock_lead.voc	klokka
 nn-NO	chronologia	marker_clock_lead.voc	kl
+da-DK	chronologia	marker_clock_link.voc	er
+da-DK	chronologia	marker_clock_link.voc	præcis
 fr-FR	chronologia	marker_clock_of.voc	du
 nl-NL	chronologia	marker_clock_of.voc	s
 pt-PT	chronologia	marker_clock_of.voc	da
@@ -367388,7 +367393,6 @@ da-DK	mediavocab	live_radio_keywords.voc	internetradio
 en-US	mediavocab	live_radio_keywords.voc	live radio
 en-US	mediavocab	live_radio_keywords.voc	radio live
 en-US	mediavocab	live_radio_keywords.voc	fm live
-en-US	mediavocab	live_radio_keywords.voc	am live
 en-US	mediavocab	live_radio_keywords.voc	radio stream
 en-US	mediavocab	live_radio_keywords.voc	live stream radio
 en-US	mediavocab	live_radio_keywords.voc	radio broadcast
@@ -369633,6 +369637,18 @@ en-US	ovos-media-classifier	CtrlNext.voc	skip
 en-US	ovos-media-classifier	CtrlNext.voc	forward a track
 en-US	ovos-media-classifier	CtrlNext.voc	forward a song
 en-US	ovos-media-classifier	CtrlNext.voc	go forward
+nl-NL	ovos-media-classifier	CtrlNext.voc	next
+nl-NL	ovos-media-classifier	CtrlNext.voc	skip
+nl-NL	ovos-media-classifier	CtrlNext.voc	overslaan
+nl-NL	ovos-media-classifier	CtrlNext.voc	sla over
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende film
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende liedje
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende media
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende nummer
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende track
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende video
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgende zender
+nl-NL	ovos-media-classifier	CtrlNext.voc	volgend kanaal
 da-DK	ovos-media-classifier	CtrlOpen.voc	åbn
 da-DK	ovos-media-classifier	CtrlOpen.voc	start
 da-DK	ovos-media-classifier	CtrlOpen.voc	vis mig afspilleren
@@ -369655,6 +369671,22 @@ en-US	ovos-media-classifier	CtrlPrev.voc	go back
 en-US	ovos-media-classifier	CtrlPrev.voc	back a track
 en-US	ovos-media-classifier	CtrlPrev.voc	back a song
 en-US	ovos-media-classifier	CtrlPrev.voc	go back a track
+nl-NL	ovos-media-classifier	CtrlPrev.voc	previous
+nl-NL	ovos-media-classifier	CtrlPrev.voc	go back
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorig film
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige film
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige lied
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorig liedje
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige liedje
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige media
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorig nummer
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige nummer
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorig track
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige track
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorig video
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige video
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorige zender
+nl-NL	ovos-media-classifier	CtrlPrev.voc	vorig kanaal
 da-DK	ovos-media-classifier	CtrlRepeat.voc	gentag
 da-DK	ovos-media-classifier	CtrlRepeat.voc	loop
 da-DK	ovos-media-classifier	CtrlRepeat.voc	afspil igen
@@ -429851,6 +429883,40 @@ pt-PT	ovos-media-classifier	prev.intent	volta atrás melodia
 pt-PT	ovos-media-classifier	prev.intent	volta atrás música
 pt-PT	ovos-media-classifier	prev.intent	volta atrás som
 pt-PT	ovos-media-classifier	prev.intent	vídeo anterior
+ca-ES	ovos-media-classifier	question_which.voc	quin
+ca-ES	ovos-media-classifier	question_which.voc	quina
+ca-ES	ovos-media-classifier	question_which.voc	quins
+ca-ES	ovos-media-classifier	question_which.voc	quines
+da-DK	ovos-media-classifier	question_which.voc	hvilken
+da-DK	ovos-media-classifier	question_which.voc	hvilket
+da-DK	ovos-media-classifier	question_which.voc	hvilke
+de-DE	ovos-media-classifier	question_which.voc	welcher
+de-DE	ovos-media-classifier	question_which.voc	welche
+de-DE	ovos-media-classifier	question_which.voc	welches
+de-DE	ovos-media-classifier	question_which.voc	welchen
+de-DE	ovos-media-classifier	question_which.voc	welchem
+en-US	ovos-media-classifier	question_which.voc	which
+en-US	ovos-media-classifier	question_which.voc	what
+es-ES	ovos-media-classifier	question_which.voc	qué
+es-ES	ovos-media-classifier	question_which.voc	cuál
+es-ES	ovos-media-classifier	question_which.voc	cuáles
+fr-FR	ovos-media-classifier	question_which.voc	quel
+fr-FR	ovos-media-classifier	question_which.voc	quelle
+fr-FR	ovos-media-classifier	question_which.voc	quels
+fr-FR	ovos-media-classifier	question_which.voc	quelles
+gl-ES	ovos-media-classifier	question_which.voc	que
+gl-ES	ovos-media-classifier	question_which.voc	cal
+it-IT	ovos-media-classifier	question_which.voc	che
+it-IT	ovos-media-classifier	question_which.voc	quale
+it-IT	ovos-media-classifier	question_which.voc	quali
+nl-NL	ovos-media-classifier	question_which.voc	welk
+nl-NL	ovos-media-classifier	question_which.voc	welke
+pt-BR	ovos-media-classifier	question_which.voc	que
+pt-BR	ovos-media-classifier	question_which.voc	qual
+pt-BR	ovos-media-classifier	question_which.voc	quais
+pt-PT	ovos-media-classifier	question_which.voc	que
+pt-PT	ovos-media-classifier	question_which.voc	qual
+pt-PT	ovos-media-classifier	question_which.voc	quais
 da-DK	ovos-media-classifier	radio.intent	<lead_tune> {radio_station}
 da-DK	ovos-media-classifier	radio.intent	<lead_tune> {radio_station} for mig
 da-DK	ovos-media-classifier	radio.intent	<lead_tune> {radio_station} lige nu
