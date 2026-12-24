@@ -1,96 +1,55 @@
 # OVOS Localize
 
-GitHub-native localization platform for [OpenVoiceOS](https://openvoiceos.org) skills. Replaces GitLocalize with a purpose-built tool that understands OVOS locale file types.
+<!-- agent-hint
+covers: purpose, CLI install, quick start, documentation links, credits
+source: pyproject.toml, index.html, ovos_localize/cli/validate.py
+generated: false
+verify: python3 docs/check_examples.py
+see: docs/index.md, AGENTS.md
+-->
 
-<img width="1075" height="947" alt="image" src="https://github.com/user-attachments/assets/fcc2b947-0d07-4775-b905-038b9d8236f9" />
+OVOS Localize is a translation site for the resource files of [OpenVoiceOS](https://openvoiceos.org) skills. A translator edits a file in the browser. A GitHub Actions workflow turns the submission into a pull request on the skill repository.
 
-## What it does
+The site is at <https://openvoiceos.github.io/ovos-localize/>.
 
-- **Scans** 50+ OVOS skill repos for locale files (.intent, .voc, .dialog, .entity, .rx, .value, skill.json)
-- **Analyzes** skill Python source via AST to extract handler context (which function uses each file, what slots mean, what dialog it triggers)
-- **Validates** translations with 15 rules (slot preservation, regex compilation, lexical diversity, variant count)
-- **Serves** a static SPA on GitHub Pages where translators can browse, edit, preview, auto-translate, and submit translations as PRs
-- **Exports** coverage stats and a unified intent dataset (TSV) for ML training
+<img width="1075" height="947" alt="The OVOS Localize site" src="https://github.com/user-attachments/assets/fcc2b947-0d07-4775-b905-038b9d8236f9" />
 
-## For translators
+The repository holds:
 
-Visit the live site, pick your languages, and start translating. The editor shows:
+- the site, `index.html`, a static page that GitHub Pages serves
+- the data build in `scripts/`, which writes the JSON files in `data/`
+- the workflows that build the data and open the pull requests
+- the `ovos_localize` Python package and its command line tools
 
-- English source on the left
-- Editable translation in the center (with live bracket expansion preview)
-- Skill code context on the right (the actual Python function that uses each file)
+## Install
 
-Translations are submitted as pull requests via a GitHub Action bot.
+```bash
+uv pip install --prerelease=allow ovos-localize
+```
 
-## Architecture
-
-Fully GitHub-native. No server, no database, no Docker.
-
-| Component | Purpose |
-|-----------|---------|
-| `scripts/generate_data.py` | Daily cron clones skills, scans, outputs JSON to `data/` |
-| `index.html` | Static SPA (Tailwind + vanilla JS) served via GitHub Pages |
-| `.github/workflows/update_data.yml` | Daily data refresh + auto-commit |
-| `.github/workflows/submit_translation.yml` | Bot creates PRs from translator submissions |
-| `ovos-localize-cli` | Standalone CLI for CI validation |
+PyPI holds only prereleases of this package, so the command needs `--prerelease=allow`.
 
 ## Quick start
 
+Validate the resource files of a skill repository:
+
 ```bash
-# Install
-pip install ovos-localize
-
-# Validate a skill's locale files
-ovos-localize-cli --repo /path/to/skill --report-format text
-
-# Generate data locally
-pip install -e ".[dev]"
-python scripts/generate_data.py
-python -m http.server 8000
+ovos-localize-cli --repo /path/to/skill
 ```
 
-## Data outputs
-
-| File | Contents |
-|------|----------|
-| `data/repos.json` | Skill index |
-| `data/coverage.json` | Language x skill coverage matrix with display names |
-| `data/stats.json` | Per-language, per-filetype aggregate metrics |
-| `data/validation.json` | Aggregated validation results |
-| `data/skills/{id}.json` | Per-skill detail (entries, context cards, handler source, edit URLs) |
-| `data/dataset.tsv` | Unified intent/dialog/voc dataset for ML training |
-| `data/datasets/` | JSONL training corpora, one file per language and task (see [docs/index.md](docs/index.md#open-data-ml-datasets)) |
-
-The intents corpus for training and evaluating intent models is published daily
-to the `localize-daily` branch of
-[`OpenVoiceOS/ovos-intents`](https://huggingface.co/datasets/OpenVoiceOS/ovos-intents/tree/localize-daily):
-the skills' `.intent` lines expanded and slot-filled as the train split, their
-end-to-end golden utterances as the test split, labelled `<skill_id>:<intent_name>`.
-The dataset's `main` branch is built by ovos-m2v-pipeline and is not written from here.
-The export also writes a flat CSV of the same intents from the same read of
-`data/skills/`, and it fails when the two disagree on the set of intents. A third dataset,
-[`OpenVoiceOS/ovos-localize-intents-translated`](https://huggingface.co/datasets/OpenVoiceOS/ovos-localize-intents-translated),
-fills the intents a language has no human translation for with machine
-translation from `scripts/fill_intents_translated.py`. It is training data,
-not an official translation.
-
-## CI integration
-
-Add to any skill repo:
-
-```yaml
-jobs:
-  validate:
-    uses: OpenVoiceOS/gh-automations/.github/workflows/validate-translations.yml@dev
-```
+The command exits with code 1 when a file has an error.
 
 ## Documentation
 
-- [docs/index.md](docs/index.md) — Architecture and module reference
-- [docs/local-development.md](docs/local-development.md) — Local development guide
-- [docs/deployment.md](docs/deployment.md) — GitHub Pages + Actions setup
-
----
+| Page | Content |
+|---|---|
+| [Documentation index](docs/index.md) | How the parts connect, and all pages |
+| [Translate in the browser](docs/translating.md) | Editor, submission, languages, machine translation |
+| [Command line tools](docs/cli.md) | Commands, exit codes, validation rules, CI step |
+| [Data and datasets](docs/data.md) | Data build, output files, training datasets |
+| [Deployment](docs/deployment.md) | GitHub Pages, GitHub App, workflows |
+| [Local development](docs/local-development.md) | Tests, lint, local site |
+| [OVOS technical manual](https://openvoiceos.github.io/beta-technical-manual/ovos-localize-tutorial/) | Guide for translators |
 
 ## Credits
 
@@ -105,8 +64,6 @@ European Commission's [Next Generation Internet](https://ngi.eu) programme, unde
 the aegis of [DG Communications Networks, Content and Technology](https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/communications-networks-content-and-technology_en)
 under grant agreement No [101135429](https://cordis.europa.eu/project/id/101135429).
 
----
-
 ## License
 
-Apache 2.0 — see [LICENSE](LICENSE).
+Apache 2.0. See [LICENSE](LICENSE).

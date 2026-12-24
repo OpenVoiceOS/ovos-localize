@@ -1,127 +1,88 @@
 # Deployment
 
-OVOS Localize runs entirely on GitHub Pages + GitHub Actions. No external server needed.
+<!-- agent-hint
+covers: GitHub Pages, GitHub App, secrets, workflows, branch sweep
+source: .github/workflows/, .github/scripts/, config/app_orgs.txt, ovos_localize/cli/sweep_submission_branches.py
+generated: false
+verify: python3 docs/check_examples.py
+see: data.md, cli.md
+-->
 
-## Setup
+The site and the automation run on GitHub Pages and GitHub Actions. There is no server and no database.
 
-### 1. Enable GitHub Pages
+## GitHub Pages
 
-In the repo settings → Pages → Source: deploy from `dev` branch, root `/`.
+In the repository settings, open **Pages** and deploy from the `dev` branch, root `/`. Pages serves `index.html` and `data/`.
 
-The SPA (`index.html`) and data files (`data/`) are served directly.
+## GitHub App
 
-### 2. Create a GitHub App
+A GitHub App opens the pull requests on the skill repositories. To create it:
 
-Translation submissions work via a GitHub Action that creates PRs on skill repos. This uses a **GitHub App** (not a personal token) so PRs come from a bot identity.
+1. Open the organization settings, then **Developer settings** and **GitHub Apps**.
+2. Create an App with no webhook.
+3. Give it read and write access to **Contents** and **Pull requests**.
+4. Generate a private key.
+5. Install the App on every organization in [`config/app_orgs.txt`](../config/app_orgs.txt).
 
-**Create the App:**
-1. Go to **github.com/organizations/OpenVoiceOS/settings/apps/new**
-2. Fill in:
-   - **Name**: `ovos-localize`
-   - **Homepage URL**: `https://openvoiceos.github.io/ovos-localize/`
-   - **Webhook**: uncheck "Active" (not needed)
-3. **Permissions → Repository permissions**:
-   - **Contents**: Read and write (to create branches and commit files)
-   - **Pull requests**: Read and write (to open PRs)
-4. **Where can this app be installed?**: "Only on this account"
-5. Click **Create GitHub App**
-6. Note the **App ID** shown on the settings page
+A repository outside those organizations cannot receive translations.
 
-**Generate a private key:**
-1. On the App settings page, scroll to "Private keys"
-2. Click **Generate a private key** — downloads a `.pem` file
+## Secrets and variables
 
-**Install the App:**
-1. Go to the App's page → **Install App**
-2. Select the **OpenVoiceOS** organization
-3. Choose **All repositories** (the bot needs access to any skill repo)
-4. Click **Install**
+Set these in the settings of the `ovos-localize` repository.
 
-**Add to the ovos-localize repo:**
-1. Settings → **Variables → Actions** → New variable:
-   - Name: `LOCALIZE_APP_ID`, Value: the App ID from step 6
-2. Settings → **Secrets → Actions** → New secret:
-   - Name: `LOCALIZE_APP_PRIVATE_KEY`, Value: paste the entire contents of the `.pem` file
+| Name | Type | Purpose |
+|---|---|---|
+| `LOCALIZE_APP_ID` | variable | App ID |
+| `LOCALIZE_APP_PRIVATE_KEY` | secret | private key of the App |
+| `HF_TOKEN` | secret | write access to `OpenVoiceOS/ovos-intents` |
 
-### 3. How it works
+The release workflow also uses `PYPI_TOKEN` and `MATRIX_TOKEN`.
 
-```
-User (browser)                    GitHub
-──────────────                    ──────
-1. Edit translation
-2. Click "Submit"
-3. Opens pre-filled           ──→  User clicks "Submit new issue"
-   github.com/.../issues/new       (just needs a GitHub account)
-                                      │
-                                      ▼
-                                 issues: opened event triggers
-                                 submit_translation.yml:
-                                 ├── Parses issue body (metadata + content)
-                                 ├── actions/create-github-app-token
-                                 │   generates a short-lived token
-                                 │   scoped to the target skill repo
-                                 ├── Checks out target skill repo
-                                 ├── Creates translate/{lang}/{file} branch
-                                 ├── Commits as ovos-localize[bot]
-                                 ├── Opens PR to dev branch
-                                 └── Closes the issue with a PR link
+## Workflows
+
+| Workflow | Runs | Work |
+|---|---|---|
+| `update_data.yml` | `0 2 * * *`, by hand, and on a push that changes `skills.txt`, `scripts/` or `ovos_localize/` | builds `data/` and publishes the corpus |
+| `poll_merged_fixes.yml` | `*/30 * * * *` and by hand | starts a data build after a translation or rename pull request merges in OpenVoiceOS |
+| `submit_translation.yml` | on a translation issue, and by hand | opens the pull request for a submission |
+| `add_skill.yml` | on an add-skill issue | adds a repository to `skills.txt` |
+| `enable_new_language.yml` | on a new-language issue and on its merge | adds a language and starts a data build |
+| `fix_lang_code.yml` | on a fix-lang-code issue | renames language directories without a region |
+| `sweep_submission_branches.yml` | `17 4 * * *` and by hand | deletes finished `translate/` branches |
+| `unit_tests.yml` | pushes and pull requests to `dev` | tests and lint |
+| `e2e.yml` | pull requests that change the site | browser tests |
+| `release_workflow.yml` | merged pull requests to `dev` | publishes a prerelease to PyPI |
+| `release-preview.yml` | pull requests | shows the release notes |
+| `publish_stable.yml` | pushes to `master` and by hand | publishes a stable release |
+
+The cron times are in UTC. The release workflow does not propose stable releases.
+
+## Submissions
+
+To process a translation issue again, run the workflow with its number:
+
+```bash
+gh workflow run submit_translation.yml -f issues=123
 ```
 
-**Key properties:**
-- **Zero auth for users** — submission opens a GitHub Issue (users only need a GitHub account)
-- The workflow triggers on `issues: opened` with the `translation` label
-- The GitHub App token is **short-lived** (1 hour) and scoped to the single target repo
-- PRs appear as authored by `ovos-localize[bot]` — not tied to any personal account
-- The issue is auto-closed with a link to the created PR
+The value `ALL` processes every open translation issue. The workflow commits as `ovos-localize[bot]` and opens the pull request against the branch of the submission, or against the default branch when that branch does not exist. The App token is scoped to the target repository.
 
-### 4. Daily data refresh
+## Branch sweep
 
-`update_data.yml` runs daily at 02:00 UTC:
-- Clones all repos in `skills.txt`
-- Scans locale files, runs AST analysis + validation
-- Commits updated JSON to `data/`
-- GitHub Pages auto-deploys
+`submit_translation.yml` pushes a `translate/` branch and ends before the pull request merges. The sweep deletes the branch after the pull request merges or closes. It keeps a branch with an open pull request. It also keeps a branch without a pull request, because that branch can hold the only copy of a translation.
 
-### 5. Submission branch cleanup
+A run that you start by hand only reports, unless you set `apply`:
 
-`sweep_submission_branches.yml` runs daily at 04:17 UTC and deletes the
-`translate/` branches that have nothing left to deliver.
-
-`submit_translation.yml` cannot do this itself. It pushes the branch, opens the
-pull request and ends. The merge happens later, in the target repository, when a
-maintainer gets to it. By then no run of the submit workflow is alive to delete
-the head ref.
-
-The sweep reads the pull request each branch opened, by head ref, and deletes
-the branch once that pull request is merged or closed. Two kinds of branch keep
-their ref. One is a branch whose pull request is still open. The other is a
-branch that never got a pull request, which happens when a run fails between the
-push and the `gh pr create`: that commit is the only copy of the translation
-inside the repository, so the ref stays until someone looks at it.
-
-Deleting a ref loses no translation. A merged submission is on the base branch,
-and a closed one keeps its commits on its own pull request page, which also
-offers to restore the branch.
-
-A dispatched run reports and deletes nothing unless `apply` is set, so the list
-can be read first:
-
-```
+```bash
 gh workflow run sweep_submission_branches.yml
 ```
 
-The same sweep runs from a clone against any repository the caller can read:
+The scheduled run deletes. To sweep one repository from a clone:
 
-```
+```bash
 ovos-localize-sweep-branches --owner OpenVoiceOS ovos-skill-alerts
 ```
 
-It ends with the counts: how many submission branches it found, how many are
-finished, and how many it deleted.
+---
 
-### 6. Summary of secrets/variables
-
-| Name | Type | Where | Purpose |
-|------|------|-------|---------|
-| `LOCALIZE_APP_ID` | Variable | ovos-localize repo | GitHub App ID |
-| `LOCALIZE_APP_PRIVATE_KEY` | Secret | ovos-localize repo | GitHub App private key (.pem) |
+[← Data and datasets](data.md) · [Home](index.md) · [Next →](local-development.md)
