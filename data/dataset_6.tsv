@@ -265850,6 +265850,9 @@ de-DE	ovos-ocp-pipeline-plugin	load_game.intent	öffne den letzten gespeicherte 
 de-DE	ovos-ocp-pipeline-plugin	load_game.intent	öffne den letzten gespeicherte spielstand
 de-DE	ovos-ocp-pipeline-plugin	load_game.intent	öffne den letzten gespeicherten spiel
 de-DE	ovos-ocp-pipeline-plugin	load_game.intent	öffne den letzten gespeicherten spielstand
+de-DE	ovos-ocp-pipeline-plugin	load_game.intent	spiel laden
+de-DE	ovos-ocp-pipeline-plugin	load_game.intent	spiel starten
+de-DE	ovos-ocp-pipeline-plugin	load_game.intent	spiel öffnen
 en-US	ovos-ocp-pipeline-plugin	load_game.intent	load
 en-US	ovos-ocp-pipeline-plugin	load_game.intent	load game
 en-US	ovos-ocp-pipeline-plugin	load_game.intent	load last game
@@ -266156,6 +266159,9 @@ de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	stoppen
 de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	stopp
 de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	stop
 de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	höre auf damit
+de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	spiel beenden
+de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	spiel stoppen
+de-DE	ovos-ocp-pipeline-plugin	media_stop.intent	spiel schließen
 en-US	ovos-ocp-pipeline-plugin	media_stop.intent	stop
 en-US	ovos-ocp-pipeline-plugin	media_stop.intent	stop everything
 en-US	ovos-ocp-pipeline-plugin	media_stop.intent	stop media
@@ -268135,6 +268141,9 @@ de-DE	ovos-ocp-pipeline-plugin	next.intent	überspringen medien
 de-DE	ovos-ocp-pipeline-plugin	next.intent	überspringen musik
 de-DE	ovos-ocp-pipeline-plugin	next.intent	überspringen track
 de-DE	ovos-ocp-pipeline-plugin	next.intent	überspringen video
+de-DE	ovos-ocp-pipeline-plugin	next.intent	spiel das nächste
+de-DE	ovos-ocp-pipeline-plugin	next.intent	spiel nächstes lied
+de-DE	ovos-ocp-pipeline-plugin	next.intent	spiel nächsten titel
 en-US	ovos-ocp-pipeline-plugin	next.intent	go to next movie
 en-US	ovos-ocp-pipeline-plugin	next.intent	go to next music
 en-US	ovos-ocp-pipeline-plugin	next.intent	go to next song
@@ -268217,6 +268226,10 @@ es-ES	ovos-ocp-pipeline-plugin	next.intent	siguiente música
 es-ES	ovos-ocp-pipeline-plugin	next.intent	siguiente película
 es-ES	ovos-ocp-pipeline-plugin	next.intent	siguiente pista
 es-ES	ovos-ocp-pipeline-plugin	next.intent	siguiente vídeo
+es-ES	ovos-ocp-pipeline-plugin	next.intent	reproduce la siguiente canción
+es-ES	ovos-ocp-pipeline-plugin	next.intent	reproduce siguiente canción
+es-ES	ovos-ocp-pipeline-plugin	next.intent	reproduce la siguiente pista
+es-ES	ovos-ocp-pipeline-plugin	next.intent	reproduce siguiente
 eu-ES	ovos-ocp-pipeline-plugin	next.intent	erreproduzitu hurrengo abestia
 eu-ES	ovos-ocp-pipeline-plugin	next.intent	erreproduzitu hurrengo bideoa
 eu-ES	ovos-ocp-pipeline-plugin	next.intent	erreproduzitu hurrengo ikus-entzunezkoa
@@ -276854,6 +276867,8 @@ de-DE	ovos-ocp-pipeline-plugin	pause.intent	pause musik
 de-DE	ovos-ocp-pipeline-plugin	pause.intent	pause titel
 de-DE	ovos-ocp-pipeline-plugin	pause.intent	pause video
 de-DE	ovos-ocp-pipeline-plugin	pause.intent	pause wiedergabe
+de-DE	ovos-ocp-pipeline-plugin	pause.intent	spiel pausieren
+de-DE	ovos-ocp-pipeline-plugin	pause.intent	spiel anhalten
 en-US	ovos-ocp-pipeline-plugin	pause.intent	pause
 en-US	ovos-ocp-pipeline-plugin	pause.intent	pause game
 en-US	ovos-ocp-pipeline-plugin	pause.intent	pause media
@@ -277037,10 +277052,12 @@ da-DK	ovos-ocp-pipeline-plugin	play.intent	spil {query}
 da-DK	ovos-ocp-pipeline-plugin	play.intent	start {query}
 de-DE	ovos-ocp-pipeline-plugin	play.intent	spiele {query}
 de-DE	ovos-ocp-pipeline-plugin	play.intent	starte {query}
+de-DE	ovos-ocp-pipeline-plugin	play.intent	spiel {query}
 en-US	ovos-ocp-pipeline-plugin	play.intent	play {query}
 en-US	ovos-ocp-pipeline-plugin	play.intent	start {query}
 es-ES	ovos-ocp-pipeline-plugin	play.intent	iniciar {query}
 es-ES	ovos-ocp-pipeline-plugin	play.intent	reproducir {query}
+es-ES	ovos-ocp-pipeline-plugin	play.intent	reproduce {query}
 eu-ES	ovos-ocp-pipeline-plugin	play.intent	erreproduzitu {query}
 eu-ES	ovos-ocp-pipeline-plugin	play.intent	hasi {query}
 fr-FR	ovos-ocp-pipeline-plugin	play.intent	démarre {query}
@@ -282001,6 +282018,54 @@ pt-PT	ovos-ocp-pipeline-plugin	play_favorites.intent	tocar os meus sons preferid
 pt-PT	ovos-ocp-pipeline-plugin	play_favorites.intent	tocar sons favorito
 pt-PT	ovos-ocp-pipeline-plugin	play_favorites.intent	tocar sons preferida
 pt-PT	ovos-ocp-pipeline-plugin	play_favorites.intent	tocar sons que gosto
+de-DE	ovos-ocp-pipeline-plugin	play_imperative.voc	spiel
+es-ES	ovos-ocp-pipeline-plugin	play_imperative.voc	reproduce
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel weiter
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel ab
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel fortsetzen
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel pausieren
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel anhalten
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel stoppen
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel beenden
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel schließen
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel öffnen
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel starten
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel neu starten
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel laden
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel speichern
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel wiederholen
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel wechseln
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiele weiter
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel das nächste
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel nächstes lied
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel nächsten titel
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel vorheriges lied
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiel vorherigen titel
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiele das nächste
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiele nächstes lied
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiele nächsten titel
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiele vorheriges lied
+de-DE	ovos-ocp-pipeline-plugin	player_control.voc	spiele vorherigen titel
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce siguiente
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce siguiente canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce la siguiente canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce siguiente pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce la siguiente pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce anterior
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce anterior canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce la anterior canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce anterior pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproduce la anterior pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir siguiente
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir siguiente canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir la siguiente canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir siguiente pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir la siguiente pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir anterior
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir anterior canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir la anterior canción
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir anterior pista
+es-ES	ovos-ocp-pipeline-plugin	player_control.voc	reproducir la anterior pista
 ca-ES	ovos-ocp-pipeline-plugin	prev.intent	anterior
 ca-ES	ovos-ocp-pipeline-plugin	prev.intent	arrere
 ca-ES	ovos-ocp-pipeline-plugin	prev.intent	cançó
@@ -283401,6 +283466,8 @@ de-DE	ovos-ocp-pipeline-plugin	prev.intent	vorheriges musik
 de-DE	ovos-ocp-pipeline-plugin	prev.intent	vorheriges titel
 de-DE	ovos-ocp-pipeline-plugin	prev.intent	vorheriges track
 de-DE	ovos-ocp-pipeline-plugin	prev.intent	vorheriges video
+de-DE	ovos-ocp-pipeline-plugin	prev.intent	spiel vorheriges lied
+de-DE	ovos-ocp-pipeline-plugin	prev.intent	spiel vorherigen titel
 en-US	ovos-ocp-pipeline-plugin	prev.intent	go back
 en-US	ovos-ocp-pipeline-plugin	prev.intent	go back one media
 en-US	ovos-ocp-pipeline-plugin	prev.intent	go back one music
@@ -283482,6 +283549,10 @@ es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproducir la anterior película
 es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproducir la anterior pista
 es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproducir la anterior vídeo
 es-ES	ovos-ocp-pipeline-plugin	prev.intent	volver
+es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproduce la anterior canción
+es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproduce anterior canción
+es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproduce la anterior pista
+es-ES	ovos-ocp-pipeline-plugin	prev.intent	reproduce anterior
 eu-ES	ovos-ocp-pipeline-plugin	prev.intent	aurreko abestia
 eu-ES	ovos-ocp-pipeline-plugin	prev.intent	aurreko bideoa
 eu-ES	ovos-ocp-pipeline-plugin	prev.intent	aurreko doinua
@@ -284787,13 +284858,11 @@ ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	una mica més fort
 ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	una mica més forta
 ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	una mica més tranquil
 ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	una mica més tranquil·la
-ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	alt
-ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	alta
-ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	baix
-ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	baixa
 ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	anterior
 ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	següent
 ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	en pausa
+ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	al màxim
+ca-ES	ovos-ocp-pipeline-plugin	put_control.voc	al mínim
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	menos alta
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	menos alto
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	menos baja
@@ -284822,13 +284891,12 @@ es-ES	ovos-ocp-pipeline-plugin	put_control.voc	un poco más bajo
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	un poco más fuerte
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	un poco más silenciosa
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	un poco más silencioso
-es-ES	ovos-ocp-pipeline-plugin	put_control.voc	alta
-es-ES	ovos-ocp-pipeline-plugin	put_control.voc	alto
-es-ES	ovos-ocp-pipeline-plugin	put_control.voc	baja
-es-ES	ovos-ocp-pipeline-plugin	put_control.voc	bajo
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	anterior
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	siguiente
 es-ES	ovos-ocp-pipeline-plugin	put_control.voc	en pausa
+es-ES	ovos-ocp-pipeline-plugin	put_control.voc	al máximo
+es-ES	ovos-ocp-pipeline-plugin	put_control.voc	al mínimo
+es-ES	ovos-ocp-pipeline-plugin	put_control.voc	a tope
 eu-ES	ovos-ocp-pipeline-plugin	put_control.voc	ozenago
 eu-ES	ovos-ocp-pipeline-plugin	put_control.voc	ez hain ozen
 eu-ES	ovos-ocp-pipeline-plugin	put_control.voc	aurreko
@@ -284867,7 +284935,6 @@ fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	un peu plus haut
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	un peu plus haute
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	un peu plus silencieuse
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	un peu plus silencieux
-fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	fort
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	prochain
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	prochaine
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	précédent
@@ -284875,6 +284942,9 @@ fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	précédente
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	suivant
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	suivante
 fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	en pause
+fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	au maximum
+fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	au minimum
+fr-FR	ovos-ocp-pipeline-plugin	put_control.voc	en sourdine
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	menos alta
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	menos alto
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	menos baixa
@@ -284903,13 +284973,11 @@ gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	un pouco máis baixo
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	un pouco máis forte
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	un pouco máis silenciosa
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	un pouco máis silencioso
-gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	alta
-gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	alto
-gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	baixa
-gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	baixo
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	anterior
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	seguinte
 gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	en pausa
+gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	ao máximo
+gl-ES	ovos-ocp-pipeline-plugin	put_control.voc	ao mínimo
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	meno alta
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	meno alto
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	meno bassa
@@ -284934,16 +285002,14 @@ it-IT	ovos-ocp-pipeline-plugin	put_control.voc	un po' più bassa
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	un po' più basso
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	un po' più forte
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	un po' più piano
-it-IT	ovos-ocp-pipeline-plugin	put_control.voc	alta
-it-IT	ovos-ocp-pipeline-plugin	put_control.voc	alto
-it-IT	ovos-ocp-pipeline-plugin	put_control.voc	bassa
-it-IT	ovos-ocp-pipeline-plugin	put_control.voc	basso
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	precedente
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	prossima
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	prossimo
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	successiva
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	successivo
 it-IT	ovos-ocp-pipeline-plugin	put_control.voc	in pausa
+it-IT	ovos-ocp-pipeline-plugin	put_control.voc	al massimo
+it-IT	ovos-ocp-pipeline-plugin	put_control.voc	al minimo
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	mais alta
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	mais alto
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	mais baixa
@@ -284976,16 +285042,13 @@ pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos barulhenta
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos barulhento
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos silenciosa
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos silencioso
-pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	alta
-pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	alto
-pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	baixa
-pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	baixinho
-pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	baixo
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	anterior
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	próxima
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	próximo
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	seguinte
 pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	em pausa
+pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	no máximo
+pt-BR	ovos-ocp-pipeline-plugin	put_control.voc	no mínimo
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	mais alta
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	mais alto
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	mais baixa
@@ -285002,16 +285065,40 @@ pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos alta
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos alto
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos baixa
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	um pouco menos baixo
-pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	alta
-pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	alto
-pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	baixa
-pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	baixinho
-pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	baixo
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	anterior
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	próxima
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	próximo
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	seguinte
 pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	em pausa
+pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	no máximo
+pt-PT	ovos-ocp-pipeline-plugin	put_control.voc	no mínimo
+ca-ES	ovos-ocp-pipeline-plugin	put_level.voc	alt
+ca-ES	ovos-ocp-pipeline-plugin	put_level.voc	alta
+ca-ES	ovos-ocp-pipeline-plugin	put_level.voc	baix
+ca-ES	ovos-ocp-pipeline-plugin	put_level.voc	baixa
+es-ES	ovos-ocp-pipeline-plugin	put_level.voc	alta
+es-ES	ovos-ocp-pipeline-plugin	put_level.voc	alto
+es-ES	ovos-ocp-pipeline-plugin	put_level.voc	baja
+es-ES	ovos-ocp-pipeline-plugin	put_level.voc	bajo
+fr-FR	ovos-ocp-pipeline-plugin	put_level.voc	fort
+gl-ES	ovos-ocp-pipeline-plugin	put_level.voc	alta
+gl-ES	ovos-ocp-pipeline-plugin	put_level.voc	alto
+gl-ES	ovos-ocp-pipeline-plugin	put_level.voc	baixa
+gl-ES	ovos-ocp-pipeline-plugin	put_level.voc	baixo
+it-IT	ovos-ocp-pipeline-plugin	put_level.voc	alta
+it-IT	ovos-ocp-pipeline-plugin	put_level.voc	alto
+it-IT	ovos-ocp-pipeline-plugin	put_level.voc	bassa
+it-IT	ovos-ocp-pipeline-plugin	put_level.voc	basso
+pt-BR	ovos-ocp-pipeline-plugin	put_level.voc	alta
+pt-BR	ovos-ocp-pipeline-plugin	put_level.voc	alto
+pt-BR	ovos-ocp-pipeline-plugin	put_level.voc	baixa
+pt-BR	ovos-ocp-pipeline-plugin	put_level.voc	baixinho
+pt-BR	ovos-ocp-pipeline-plugin	put_level.voc	baixo
+pt-PT	ovos-ocp-pipeline-plugin	put_level.voc	alta
+pt-PT	ovos-ocp-pipeline-plugin	put_level.voc	alto
+pt-PT	ovos-ocp-pipeline-plugin	put_level.voc	baixa
+pt-PT	ovos-ocp-pipeline-plugin	put_level.voc	baixinho
+pt-PT	ovos-ocp-pipeline-plugin	put_level.voc	baixo
 ca-ES	ovos-ocp-pipeline-plugin	put_link.voc	el
 ca-ES	ovos-ocp-pipeline-plugin	put_link.voc	els
 ca-ES	ovos-ocp-pipeline-plugin	put_link.voc	la
@@ -298688,6 +298775,26 @@ pt-PT	ovos-ocp-pipeline-plugin	read.intent	lê-me {query}
 pt-PT	ovos-ocp-pipeline-plugin	read.intent	lê-me {query} audiobook
 pt-PT	ovos-ocp-pipeline-plugin	read.intent	lê-me {query} história
 pt-PT	ovos-ocp-pipeline-plugin	read.intent	lê-me {query} livro
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	bitte
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	jetzt
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	dann
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	nun
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	mal
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	also
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	und
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	hey
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	ok
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	okay
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	los
+de-DE	ovos-ocp-pipeline-plugin	request_opening.voc	komm
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	por favor
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	ahora
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	entonces
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	oye
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	vale
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	venga
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	ok
+es-ES	ovos-ocp-pipeline-plugin	request_opening.voc	y
 ca-ES	ovos-ocp-pipeline-plugin	resume.intent	continua amb el cançó
 ca-ES	ovos-ocp-pipeline-plugin	resume.intent	continua amb el joc
 ca-ES	ovos-ocp-pipeline-plugin	resume.intent	continua amb el mèdia
@@ -299036,6 +299143,11 @@ de-DE	ovos-ocp-pipeline-plugin	resume.intent	wiedergabe neu starten
 de-DE	ovos-ocp-pipeline-plugin	resume.intent	fortsetzen
 de-DE	ovos-ocp-pipeline-plugin	resume.intent	spiele
 de-DE	ovos-ocp-pipeline-plugin	resume.intent	weiter
+de-DE	ovos-ocp-pipeline-plugin	resume.intent	spiel weiter
+de-DE	ovos-ocp-pipeline-plugin	resume.intent	spiel ab
+de-DE	ovos-ocp-pipeline-plugin	resume.intent	spiele weiter
+de-DE	ovos-ocp-pipeline-plugin	resume.intent	spiel fortsetzen
+de-DE	ovos-ocp-pipeline-plugin	resume.intent	spiel neu starten
 en-US	ovos-ocp-pipeline-plugin	resume.intent	continue game
 en-US	ovos-ocp-pipeline-plugin	resume.intent	continue media
 en-US	ovos-ocp-pipeline-plugin	resume.intent	continue music
@@ -299538,6 +299650,7 @@ de-DE	ovos-ocp-pipeline-plugin	save_game.intent	speichere das spielstand
 de-DE	ovos-ocp-pipeline-plugin	save_game.intent	speichere den spiel
 de-DE	ovos-ocp-pipeline-plugin	save_game.intent	speichere den spielstand
 de-DE	ovos-ocp-pipeline-plugin	save_game.intent	speichern/sichern
+de-DE	ovos-ocp-pipeline-plugin	save_game.intent	spiel speichern
 en-US	ovos-ocp-pipeline-plugin	save_game.intent	save
 en-US	ovos-ocp-pipeline-plugin	save_game.intent	save game
 en-US	ovos-ocp-pipeline-plugin	save_game.intent	save the game
@@ -299560,6 +299673,14 @@ pt-PT	ovos-ocp-pipeline-plugin	save_game.intent	guardar jogo
 pt-PT	ovos-ocp-pipeline-plugin	save_game.intent	guardar o jogo
 pt-PT	ovos-ocp-pipeline-plugin	save_game.intent	salvar jogo
 pt-PT	ovos-ocp-pipeline-plugin	save_game.intent	salvar o jogo
+ca-ES	ovos-ocp-pipeline-plugin	service_link.voc	a
+es-ES	ovos-ocp-pipeline-plugin	service_link.voc	en
+fr-FR	ovos-ocp-pipeline-plugin	service_link.voc	dans
+fr-FR	ovos-ocp-pipeline-plugin	service_link.voc	sur
+gl-ES	ovos-ocp-pipeline-plugin	service_link.voc	en
+it-IT	ovos-ocp-pipeline-plugin	service_link.voc	su
+pt-BR	ovos-ocp-pipeline-plugin	service_link.voc	no
+pt-PT	ovos-ocp-pipeline-plugin	service_link.voc	no
 ca-ES	ovos-ocp-pipeline-plugin	video_only.voc	no emetis amb àudio
 ca-ES	ovos-ocp-pipeline-plugin	video_only.voc	no reprodueixis amb àudio
 ca-ES	ovos-ocp-pipeline-plugin	video_only.voc	només vídeo
@@ -299616,6 +299737,14 @@ pt-PT	ovos-ocp-pipeline-plugin	video_only.voc	sem reprodutor de áudio
 pt-PT	ovos-ocp-pipeline-plugin	video_only.voc	sem forçar áudio
 pt-PT	ovos-ocp-pipeline-plugin	video_only.voc	sem o reprodutor de áudio
 pt-PT	ovos-ocp-pipeline-plugin	video_only.voc	só video
+ca-ES	ovos-ocp-pipeline-plugin	volume.voc	volum
+es-ES	ovos-ocp-pipeline-plugin	volume.voc	volumen
+eu-ES	ovos-ocp-pipeline-plugin	volume.voc	bolumena
+fr-FR	ovos-ocp-pipeline-plugin	volume.voc	volume
+gl-ES	ovos-ocp-pipeline-plugin	volume.voc	volume
+it-IT	ovos-ocp-pipeline-plugin	volume.voc	volume
+pt-BR	ovos-ocp-pipeline-plugin	volume.voc	volume
+pt-PT	ovos-ocp-pipeline-plugin	volume.voc	volume
 ca-ES	ovos-common-query-pipeline-plugin	Alerts.voc	alarma
 ca-ES	ovos-common-query-pipeline-plugin	Alerts.voc	alarmes
 ca-ES	ovos-common-query-pipeline-plugin	Alerts.voc	alerta
@@ -360631,8 +360760,8 @@ an	chronologia	named_day_0.voc	huei
 ar	chronologia	named_day_0.voc	اليوم
 ast	chronologia	named_day_0.voc	güei
 ast	chronologia	named_day_0.voc	guei
-az-AZ	chronologia	named_day_0.voc	bugün
 az-AZ	chronologia	named_day_0.voc	bu gün
+az-AZ	chronologia	named_day_0.voc	bugün
 be	chronologia	named_day_0.voc	сёння
 bg	chronologia	named_day_0.voc	днес
 bn	chronologia	named_day_0.voc	আজ
@@ -368727,6 +368856,100 @@ pt-PT	ovos-media-classifier	AdultKeyword.voc	erótico
 pt-PT	ovos-media-classifier	AdultKeyword.voc	erotico
 pt-PT	ovos-media-classifier	AdultKeyword.voc	hardcore
 pt-PT	ovos-media-classifier	AdultKeyword.voc	onlyfans
+ca-ES	ovos-media-classifier	AdultKeywordException.voc	hardcore melòdic
+ca-ES	ovos-media-classifier	AdultKeywordException.voc	música hardcore
+ca-ES	ovos-media-classifier	AdultKeywordException.voc	nude de radiohead
+da-DK	ovos-media-classifier	AdultKeywordException.voc	hardcore musik
+da-DK	ovos-media-classifier	AdultKeywordException.voc	nude af radiohead
+de-DE	ovos-media-classifier	AdultKeywordException.voc	hardcore musik
+de-DE	ovos-media-classifier	AdultKeywordException.voc	hardcoremusik
+de-DE	ovos-media-classifier	AdultKeywordException.voc	nude von radiohead
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore punk
+en-US	ovos-media-classifier	AdultKeywordException.voc	punk hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	post-hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	post hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	melodic hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	happy hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	digital hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	christian hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	breakbeat hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore techno
+en-US	ovos-media-classifier	AdultKeywordException.voc	techno hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore house
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore hip hop
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore hip-hop
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore rap
+en-US	ovos-media-classifier	AdultKeywordException.voc	rap hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore music
+en-US	ovos-media-classifier	AdultKeywordException.voc	masters of hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore superstar
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore henry
+en-US	ovos-media-classifier	AdultKeywordException.voc	nude by radiohead
+en-US	ovos-media-classifier	AdultKeywordException.voc	uk hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	new york hardcore
+en-US	ovos-media-classifier	AdultKeywordException.voc	hardcore history
+es-ES	ovos-media-classifier	AdultKeywordException.voc	verdad al desnudo
+es-ES	ovos-media-classifier	AdultKeywordException.voc	hardcore melódico
+es-ES	ovos-media-classifier	AdultKeywordException.voc	hardcore cristiano
+es-ES	ovos-media-classifier	AdultKeywordException.voc	música hardcore
+es-ES	ovos-media-classifier	AdultKeywordException.voc	nude de radiohead
+fr-FR	ovos-media-classifier	AdultKeywordException.voc	hardcore mélodique
+fr-FR	ovos-media-classifier	AdultKeywordException.voc	hardcore chrétien
+fr-FR	ovos-media-classifier	AdultKeywordException.voc	musique hardcore
+fr-FR	ovos-media-classifier	AdultKeywordException.voc	nude de radiohead
+gl-ES	ovos-media-classifier	AdultKeywordException.voc	música hardcore
+gl-ES	ovos-media-classifier	AdultKeywordException.voc	nude de radiohead
+it-IT	ovos-media-classifier	AdultKeywordException.voc	musica hardcore
+it-IT	ovos-media-classifier	AdultKeywordException.voc	nude dei radiohead
+it-IT	ovos-media-classifier	AdultKeywordException.voc	nude di radiohead
+nl-NL	ovos-media-classifier	AdultKeywordException.voc	melodieuze hardcore
+nl-NL	ovos-media-classifier	AdultKeywordException.voc	christelijke hardcore
+nl-NL	ovos-media-classifier	AdultKeywordException.voc	hardcore muziek
+nl-NL	ovos-media-classifier	AdultKeywordException.voc	hardcore top 100
+nl-NL	ovos-media-classifier	AdultKeywordException.voc	nude van radiohead
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nu metal
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nu jazz
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nu disco
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nu soul
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nu rave
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	hardcore melódico
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	hardcore digital
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	hardcore cristão
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	música hardcore
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nude do radiohead
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nude dos radiohead
+pt-BR	ovos-media-classifier	AdultKeywordException.voc	nude de radiohead
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nu metal
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nu jazz
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nu disco
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nu soul
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nu rave
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	hardcore melódico
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	hardcore digital
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	hardcore cristão
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	música hardcore
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nude do radiohead
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nude dos radiohead
+pt-PT	ovos-media-classifier	AdultKeywordException.voc	nude de radiohead
+ca-ES	ovos-media-classifier	AdultKeywordExceptionEnd.voc	cançó nude
+da-DK	ovos-media-classifier	AdultKeywordExceptionEnd.voc	sangen nude
+de-DE	ovos-media-classifier	AdultKeywordExceptionEnd.voc	lied nude
+en-US	ovos-media-classifier	AdultKeywordExceptionEnd.voc	radiohead nude
+en-US	ovos-media-classifier	AdultKeywordExceptionEnd.voc	song nude
+en-US	ovos-media-classifier	AdultKeywordExceptionEnd.voc	play some hardcore
+en-US	ovos-media-classifier	AdultKeywordExceptionEnd.voc	put on some hardcore
+es-ES	ovos-media-classifier	AdultKeywordExceptionEnd.voc	canción nude
+fr-FR	ovos-media-classifier	AdultKeywordExceptionEnd.voc	chanson nude
+fr-FR	ovos-media-classifier	AdultKeywordExceptionEnd.voc	joue du hardcore
+fr-FR	ovos-media-classifier	AdultKeywordExceptionEnd.voc	mets du hardcore
+gl-ES	ovos-media-classifier	AdultKeywordExceptionEnd.voc	canción nude
+it-IT	ovos-media-classifier	AdultKeywordExceptionEnd.voc	canzone nude
+nl-NL	ovos-media-classifier	AdultKeywordExceptionEnd.voc	nummer nude
+nl-NL	ovos-media-classifier	AdultKeywordExceptionEnd.voc	speel wat hardcore
+pt-BR	ovos-media-classifier	AdultKeywordExceptionEnd.voc	canção nude
+pt-PT	ovos-media-classifier	AdultKeywordExceptionEnd.voc	canção nude
+en-US	ovos-media-classifier	AdultKeywordExceptionWhole.voc	some hardcore
+nl-NL	ovos-media-classifier	AdultKeywordExceptionWhole.voc	wat hardcore
 ca-ES	ovos-media-classifier	Alerts.voc	alarma
 ca-ES	ovos-media-classifier	Alerts.voc	alarmes
 ca-ES	ovos-media-classifier	Alerts.voc	alerta
@@ -369637,6 +369860,23 @@ en-US	ovos-media-classifier	CtrlNext.voc	skip
 en-US	ovos-media-classifier	CtrlNext.voc	forward a track
 en-US	ovos-media-classifier	CtrlNext.voc	forward a song
 en-US	ovos-media-classifier	CtrlNext.voc	go forward
+es-ES	ovos-media-classifier	CtrlNext.voc	next
+es-ES	ovos-media-classifier	CtrlNext.voc	skip
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente canción
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente medios
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente melodía
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente música
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente película
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente pista
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente vídeo
+es-ES	ovos-media-classifier	CtrlNext.voc	saltar canción
+es-ES	ovos-media-classifier	CtrlNext.voc	saltar medios
+es-ES	ovos-media-classifier	CtrlNext.voc	saltar música
+es-ES	ovos-media-classifier	CtrlNext.voc	saltar pista
+es-ES	ovos-media-classifier	CtrlNext.voc	saltar vídeo
+es-ES	ovos-media-classifier	CtrlNext.voc	siguiente emisora
+es-ES	ovos-media-classifier	CtrlNext.voc	cambia de emisora
+es-ES	ovos-media-classifier	CtrlNext.voc	cambiar de emisora
 nl-NL	ovos-media-classifier	CtrlNext.voc	next
 nl-NL	ovos-media-classifier	CtrlNext.voc	skip
 nl-NL	ovos-media-classifier	CtrlNext.voc	overslaan
@@ -371089,7 +371329,9 @@ es-ES	ovos-media-classifier	RadioKeyword.voc	radio
 es-ES	ovos-media-classifier	RadioKeyword.voc	radio por internet
 es-ES	ovos-media-classifier	RadioKeyword.voc	emisora
 es-ES	ovos-media-classifier	RadioKeyword.voc	emisoras
-es-ES	ovos-media-classifier	RadioKeyword.voc	dial
+es-ES	ovos-media-classifier	RadioKeyword.voc	pon el dial
+es-ES	ovos-media-classifier	RadioKeyword.voc	sintoniza el dial
+es-ES	ovos-media-classifier	RadioKeyword.voc	en el dial
 es-ES	ovos-media-classifier	RadioKeyword.voc	fm
 eu-ES	ovos-media-classifier	RadioKeyword.voc	internet irrati
 eu-ES	ovos-media-classifier	RadioKeyword.voc	irrati
@@ -429883,6 +430125,78 @@ pt-PT	ovos-media-classifier	prev.intent	volta atrás melodia
 pt-PT	ovos-media-classifier	prev.intent	volta atrás música
 pt-PT	ovos-media-classifier	prev.intent	volta atrás som
 pt-PT	ovos-media-classifier	prev.intent	vídeo anterior
+ca-ES	ovos-media-classifier	question_meaning.voc	què significa
+da-DK	ovos-media-classifier	question_meaning.voc	hvad betyder
+de-DE	ovos-media-classifier	question_meaning.voc	was bedeutet
+es-ES	ovos-media-classifier	question_meaning.voc	qué significa
+fr-FR	ovos-media-classifier	question_meaning.voc	que signifie
+gl-ES	ovos-media-classifier	question_meaning.voc	que significa
+it-IT	ovos-media-classifier	question_meaning.voc	che significa
+it-IT	ovos-media-classifier	question_meaning.voc	cosa significa
+nl-NL	ovos-media-classifier	question_meaning.voc	wat betekent
+pt-BR	ovos-media-classifier	question_meaning.voc	que significa
+pt-PT	ovos-media-classifier	question_meaning.voc	que significa
+ca-ES	ovos-media-classifier	question_preposition.voc	a
+ca-ES	ovos-media-classifier	question_preposition.voc	en
+da-DK	ovos-media-classifier	question_preposition.voc	på
+da-DK	ovos-media-classifier	question_preposition.voc	til
+da-DK	ovos-media-classifier	question_preposition.voc	i
+de-DE	ovos-media-classifier	question_preposition.voc	auf
+de-DE	ovos-media-classifier	question_preposition.voc	in
+de-DE	ovos-media-classifier	question_preposition.voc	zu
+en-US	ovos-media-classifier	question_preposition.voc	on
+en-US	ovos-media-classifier	question_preposition.voc	in
+en-US	ovos-media-classifier	question_preposition.voc	to
+en-US	ovos-media-classifier	question_preposition.voc	at
+es-ES	ovos-media-classifier	question_preposition.voc	a
+es-ES	ovos-media-classifier	question_preposition.voc	en
+fr-FR	ovos-media-classifier	question_preposition.voc	à
+fr-FR	ovos-media-classifier	question_preposition.voc	sur
+fr-FR	ovos-media-classifier	question_preposition.voc	dans
+gl-ES	ovos-media-classifier	question_preposition.voc	a
+gl-ES	ovos-media-classifier	question_preposition.voc	en
+it-IT	ovos-media-classifier	question_preposition.voc	a
+it-IT	ovos-media-classifier	question_preposition.voc	su
+it-IT	ovos-media-classifier	question_preposition.voc	in
+nl-NL	ovos-media-classifier	question_preposition.voc	naar
+nl-NL	ovos-media-classifier	question_preposition.voc	op
+pt-BR	ovos-media-classifier	question_preposition.voc	a
+pt-BR	ovos-media-classifier	question_preposition.voc	em
+pt-PT	ovos-media-classifier	question_preposition.voc	a
+pt-PT	ovos-media-classifier	question_preposition.voc	em
+ca-ES	ovos-media-classifier	question_present.voc	estic escoltant
+ca-ES	ovos-media-classifier	question_present.voc	estic mirant
+ca-ES	ovos-media-classifier	question_present.voc	estic veient
+da-DK	ovos-media-classifier	question_present.voc	lytter jeg
+da-DK	ovos-media-classifier	question_present.voc	hører jeg
+da-DK	ovos-media-classifier	question_present.voc	ser jeg
+de-DE	ovos-media-classifier	question_present.voc	höre ich
+de-DE	ovos-media-classifier	question_present.voc	schaue ich
+de-DE	ovos-media-classifier	question_present.voc	sehe ich
+en-US	ovos-media-classifier	question_present.voc	am i watching
+en-US	ovos-media-classifier	question_present.voc	am i listening
+en-US	ovos-media-classifier	question_present.voc	am i hearing
+en-US	ovos-media-classifier	question_present.voc	are we watching
+en-US	ovos-media-classifier	question_present.voc	are we listening
+es-ES	ovos-media-classifier	question_present.voc	estoy escuchando
+es-ES	ovos-media-classifier	question_present.voc	estoy viendo
+es-ES	ovos-media-classifier	question_present.voc	estoy mirando
+fr-FR	ovos-media-classifier	question_present.voc	j'écoute
+fr-FR	ovos-media-classifier	question_present.voc	je regarde
+gl-ES	ovos-media-classifier	question_present.voc	estou escoitando
+gl-ES	ovos-media-classifier	question_present.voc	estou a escoitar
+gl-ES	ovos-media-classifier	question_present.voc	estou vendo
+gl-ES	ovos-media-classifier	question_present.voc	estou a ver
+it-IT	ovos-media-classifier	question_present.voc	sto ascoltando
+it-IT	ovos-media-classifier	question_present.voc	sto guardando
+it-IT	ovos-media-classifier	question_present.voc	sto vedendo
+nl-NL	ovos-media-classifier	question_present.voc	luister ik
+nl-NL	ovos-media-classifier	question_present.voc	kijk ik
+pt-BR	ovos-media-classifier	question_present.voc	estou ouvindo
+pt-BR	ovos-media-classifier	question_present.voc	estou assistindo
+pt-BR	ovos-media-classifier	question_present.voc	estou vendo
+pt-PT	ovos-media-classifier	question_present.voc	estou a ouvir
+pt-PT	ovos-media-classifier	question_present.voc	estou a ver
 ca-ES	ovos-media-classifier	question_which.voc	quin
 ca-ES	ovos-media-classifier	question_which.voc	quina
 ca-ES	ovos-media-classifier	question_which.voc	quins
@@ -429906,6 +430220,7 @@ fr-FR	ovos-media-classifier	question_which.voc	quels
 fr-FR	ovos-media-classifier	question_which.voc	quelles
 gl-ES	ovos-media-classifier	question_which.voc	que
 gl-ES	ovos-media-classifier	question_which.voc	cal
+gl-ES	ovos-media-classifier	question_which.voc	cales
 it-IT	ovos-media-classifier	question_which.voc	che
 it-IT	ovos-media-classifier	question_which.voc	quale
 it-IT	ovos-media-classifier	question_which.voc	quali
