@@ -16,7 +16,9 @@ A data build reads the skill repositories and writes files that the site and the
 
 The build also reads the skill source code. It records the handler that uses each file and the dialogs that the handler speaks. It records the validation findings of each file.
 
-The build changes some language tags. A bare tag in `REGIONED_BARE_CODES` gets a region, for example `pt` becomes `pt-PT`. `EXPLICIT_MAPPING` replaces some aliases, for example `jp` becomes `ja-JP`. Both sets are in `ovos_localize/lang_utils.py`. A bare tag in neither set, such as `kab`, gets no region.
+The build changes some language tags. A bare tag in `REGIONED_BARE_CODES` gets a region, for example `pt` becomes `pt-PT`. `EXPLICIT_MAPPING` replaces some aliases, for example `jp` becomes `ja-JP`. Both sets are in `ovos_localize/lang_utils.py`. A bare tag in neither set, such as `kab`, gets no region in `data/skills/`.
+
+`data/coverage.json` then merges equal tags. A tag in `config/enabled_languages.txt` wins, for example `kab` over `kab-DZ`. Otherwise the tag with a region wins, for example `bg-BG` over `bg`.
 
 A repository that fails in one run keeps its files in `data/skills/` from the last good run. The other files that `generate_data.py` writes do not include it, so the Dashboard does not list it. The training datasets and the intent corpus come from `data/skills/`, so they can include it.
 
@@ -69,7 +71,7 @@ The data workflow publishes the corpus to the `localize-daily` branch of [`OpenV
 
 ## Machine-translated intents
 
-`scripts/fill_intents_translated.py` translates the `.intent` files that a target language does not have. It writes a CSV for the dataset [`OpenVoiceOS/ovos-localize-intents-translated`](https://huggingface.co/datasets/OpenVoiceOS/ovos-localize-intents-translated). The rows are machine translations for training, not official translations. No workflow runs this script.
+`scripts/fill_intents_translated.py` translates the `.intent` files that a target language does not have. A run saves its rows in the directory of `--state-dir`. A second run with `--export --out <dir>` writes them to `ovos_localize_intents_translated.csv` in `<dir>`. The export keeps only the rows of intents that the target language still does not have. The rows are machine translations for training, not official translations. No workflow runs this script.
 
 The script needs `linguonnx`, which the package does not declare. `scripts/translate_linguonnx.py <en-US dir> <out dir> <lang>` translates one resource directory and keeps the `{slot}` names.
 

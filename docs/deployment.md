@@ -77,7 +77,7 @@ A run that you start by hand only reports, unless you set `apply`:
 gh workflow run sweep_submission_branches.yml
 ```
 
-The scheduled run deletes. To sweep one repository from a clone:
+The scheduled run deletes. To report on one repository from the command line, run the command below. Add `--apply` to delete the branches.
 
 ```bash
 ovos-localize-sweep-branches --owner OpenVoiceOS ovos-skill-alerts

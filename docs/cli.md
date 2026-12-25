@@ -94,7 +94,7 @@ ovos-localize-render-json --content-file text.txt --existing-file locale/pt-PT/s
 |---|---|
 | `validate-submission` | reports errors only, without a source file. Exit 1 on an error. |
 | `check-path-lang` | exit 0 when the path fits, 1 when it does not, 3 when the rules table cannot be read |
-| `resolve-target-path` | prints the path that the checkout has. `--file-key` gives the file key. Exit 1 when it finds no single match. |
+| `resolve-target-path` | prints the path to write: the submitted path when any language has the file, or the spelling that the checkout uses when only the letter case differs. `--file-key` gives the file key. Exit 1 when no single file matches, or when the key and a path other than `.json` have different file types. |
 | `render-json` | keeps a JSON object, or puts one value per line on the existing keys. Exit 1 when it cannot. |
 
 `data/locale_rules.json` is a file in this repository, not part of the package.
