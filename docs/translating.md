@@ -27,7 +27,7 @@ The editor also has these buttons:
 |---|---|
 | **Context** | what the file is for, and tips for its type |
 | **Code** | the skill function that uses the file, when the data build finds it |
-| **GitHub** | the file in the GitHub editor |
+| **GitHub** | the file in the GitHub editor, when your language has the file |
 | **README** | the README of the skill repository |
 
 For `.intent`, `.voc` and `.dialog` files the editor shows the sentences that each line expands to. A JSON file opens as a form, with a preview of the JSON.
@@ -72,7 +72,7 @@ The **Entities** view lists each `{slot}` that the `.intent` files use. It marks
 
 ## Add a language
 
-Press **Request it** and give the name of the language and its tag. The site opens a GitHub issue. A workflow adds the tag to `config/enabled_languages.txt` through a pull request. The language appears in the site after that pull request merges and the data build runs.
+Press **Request it** and give the name of the language and its tag. The site opens a filled-in GitHub issue form. Press **Submit new issue** there. A workflow then adds the tag to `config/enabled_languages.txt` through a pull request. The language appears in the site after that pull request merges and the data build runs.
 
 ## Add a skill
 
@@ -82,11 +82,11 @@ Use the **Submit Skill** view and give the repository as `owner/name`. The repos
 - it is public
 - it has a `locale` or `res` directory
 
-A workflow opens a pull request that adds the repository to `skills.txt`.
+The site opens a filled-in GitHub issue form. Press **Submit new issue** there. A workflow then opens a pull request that adds the repository to `skills.txt`.
 
 ## Problems in the data
 
-The **Issues** view lists language directories without a region, such as `locale/pt`. **Request auto-fix** asks a workflow to open a pull request that renames them. The view also lists validation findings, and can open a report on the skill repository.
+The **Issues** view lists language directories without a region, such as `locale/pt`. **Request auto-fix** opens a filled-in GitHub issue form. After you press **Submit new issue**, a workflow opens a pull request that renames them. The view also lists validation findings, and can open a report on the skill repository.
 
 ---
 
