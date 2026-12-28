@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0a49](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a49) (2026-12-28)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a48...0.1.0a49)
+
+**Merged pull requests:**
+
+- refactor: take dates and lengths of time from chronologia, without ovos-date-parser [\#750](https://github.com/OpenVoiceOS/ovos-localize/pull/750) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a48](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a48) (2026-12-25)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a47...0.1.0a48)
@@ -317,7 +325,6 @@
 - feat: add andlo/ovos-skill-andrew-lang-tales to skills.txt [\#302](https://github.com/OpenVoiceOS/ovos-localize/pull/302) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-convert to skills.txt [\#282](https://github.com/OpenVoiceOS/ovos-localize/pull/282) ([github-actions[bot]](https://github.com/apps/github-actions))
 - feat: add andlo/ovos-skill-voices-of-tomorrow to skills.txt [\#246](https://github.com/OpenVoiceOS/ovos-localize/pull/246) ([github-actions[bot]](https://github.com/apps/github-actions))
-- feat: add andlo/ovos-skill-horoscope-readings to skills.txt [\#244](https://github.com/OpenVoiceOS/ovos-localize/pull/244) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.1.0a6](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a6) (2026-08-26)
 
