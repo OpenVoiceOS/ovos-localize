@@ -71,3 +71,15 @@ def test_durations(lang):
 def test_a_language_with_no_writer_has_no_date_and_no_duration():
     assert typed_slots.values_for("date", "ja-JP") == ()
     assert typed_slots.values_for("duration", "ja-JP") == ()
+
+
+def test_a_language_without_a_lexicon_has_only_digits():
+    assert typed_slots.values_for("number", "ta-IN") == ("3", "15", "42")
+
+
+def test_a_fault_in_a_writer_is_not_an_empty_answer(monkeypatch):
+    def broken(lang):
+        raise TypeError("a changed signature")
+    monkeypatch.setitem(typed_slots._GENERATORS, "duration", broken)
+    with pytest.raises(TypeError):
+        typed_slots.values_for("duration", "en-US")

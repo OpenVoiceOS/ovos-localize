@@ -97,13 +97,13 @@ def _numbers(lang: str) -> list[str]:
     The two surfaces of one anchor sit together, digits first, and `cap_for`
     admits both surfaces of every anchor, so nothing is truncated here.
     """
-    from numtag import spell
+    from numtag import UnsupportedLanguageError, spell
     out = []
     for value in _NUMBERS:
         out.append(str(value))
         try:
             spoken = spell(str(value), lang, first=True)[0].text
-        except Exception:
+        except UnsupportedLanguageError:
             continue
         if spoken and "{" not in spoken:
             out.append(str(spoken))
@@ -208,12 +208,8 @@ def values_for(slot_type: str, lang: str) -> tuple:
     generator = _GENERATORS.get(slot_type)
     if generator is None:
         return ()
-    try:
-        produced = generator(lang)
-    except Exception:
-        return ()
     seen, out = set(), []
-    for value in produced:
+    for value in generator(lang):
         value = value.strip()
         if value and value not in seen:
             seen.add(value)
