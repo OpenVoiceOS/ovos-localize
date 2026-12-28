@@ -156,8 +156,9 @@ class TestLangDisplayName:
         assert len(set(names)) == 4
         assert "português" in names[1] and "BR" in names[1]
 
-    def test_native_name_falls_back_to_the_english_name(self) -> None:
-        """Not to the bare code: Mirandese is enabled and has no native name on record."""
+    def test_native_name_falls_back_to_the_english_name(self, monkeypatch: pytest.MonkeyPatch) -> None:
+        """Not to the bare code, when linguatag has no native name on record."""
+        monkeypatch.setattr("ovos_localize.lang_utils.autonym", lambda code: None)
         assert lang_display_name_native("mwl") == "Mirandese"
 
     def test_unknown_code(self) -> None:

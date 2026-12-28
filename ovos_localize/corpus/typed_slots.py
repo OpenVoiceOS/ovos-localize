@@ -10,8 +10,8 @@ The parsers are the source of truth, one per type, the same libraries the
 runtime transformer uses:
 
 * number, `numtag.spell`
-* date, `chronologia.spoken`, and `ovos_date_parser` for a language that chronologia does not write
-* duration, `ovos_date_parser`
+* date, `chronologia.spoken.spoken_date`
+* duration, `chronologia.spoken.spoken_duration`
 * color, `ovos_color_parser`
 * language, `ovos_lang_parser.pronounce_lang`
 
@@ -110,44 +110,22 @@ def _numbers(lang: str) -> list[str]:
     return out
 
 
-def _spoken_date(lang: str, anchor: datetime.datetime) -> str:
-    from chronologia import spoken
-    return spoken.spoken_date(lang, day=anchor.day, month=anchor.month,
-                              year=anchor.year, weekday=anchor.weekday(),
-                              standalone=True)
-
-
 def _dates(lang: str) -> list[str]:
-    from chronologia import spoken as chronologia_spoken
-    if not chronologia_spoken.writes(lang):
-        # TODO chronologia: a writer for the languages it does not write yet
-        from ovos_date_parser import nice_date
-        write = functools.partial(nice_date, lang=lang)
-    else:
-        write = functools.partial(_spoken_date, lang)
-    out = []
-    for anchor in _DATE_ANCHORS:
-        try:
-            spoken = write(anchor)
-        except Exception:
-            continue
-        if spoken:
-            out.append(str(spoken))
-    return out
+    from chronologia.spoken import UnsupportedForm, spoken_date
+    try:
+        return [spoken_date(lang, day=anchor.day, month=anchor.month, year=anchor.year,
+                            weekday=anchor.weekday(), standalone=True)
+                for anchor in _DATE_ANCHORS]
+    except UnsupportedForm:
+        return []
 
 
 def _durations(lang: str) -> list[str]:
-    # TODO chronologia spoken_duration
-    from ovos_date_parser import nice_duration
-    out = []
-    for seconds in _DURATIONS:
-        try:
-            spoken = nice_duration(seconds, lang=lang)
-        except Exception:
-            continue
-        if spoken:
-            out.append(str(spoken))
-    return out
+    from chronologia.spoken import UnsupportedForm, spoken_duration
+    try:
+        return [spoken_duration(lang, seconds) for seconds in _DURATIONS]
+    except UnsupportedForm:
+        return []
 
 
 #: Primaries, as RGB. `lookup_name` names a COLOUR, so the sample set is
