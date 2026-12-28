@@ -1,13 +1,7 @@
 """Typed-slot surfaces come from numtag and chronologia.
 
-The number rows match numtag.spell and, anchor for anchor, the output of
-ovos-number-parser 24.7.0a1 computed before the switch. The date rows for
-pt-PT, de-DE, fr-FR, es-ES, it-IT and fi-FI match ovos-date-parser 22.0.1a9
-computed before the switch: chronologia writes the same text as the date
-parser for those anchors, and it does not write fi-FI, so the date parser
-still answers there. The en-US date rows are chronologia's own text, which
-differs from ovos-date-parser ("friday, march fifteenth, twenty twenty
-four"), so they pin the switch.
+A language with no writer has no surface, so its template is left out of the
+corpus.
 """
 import pytest
 
@@ -23,11 +17,9 @@ NUMBERS = {
 }
 
 DATES = {
-    # chronologia writes en-US differently from ovos-date-parser, so these
-    # rows fail if the chronologia call is reverted
-    "en-US": ["Friday March fifteenth twenty twenty-four",
-              "Thursday July fourth twenty twenty-four",
-              "Friday November twenty-second twenty twenty-four"],
+    "en-US": ["Friday, March fifteenth twenty twenty-four",
+              "Thursday, July fourth twenty twenty-four",
+              "Friday, November twenty-second twenty twenty-four"],
     "pt-PT": ["sexta-feira, quinze de março de dois mil e vinte e quatro",
               "quinta-feira, quatro de julho de dois mil e vinte e quatro",
               "sexta-feira, vinte e dois de novembro de dois mil e vinte e quatro"],
@@ -43,10 +35,21 @@ DATES = {
     "it-IT": ["venerdì, quindici marzo duemilaventiquattro",
               "giovedì, quattro luglio duemilaventiquattro",
               "venerdì, ventidue novembre duemilaventiquattro"],
-    # chronologia does not write fi: the date parser answers
-    "fi-FI": ["perjantai viidestoista maaliskuu 2024",
-              "torstai neljäs heinäkuu 2024",
-              "perjantai kahdeskymmenestoinen marraskuu 2024"],
+    # the month after the day is a partitive in Finnish
+    "fi-FI": ["perjantai viidestoista maaliskuuta kaksituhatta kaksikymmentäneljä",
+              "torstai neljäs heinäkuuta kaksituhatta kaksikymmentäneljä",
+              "perjantai kahdeskymmenestoinen marraskuuta kaksituhatta kaksikymmentäneljä"],
+}
+
+# 300, 3600 and 5400 seconds. The plural of "minut" after a
+# number from 5 is the genitive in Czech; Unicode CLDR units has the forms.
+DURATIONS = {
+    "en-US": ["five minutes", "one hour", "one hour thirty minutes"],
+    "de-DE": ["fünf Minuten", "eine Stunde", "eine Stunde dreißig Minuten"],
+    "pt-PT": ["cinco minutos", "uma hora", "uma hora trinta minutos"],
+    "cs-CZ": ["pět minut", "jedna hodina", "jedna hodina třicet minut"],
+    "ro-RO": ["cinci minute", "o oră", "o oră treizeci de minute"],
+    "nl-NL": ["vijf minuten", "één uur", "één uur dertig minuten"],
 }
 
 
@@ -58,3 +61,13 @@ def test_numbers(lang):
 @pytest.mark.parametrize("lang", DATES)
 def test_dates(lang):
     assert typed_slots._dates(lang) == DATES[lang]
+
+
+@pytest.mark.parametrize("lang", DURATIONS)
+def test_durations(lang):
+    assert typed_slots._durations(lang) == DURATIONS[lang]
+
+
+def test_a_language_with_no_writer_has_no_date_and_no_duration():
+    assert typed_slots.values_for("date", "ja-JP") == ()
+    assert typed_slots.values_for("duration", "ja-JP") == ()

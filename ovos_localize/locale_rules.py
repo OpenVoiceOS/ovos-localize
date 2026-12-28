@@ -38,7 +38,7 @@ from ovos_spec_tools.language import lang_distance
 from ovos_localize.lang_utils import canonical_lang_spelling
 
 # Directory names that hold the locale trees. A locale root can sit inside a
-# package directory, e.g. ``ovos_date_parser/locale/fr/months.voc``.
+# package directory, e.g. ``chronologia/locale/fr/era_ad_suffix.voc``.
 LOCALE_ROOTS = frozenset({"locale", "res"})
 
 # Why a path was refused. Both halves answer with one of these, so a test can
