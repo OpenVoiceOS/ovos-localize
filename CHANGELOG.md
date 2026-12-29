@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0a51](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a51) (2026-12-29)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a50...0.1.0a51)
+
+**Merged pull requests:**
+
+- test: do not pin Tamil as a language with no number words [\#753](https://github.com/OpenVoiceOS/ovos-localize/pull/753) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.0a50](https://github.com/OpenVoiceOS/ovos-localize/tree/0.1.0a50) (2026-12-28)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-localize/compare/0.1.0a49...0.1.0a50)
