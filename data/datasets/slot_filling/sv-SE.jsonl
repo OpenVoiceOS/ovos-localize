@@ -906,7 +906,6 @@
 {"lang": "sv-SE", "skill": "ovos-skill-recipe-helper", "intent": "with_ingredients.intent", "template": "ett recept med {ingredients}", "slots": ["ingredients"], "entity_values": {"ingredients": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när slutar {person} i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när slutar {person} i morgon", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när slutar {person} på fredag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när är {person} klar", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när är {person} klar i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "vilken tid slutar {person}", "slots": ["person"], "entity_values": {"person": []}}
@@ -915,21 +914,21 @@
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när slutar {person} skolan", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när ska {person} hämtas", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när är {person} klar i morgon", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när slutar {person} (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "när är {person} klar (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad har {person} i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad har {person} i morgon", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad har {person} på fredag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad står det på {person}s schema i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad står det på {person}s schema i morgon", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad är {person}s schema", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad ska {person} göra i morgon", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "läs upp {person}s schema", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad har {person} på måndag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "jobbar {person} i morgon", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "jobbar {person} på lördag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad gör {person} i morgon", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "vad har {person} (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "jobbar {person} (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när börjar {person} i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när börjar {person} i morgon", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när börjar {person} på måndag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "vilken tid börjar {person}", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när ska {person} vara i skolan", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när ska {person} till jobbet", "slots": ["person"], "entity_values": {"person": []}}
@@ -938,6 +937,8 @@
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när har {person} första lektionen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när ska {person} gå hemifrån i morgon", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när börjar {person} jobba", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "när börjar {person} (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "sv-SE", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "vilken tid börjar {person} (på måndag|på tisdag|på onsdag|på torsdag|på fredag|på lördag|på söndag|nästa måndag|nästa tisdag|nästa onsdag|nästa torsdag|nästa fredag|nästa lördag|nästa söndag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-science-practice", "intent": "constant_value.intent", "template": "vad är värdet av {constant}", "slots": ["constant"], "entity_values": {"constant": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-science-practice", "intent": "element_by_number.intent", "template": "vilket grundämne har atomnummer {number}", "slots": ["number"], "entity_values": {"number": []}}
 {"lang": "sv-SE", "skill": "ovos-skill-science-practice", "intent": "element_by_number.intent", "template": "vad är grundämne nummer {number}", "slots": ["number"], "entity_values": {"number": []}}

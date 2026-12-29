@@ -1491,7 +1491,6 @@
 {"lang": "nl-NL", "skill": "ovos-skill-recipe-helper", "intent": "with_ingredients.intent", "template": "een recept met {ingredients}", "slots": ["ingredients"], "entity_values": {"ingredients": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} vandaag vrij", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} morgen vrij", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} vrijdag vrij", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} klaar", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} vandaag klaar", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "hoe laat is {person} vrij", "slots": ["person"], "entity_values": {"person": []}}
@@ -1500,6 +1499,8 @@
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} uit school", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer moet {person} opgehaald worden", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} morgen klaar", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag) vrij", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "wanneer is {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag) klaar", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "wat heeft {person} vandaag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "wat heeft {person} morgen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "wat heeft {person} op vrijdag", "slots": ["person"], "entity_values": {"person": []}}
@@ -1510,11 +1511,11 @@
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "lees het rooster van {person} voor", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "wat heeft {person} op maandag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "werkt {person} morgen", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "werkt {person} zaterdag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "wat gaat {person} morgen doen", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "wat heeft {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "werkt {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "hoe laat begint {person} vandaag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "hoe laat begint {person} morgen", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "hoe laat begint {person} maandag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer begint {person}", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer moet {person} op school zijn", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer moet {person} naar het werk", "slots": ["person"], "entity_values": {"person": []}}
@@ -1523,6 +1524,8 @@
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer heeft {person} het eerste uur", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer moet {person} morgen weg", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer moet {person} beginnen", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "hoe laat begint {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nl-NL", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "wanneer begint {person} (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag|volgende maandag|volgende dinsdag|volgende woensdag|volgende donderdag|volgende vrijdag|volgende zaterdag|volgende zondag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-science-practice", "intent": "constant_value.intent", "template": "wat is de waarde van {constant}", "slots": ["constant"], "entity_values": {"constant": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-science-practice", "intent": "element_by_number.intent", "template": "welk element heeft atoomnummer {number}", "slots": ["number"], "entity_values": {"number": []}}
 {"lang": "nl-NL", "skill": "ovos-skill-science-practice", "intent": "element_by_number.intent", "template": "wat is element nummer {number}", "slots": ["number"], "entity_values": {"number": []}}

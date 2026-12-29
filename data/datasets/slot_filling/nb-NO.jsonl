@@ -732,7 +732,6 @@
 {"lang": "nb-NO", "skill": "ovos-skill-recipe-helper", "intent": "with_ingredients.intent", "template": "en oppskrift med {ingredients}", "slots": ["ingredients"], "entity_values": {"ingredients": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når har {person} fri i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når har {person} fri i morgen", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når har {person} fri på fredag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når er {person} ferdig", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når er {person} ferdig i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "hva tid har {person} fri", "slots": ["person"], "entity_values": {"person": []}}
@@ -741,21 +740,21 @@
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når slutter {person} på skolen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når skal {person} hentes", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når er {person} ferdig i morgen", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når har {person} fri (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "end_time.intent", "template": "når er {person} ferdig (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva har {person} i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva har {person} i morgen", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva har {person} på fredag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva står det på timeplanen til {person} i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva står det på timeplanen til {person} i morgen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva er timeplanen til {person}", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva skal {person} i morgen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "les opp timeplanen til {person}", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva har {person} på mandag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "jobber {person} i morgen", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "jobber {person} på lørdag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva gjør {person} i morgen", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "hva har {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "schedule_day.intent", "template": "jobber {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når begynner {person} i dag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når begynner {person} i morgen", "slots": ["person"], "entity_values": {"person": []}}
-{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når begynner {person} på mandag", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "hva tid begynner {person}", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når skal {person} være på skolen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når skal {person} på jobb", "slots": ["person"], "entity_values": {"person": []}}
@@ -764,6 +763,8 @@
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når har {person} første time", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når skal {person} dra i morgen", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når begynner {person} på jobb", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når begynner {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)", "slots": ["person"], "entity_values": {"person": []}}
+{"lang": "nb-NO", "skill": "ovos-skill-schedule", "intent": "start_time.intent", "template": "når starter {person} (på mandag|på tirsdag|på onsdag|på torsdag|på fredag|på lørdag|på søndag|neste mandag|neste tirsdag|neste onsdag|neste torsdag|neste fredag|neste lørdag|neste søndag)", "slots": ["person"], "entity_values": {"person": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-science-practice", "intent": "constant_value.intent", "template": "hva er verdien av {constant}", "slots": ["constant"], "entity_values": {"constant": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-science-practice", "intent": "element_by_number.intent", "template": "hvilket grunnstoff har atomnummer {number}", "slots": ["number"], "entity_values": {"number": []}}
 {"lang": "nb-NO", "skill": "ovos-skill-science-practice", "intent": "element_by_number.intent", "template": "hva er grunnstoff nummer {number}", "slots": ["number"], "entity_values": {"number": []}}
