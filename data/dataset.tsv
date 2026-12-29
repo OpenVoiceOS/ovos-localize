@@ -1797,6 +1797,55 @@ pt-PT	ovos-skill-alerts	audiobook.dialog	audiolivro
 ru-RU	ovos-skill-alerts	audiobook.dialog	аудиокнига
 sv-FI	ovos-skill-alerts	audiobook.dialog	ljudbok
 sv-SE	ovos-skill-alerts	audiobook.dialog	ljudbok
+ca-ES	ovos-skill-alerts	before_after.voc	abans
+ca-ES	ovos-skill-alerts	before_after.voc	després
+cs-CZ	ovos-skill-alerts	before_after.voc	před
+cs-CZ	ovos-skill-alerts	before_after.voc	po
+da-DK	ovos-skill-alerts	before_after.voc	før
+da-DK	ovos-skill-alerts	before_after.voc	efter
+de-DE	ovos-skill-alerts	before_after.voc	vor
+de-DE	ovos-skill-alerts	before_after.voc	nach
+en-US	ovos-skill-alerts	before_after.voc	before
+en-US	ovos-skill-alerts	before_after.voc	after
+es-CO	ovos-skill-alerts	before_after.voc	antes
+es-CO	ovos-skill-alerts	before_after.voc	después
+es-ES	ovos-skill-alerts	before_after.voc	antes
+es-ES	ovos-skill-alerts	before_after.voc	después
+eu-ES	ovos-skill-alerts	before_after.voc	aurretik
+eu-ES	ovos-skill-alerts	before_after.voc	ondoren
+fa-IR	ovos-skill-alerts	before_after.voc	قبل از
+fa-IR	ovos-skill-alerts	before_after.voc	پیش از
+fa-IR	ovos-skill-alerts	before_after.voc	بعد از
+fa-IR	ovos-skill-alerts	before_after.voc	پس از
+fi-FI	ovos-skill-alerts	before_after.voc	ennen
+fi-FI	ovos-skill-alerts	before_after.voc	jälkeen
+fr-FR	ovos-skill-alerts	before_after.voc	avant
+fr-FR	ovos-skill-alerts	before_after.voc	après
+gl-ES	ovos-skill-alerts	before_after.voc	antes
+gl-ES	ovos-skill-alerts	before_after.voc	despois
+hu-HU	ovos-skill-alerts	before_after.voc	előtt
+hu-HU	ovos-skill-alerts	before_after.voc	után
+it-IT	ovos-skill-alerts	before_after.voc	prima
+it-IT	ovos-skill-alerts	before_after.voc	dopo
+nb-NO	ovos-skill-alerts	before_after.voc	før
+nb-NO	ovos-skill-alerts	before_after.voc	etter
+nl-NL	ovos-skill-alerts	before_after.voc	voor
+nl-NL	ovos-skill-alerts	before_after.voc	na
+pl-PL	ovos-skill-alerts	before_after.voc	przed
+pl-PL	ovos-skill-alerts	before_after.voc	po
+pt-BR	ovos-skill-alerts	before_after.voc	antes
+pt-BR	ovos-skill-alerts	before_after.voc	depois
+pt-BR	ovos-skill-alerts	before_after.voc	após
+pt-PT	ovos-skill-alerts	before_after.voc	antes
+pt-PT	ovos-skill-alerts	before_after.voc	depois
+pt-PT	ovos-skill-alerts	before_after.voc	após
+ru-RU	ovos-skill-alerts	before_after.voc	перед
+ru-RU	ovos-skill-alerts	before_after.voc	до
+ru-RU	ovos-skill-alerts	before_after.voc	после
+sv-FI	ovos-skill-alerts	before_after.voc	före
+sv-FI	ovos-skill-alerts	before_after.voc	efter
+sv-SE	ovos-skill-alerts	before_after.voc	före
+sv-SE	ovos-skill-alerts	before_after.voc	efter
 ca-ES	ovos-skill-alerts	calendar_list.intent	quins calendaris estan disponibles
 ca-ES	ovos-skill-alerts	calendar_list.intent	quins calendaris hi ha
 ca-ES	ovos-skill-alerts	calendar_list.intent	llegeix em les opcions de calendari
@@ -188281,9 +188330,7 @@ da-DK	ovos-skill-date-time	date_relative_future.dialog	det bliver {date}, om {nu
 da-DK	ovos-skill-date-time	date_relative_future.dialog	det er {date}, om {num_days}
 da-DK	ovos-skill-date-time	date_relative_future.dialog	{date}, om {num_days}
 da-DK	ovos-skill-date-time	date_relative_future.dialog	{date}, {num_days} fra nu
-de-DE	ovos-skill-date-time	date_relative_future.dialog	es ist der {date} in {num_days}
-de-DE	ovos-skill-date-time	date_relative_future.dialog	es ist der {date} in {num_days} tagen von heute an
-de-DE	ovos-skill-date-time	date_relative_future.dialog	{date}, in {num_days}
+de-DE	ovos-skill-date-time	date_relative_future.dialog	es ist {date}, {num_days} ab heute
 de-DE	ovos-skill-date-time	date_relative_future.dialog	{date}, {num_days} ab heute
 en-US	ovos-skill-date-time	date_relative_future.dialog	it is {date}, in {num_days}
 en-US	ovos-skill-date-time	date_relative_future.dialog	it's {date}, {num_days} from now
@@ -188371,7 +188418,7 @@ cs-CZ	ovos-skill-date-time	date_relative_past.dialog	bylo to {date}, před {num_
 cs-CZ	ovos-skill-date-time	date_relative_past.dialog	{date}, před {num_days}
 da-DK	ovos-skill-date-time	date_relative_past.dialog	det var {date}, for {num_days} siden
 da-DK	ovos-skill-date-time	date_relative_past.dialog	{date}, for {num_days} siden
-de-DE	ovos-skill-date-time	date_relative_past.dialog	{date} war vor {num_days}
+de-DE	ovos-skill-date-time	date_relative_past.dialog	{date}, {num_days} vor heute
 en-US	ovos-skill-date-time	date_relative_past.dialog	it was {date}, {num_days} ago
 en-US	ovos-skill-date-time	date_relative_past.dialog	{date}, {num_days} ago
 es-CO	ovos-skill-date-time	date_relative_past.dialog	fue {date}, hace {num_days}
@@ -419851,20 +419898,3 @@ de-DE	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	799 - tod des ital
 de-DE	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	814 - tod von krum, khan des bulgarischen khanats
 de-DE	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	862 - tod von donald i., könig der piktinnen, 812.
 de-DE	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	989 - tod des byzantinischen generals bardas phokas
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1035 - death of herbert i, count of maine
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1093 - death of vsevolod i of kiev, b. 1030.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1113 - death of ida of lorraine, saint and noblewoman, b. c. 1040.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1138 - death of simon i, duke of lorraine, b. 1076.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1213 - death of guy of thouars, regent of brittany
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1275 - death of eleanor of england, b. 1215.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1367 - death of john tiptoft, 2nd baron tibetot, b. 1313.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1592 - death of bartolomeo ammannati, italian architect and sculptor, b. 1511.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1605 - death of boris godunov, tsar of russia, b. 1551.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1612 - death of sasaki kojirō, japanese samurai, b. 1585.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1635 - death of fakhr-al-din ii, ottoman prince, b. 1572.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1638 - death of henri, duke of rohan, b. 1579.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1641 - death of richard montagu, english bishop, b. 1577.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1695 - death of jean de la fontaine, french author and poet, b. 1621.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1716 - death of arthur herbert, 1st earl of torrington, english admiral and politician, b. 1648.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1722 - death of charles leslie, irish priest and theologian, b. 1650.
-en-US	ovos-skill-days-in-history	day_13_month_4_deaths.dialog	1793 - death of pierre gaspard chaumette, french botanist, lawyer, and politician, b. 1763.
