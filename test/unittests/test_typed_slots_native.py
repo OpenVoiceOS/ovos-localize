@@ -14,7 +14,11 @@ NUMBERS = {
     "fr-FR": ["3", "trois", "15", "quinze", "42", "quarante-deux"],
     "es-ES": ["3", "tres", "15", "quince", "42", "cuarenta y dos"],
     "ja-JP": ["3", "三", "15", "十五", "42", "四十二"],
+    "ta-IN": ["3", "மூன்று", "15", "பதினைந்து", "42", "நாற்பத்திரண்டு"],
 }
+
+# ISO 639-2 "no linguistic content": no library can have words for it
+NO_LANGUAGE = "zxx"
 
 DATES = {
     "en-US": ["Friday, March fifteenth twenty twenty-four",
@@ -69,12 +73,12 @@ def test_durations(lang):
 
 
 def test_a_language_with_no_writer_has_no_date_and_no_duration():
-    assert typed_slots.values_for("date", "ja-JP") == ()
-    assert typed_slots.values_for("duration", "ja-JP") == ()
+    assert typed_slots.values_for("date", NO_LANGUAGE) == ()
+    assert typed_slots.values_for("duration", NO_LANGUAGE) == ()
 
 
 def test_a_language_without_a_lexicon_has_only_digits():
-    assert typed_slots.values_for("number", "ta-IN") == ("3", "15", "42")
+    assert typed_slots.values_for("number", NO_LANGUAGE) == ("3", "15", "42")
 
 
 def test_a_fault_in_a_writer_is_not_an_empty_answer(monkeypatch):
