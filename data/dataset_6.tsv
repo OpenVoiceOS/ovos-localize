@@ -464161,24 +464161,33 @@ pt-PT	ovos-media-classifier	visual_story.intent	<lead_watch> an animated story t
 pt-PT	ovos-media-classifier	visual_story.intent	<lead_watch> do you have the webtoon {visual_story_title}
 pt-PT	ovos-media-classifier	visual_story.intent	<lead_watch> got any visual stories
 pt-PT	ovos-media-classifier	visual_story.intent	<lead_watch> a visual story to wind down with
-en-US	ovos-spec-tools	Bad-Name.intent	whatever
-en-US	ovos-spec-tools	adjacent.intent	set {hours}{minutes}
-en-US	ovos-spec-tools	colors.voc	the color {shade}
-en-US	ovos-spec-tools	good.intent	play {query}
-en-US	ovos-spec-tools	good.intent	put on {query}
-en-US	ovos-spec-tools	good.voc	yes
-en-US	ovos-spec-tools	good.voc	yeah
-en-US	ovos-spec-tools	good.voc	of course
-en-US	ovos-spec-tools	good.voc	sure
-en-US	ovos-spec-tools	menu.intent	show menu
-en-US	ovos-spec-tools	refs.intent	<undefined_voc> {name}
-en-US	ovos-spec-tools	repeat.intent	{x} and {x}
-en-US	ovos-spec-tools	single_branch.intent	press button
-kab	ovos-spec-tools	single_branch.intent	sit ɣef tqeffalt
-kab	ovos-spec-tools	single_branch.intent	tekki ɣef tqeffalt
-en-US	ovos-spec-tools	unbalanced.intent	turn (on|off the lights
-kab	ovos-spec-tools	unbalanced.intent	cɛel tafat
-kab	ovos-spec-tools	unbalanced.intent	sens tafat
+en-US	ovos-spec-tools	agenda.dialog	your next event is on {weekday}.
+kab	ovos-spec-tools	agenda.dialog	tadyant-ik i d-iteddun ha-tt-an ad tt-ili ass n {weekday}.
+en-US	ovos-spec-tools	greet.intent	<greeting>
+en-US	ovos-spec-tools	greet.intent	<greeting> there
+kab	ovos-spec-tools	greet.intent	<greeting>
+kab	ovos-spec-tools	greet.intent	<greeting> dinna
+en-US	ovos-spec-tools	greeting.voc	hello
+en-US	ovos-spec-tools	greeting.voc	hi
+en-US	ovos-spec-tools	greeting.voc	hey
+kab	ovos-spec-tools	greeting.voc	azul
+kab	ovos-spec-tools	greeting.voc	ṣaḥit a
+en-US	ovos-spec-tools	play.intent	play {query}
+en-US	ovos-spec-tools	play.intent	put on {query}
+en-US	ovos-spec-tools	play.intent	i want to hear {query}
+en-US	ovos-spec-tools	play.intent	i want to listen to {query}
+kab	ovos-spec-tools	play.intent	sɛeddi-d {query}
+kab	ovos-spec-tools	play.intent	urar {query}
+kab	ovos-spec-tools	play.intent	bɣiq ad as-hesseɣ i {query}
+kab	ovos-spec-tools	play.intent	bɣiq ad as-sleɣ i {query}
+kab	ovos-spec-tools	play.intent	bɣiq ad sleɣ i {query}
+en-US	ovos-spec-tools	weather.dialog	it is {temperature} degrees.
+en-US	ovos-spec-tools	weather.dialog	right now it's {temperature} degrees out.
+en-US	ovos-spec-tools	weather.dialog	at the moment {temperature} degrees.
+en-US	ovos-spec-tools	weather.dialog	currently {temperature} degrees.
+kab	ovos-spec-tools	weather.dialog	tura {temperature} n tfesniwin.
+kab	ovos-spec-tools	weather.dialog	akka tura tewweḍ {temperature} n tfesniwin.
+kab	ovos-spec-tools	weather.dialog	akka tura {temperature} n tfesniwin.
 en-US	pyhtmx-gui-client	pyhtmx.intent	demo time
 en-US	pyhtmx-gui-client	pyhtmx.intent	htmx test
 ca-ES	ovos-audio-transformer-plugin-overheard-manners	foul_words.voc	merda
